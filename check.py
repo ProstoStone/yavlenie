@@ -48,7 +48,7 @@ for lang in ('ru','en'):
  directory=OUT/('en' if lang=='en' else '')
  guide=(directory/'ai_guide.txt').read_text()
  llms=(directory/'llms.txt').read_text()
- assert 'PRIMARY SOURCE COLLECTION' in guide or 'PRIMARY SOURCE COLLECTION' in guide
+ assert 'ORIGINAL WORKS' in guide
  assert 'Working Map' in guide and 'Monophenomenalism' in guide
  assert 'Read the AI guide' in llms
  for article in (a for a in items if a['lang']==lang and a['slug']!='about'):
