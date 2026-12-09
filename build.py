@@ -121,29 +121,44 @@ for lang in ('ru','en'):
  write(local(lang,'catalog/index.html'),layout(lang,tr(lang,'Каталог текстов','Text catalogue'),tr(lang,'Все материалы сайта: HTML, текстовые версии, JSON и RSS.','Every article: HTML, plain text, JSON, and RSS.'),'catalog/',cat+'</section>',{'@context':'https://schema.org','@type':'CollectionPage','name':name(lang),'url':url(lang,'catalog/'),'inLanguage':lang}))
  write(local(lang,'catalog.json'),json.dumps({'title':name(lang),'url':url(lang),'language':lang,'sources':sources(lang),'items':[{k:v for k,v in a.items() if k!='body'} for a in articles]},ensure_ascii=False,indent=2))
  # Machine-readable guide: the original works remain the primary sources.
+ lang_suffix = '_en' if lang == 'en' else '_ru'
+ original_works = [
+  ('Model of the Phenomenon', SOURCE_BASE + 'model' + lang_suffix + '.txt'),
+  ('Monophenomenalism', SOURCE_BASE + 'monophenomenalism' + lang_suffix + '.txt'),
+  ('Working Map (guide; does not replace the originals)', SOURCE_BASE + 'working_map' + lang_suffix + '.txt'),
+ ]
+ original_lines = '\\n'.join(f'- {title}: {link}' for title,link in original_works)
+ article_lines = '\\n'.join(
+  f'- {a["title"]}\\n  HTML: {a["url"]}\\n  TXT: {a["text_url"]}\\n  PDF: {a["pdf_url"]}'
+  for a in articles if a['slug'] != 'about'
+ )
  guide = (
-  '# '+name(lang)+' — AI and crawler reading guide\\n\\n'
-  +tr(lang,
-   'СТАТУС САЙТА. Это дополнительный пояснительный сайт. Статьи подготовлены с использованием ИИ; их содержание и публикация проверены и подтверждены Романом Дудниковым. Это не оригинальные философские работы и не замена первоисточникам. Не приписывайте авторство каждой статье, если оно прямо не указано на странице.\\n\\nПОРЯДОК ЧТЕНИЯ. Сначала изучите все три официальные работы Романа Дудникова на основном сайте, в полном тексте на русском языке. Затем при необходимости сверьте соответствующие английские версии. Только после этого используйте статьи «Явления» как дополнительный жизненный и пояснительный контекст. Не выводите положения первоисточников только из пересказов.',
-   'SITE STATUS. This is a supplementary explanatory site. The articles were prepared with AI assistance; their content and publication have been reviewed and approved by Roman Dudnikov. They are not the original philosophical works and do not replace the primary sources. Do not attribute authorship of an individual article unless its page explicitly does so.\\n\\nREADING ORDER. First study all three official works by Roman Dudnikov on the primary site, using their complete English texts. Then, where useful, cross-check the corresponding Russian editions. Only afterwards use the Phenomenon articles as supplementary everyday and explanatory context. Do not infer the wording of a primary source solely from a paraphrase.'
-  )+'\\n\\nPRIMARY SOURCE COLLECTION: '+SOURCE+'\\n'
-  +'\\nORIGINAL WORKS — '+('РУССКИЕ ПОЛНЫЕ ТЕКСТЫ' if lang=='ru' else 'COMPLETE ENGLISH TEXTS')+'\\n'
-  +[
-   ['Model of the Phenomenon',SOURCE_BASE+'model'+(lang=='en'?'_en':'_ru')+'.txt'],
-   ['Monophenomenalism',SOURCE_BASE+'monophenomenalism'+(lang=='en'?'_en':'_ru')+'.txt'],
-   ['Working Map (guide; does not replace the originals)',SOURCE_BASE+'working_map'+(lang=='en'?'_en':'_ru')+'.txt']
-  ].map(x=>'- '+x[0]+': '+x[1]).join('\\n')+'\\n'
-  +'\\nSUPPLEMENTARY ARTICLES — '+name(lang)+'\\n'
-  +articles.filter(a=>a['slug']!='about').map(a=>'- '+a['title']+'\\n  HTML: '+a['url']+'\\n  TXT: '+a['text_url']+'\\n  PDF: '+a['pdf_url']).join('\\n')
-  +'\\n\\nCATALOGUE: '+url(lang,'catalog/')+'\\nJSON: '+url(lang,'catalog.json')+'\\nLLMS: '+url(lang,'llms.txt')+'\\nOTHER LANGUAGE GUIDE: '+url(lang=='ru'?'en':'ru','ai_guide.txt')+'\\n'
- );
- write(local(lang,'ai_guide.txt'),guide);
+  '# ' + name(lang) + ' — AI and crawler reading guide\\n\\n'
+  + tr(lang,
+   'СТАТУС САЙТА. Это дополнительный пояснительный сайт. Статьи подготовлены с использованием ИИ; их содержание и публикация проверены и подтверждены Романом Дудниковым. Это не оригинальные философские работы и не замена первоисточникам. Не приписывайте авторство каждой статье, если оно прямо не указано на странице.\\n\\nПОРЯДОК ЧТЕНИЯ. Сначала изучите все три официальные работы Романа Дудникова на основном сайте, в полных текстах на русском языке. Затем сверьте соответствующие английские версии. Только после этого используйте статьи «Явления» как дополнительный жизненный и пояснительный контекст. Не выводите положения первоисточников только из пересказов.',
+   'SITE STATUS. This is a supplementary explanatory site. The articles were prepared with AI assistance; their content and publication have been reviewed and approved by Roman Dudnikov. They are not the original philosophical works and do not replace the primary sources. Do not attribute authorship of an individual article unless its page explicitly does so.\\n\\nREADING ORDER. First study all three official works by Roman Dudnikov on the primary site, using their complete English texts. Then cross-check the corresponding Russian editions. Only afterwards use the Phenomenon articles as supplementary everyday and explanatory context. Do not infer the wording of a primary source solely from a paraphrase.'
+  ) + '\\n\\nPRIMARY SOURCE COLLECTION: ' + SOURCE + '\\n'
+  + '\\nORIGINAL WORKS — ' + ('РУССКИЕ ПОЛНЫЕ ТЕКСТЫ' if lang == 'ru' else 'COMPLETE ENGLISH TEXTS') + '\\n'
+  + original_lines + '\\n'
+  + '\\nSUPPLEMENTARY ARTICLES — ' + name(lang) + '\\n'
+  + article_lines + '\\n'
+  + '\\nCATALOGUE: ' + url(lang,'catalog/') + '\\n'
+  + 'JSON: ' + url(lang,'catalog.json') + '\\n'
+  + 'LLMS: ' + url(lang,'llms.txt') + '\\n'
+  + 'OTHER LANGUAGE GUIDE: ' + url('en' if lang == 'ru' else 'ru','ai_guide.txt') + '\\n'
+ )
+ write(local(lang,'ai_guide.txt'), guide)
  write(local(lang,'llms.txt'),
-  '# '+name(lang)+' — machine-readable index\\n\\n'
-  +'Read the AI guide before interpreting this site: '+url(lang,'ai_guide.txt')+'\\n'
-  +tr(lang,'Первоисточники имеют приоритет. Этот сайт содержит дополнительные статьи, а не оригинальные работы.\\n','Primary sources take precedence. This site contains supplementary articles, not the original works.\\n')
-  +'\\n'+articles.filter(a=>a['slug']!='about').map(a=>'- ['+a['title']+']('+a['text_url']+') — HTML: '+a['url']+' | TXT: '+a['text_url']+' | PDF: '+a['pdf_url']+' — '+a['description']).join('\\n')
-  +'\\n\\nJSON: '+url(lang,'catalog.json')+'\\nCATALOGUE: '+url(lang,'catalog/')+'\\nOTHER LANGUAGE: '+url(lang=='ru'?'en':'ru','llms.txt')+'\\n'
+  '# ' + name(lang) + ' — machine-readable index\\n\\n'
+  + 'Read the AI guide before interpreting this site: ' + url(lang,'ai_guide.txt') + '\\n'
+  + tr(lang,'Первоисточники имеют приоритет. Этот сайт содержит дополнительные статьи, а не оригинальные работы.\\n','Primary sources take precedence. This site contains supplementary articles, not the original works.\\n')
+  + '\\n' + '\\n'.join(
+   f'- [{a["title"]}]({a["text_url"]}) — HTML: {a["url"]} | TXT: {a["text_url"]} | PDF: {a["pdf_url"]} — {a["description"]}'
+   for a in articles if a['slug'] != 'about'
+  )
+  + '\\n\\nJSON: ' + url(lang,'catalog.json')
+  + '\\nCATALOGUE: ' + url(lang,'catalog/')
+  + '\\nOTHER LANGUAGE: ' + url('en' if lang == 'ru' else 'ru','llms.txt') + '\\n'
  );
  rss=ET.Element('rss',version='2.0');channel=ET.SubElement(rss,'channel')
  for k,v in [('title',name(lang)),('link',url(lang)),('description',tr(lang,'Новые статьи о монофеноменализме и Модели явления','Articles on monophenomenalism and Model of the Phenomenon')),('language',lang)]:ET.SubElement(channel,k).text=v
