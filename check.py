@@ -45,6 +45,19 @@ print(f'OK: {len(pages)} pages, local links, anchors, JSON-LD, sitemap, RSS, cat
 from build import items,ORDER,url,ROOT,WORK_PATHS
 ALL_SLUGS=[a["slug"] for a in items if a["lang"]=="ru"]
 for lang in ('ru','en'):
+ directory=OUT/('en' if lang=='en' else '')
+ guide=(directory/'ai_guide.txt').read_text()
+ llms=(directory/'llms.txt').read_text()
+ assert 'PRIMARY SOURCE COLLECTION' in guide or 'PRIMARY SOURCE COLLECTION' in guide
+ assert 'Working Map' in guide and 'Monophenomenalism' in guide
+ assert 'Read the AI guide' in llms
+ for article in (a for a in items if a['lang']==lang and a['slug']!='about'):
+  assert article['url'] in guide,(lang,article['slug'],'HTML missing from AI guide')
+  assert article['text_url'] in guide,(lang,article['slug'],'TXT missing from AI guide')
+  assert article['text_url'] in llms,(lang,article['slug'],'TXT missing from llms')
+  assert (directory/'text'/(article['slug']+'.txt')).is_file(),(lang,article['slug'],'plain-text export missing')
+
+for lang in ('ru','en'):
  for path in ['', 'catalog/', 'works/']+[s+'/' for s in ALL_SLUGS]+WORK_PATHS:
   rel=('en/' if lang=='en' else '')+path+'index.html'
   s=(OUT/rel).read_text()
