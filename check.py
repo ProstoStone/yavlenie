@@ -27,8 +27,7 @@ pages={}
 for p in OUT.rglob('*.html'):
  s=p.read_text()
  assert s.count('<script defer src="'+PORTAL_RETURN_SCRIPT+'"></script>')==1,(p,'portal return script')
- assert s.count('data-portal-return-anchor')==1,(p,'portal return anchor')
- assert '<span class="portal-return-slot" data-portal-return-anchor></span>' in s,(p,'portal return outside the main navigation')
+ assert 'data-portal-return-anchor' not in s and 'portal-return-slot' not in s and 'portal-brand-row' not in s,(p,'portal return controlled exclusively by shared overlay script')
  q=Page();q.feed(s);assert q.h1==1,(p,q.h1);assert len(q.canon)==1;p.resolve();pages[p.resolve()]=q
 for p,q in pages.items():
  for href in q.links:
