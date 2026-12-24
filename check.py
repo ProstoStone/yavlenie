@@ -306,3 +306,36 @@ for lang in ("ru","en"):
  assert page.count("<h2 id=")==6
  assert "<p>---</p>" not in page
  assert (OUT/pdf_path(lang,"yavlenie-chto-znachit-eto-slovo")).exists()
+
+
+# Keep the reading layer self-contained while preserving official references.
+from build import project_catalogue, PROJECT_INDEX, local_editions, sources
+for lang in ('ru','en'):
+ directory=OUT/('en' if lang=='en' else '')
+ home=(directory/'index.html').read_text()
+ intro=re.search(r'<section class="intro">(.*?)</section>',home,re.S)[1]
+ assert 'href="'+PREFIX+('en/' if lang=='en' else '')+'works/"' in intro,(lang,'home work navigation must be local')
+ editions=local_editions(lang)
+ guide=(directory/'ai_guide.txt').read_text()
+ llms=(directory/'llms.txt').read_text()
+ cat=json.loads((directory/'catalog.json').read_text())
+ assert cat['reading_editions']==editions and len(editions)==3
+ assert cat['project_catalogue']==project_catalogue(lang) and cat['project_index']==PROJECT_INDEX
+ for machine_index in (guide,llms):
+  assert project_catalogue(lang) in machine_index and PROJECT_INDEX in machine_index
+  for e in editions:
+   assert all(e[k] in machine_index for k in ('html','txt','pdf','official_html'))
+ for article in (a for a in items if a['lang']==lang):
+  s=(directory/article['slug']/'index.html').read_text()
+  nav=re.search(r'<section class="source-note">(.*?)</section>',s,re.S)[1]
+  for e in editions:
+   assert 'href="'+e['html']+'"' in nav,(lang,article['slug'],'missing local work')
+   assert 'href="'+e['official_html']+'"' in nav,(lang,article['slug'],'missing official work')
+   assert nav.index(e['html'])<nav.index(e['official_html'])
+  schema=json.loads(re.search(r'<script type="application/ld\\+json">(.*?)</script>',s,re.S)[1])
+  assert schema['citation']==[u for _,u in sources(lang)],(lang,article['slug'],'official citations changed')
+ for p in directory.rglob('*.html'):
+  if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
+  footer=p.read_text().split('<footer>',1)[1]
+  assert 'href="'+project_catalogue(lang)+'"' in footer,(lang,p,'missing project catalogue')
+print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')

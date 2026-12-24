@@ -12,6 +12,9 @@ BASE='https://prostostone.github.io/yavlenie/'
 PREFIX='/yavlenie/'
 SOURCE='https://prostostone.github.io/Monophenomenalism/index.html'
 SOURCE_BASE=SOURCE.rsplit('/',1)[0]+'/'
+PROJECT_CATALOGUE='https://prostostone.github.io/projects/'
+PROJECT_INDEX='https://prostostone.github.io/llms.txt'
+def project_catalogue(lang):return PROJECT_CATALOGUE+('#en' if lang=='en' else '')
 E=html.escape
 if OUT.exists():shutil.rmtree(OUT)
 OUT.mkdir();shutil.copytree(ROOT/'assets',OUT/'assets')
@@ -59,7 +62,13 @@ assert {a['slug'] for a in items if a['lang']=='ru'}=={a['slug'] for a in items 
 def sources(lang):
  suffix='_en' if lang=='en' else ''
  return [(tr(lang,'Модель явления','Model of the Phenomenon'),SOURCE_BASE+f'model{suffix}-1.html'),(tr(lang,'Монофеноменализм','Monophenomenalism'),SOURCE_BASE+f'monophenomenalism{suffix}-1.html'),(tr(lang,'Рабочая карта','Working Map'),SOURCE_BASE+f'working_map{suffix}-1.html')]
-def source_links(lang):return ' · '.join(f'<a href="{u}">{t}</a>' for t,u in sources(lang))
+def local_editions(lang):
+ return [{'title':w['title'][lang],'html':url(lang,'works/'+w['slug']+'/'),'txt':url(lang,'text/work-'+w['slug']+'.txt'),'pdf':BASE+pdf_path(lang,'work-'+w['slug']),'official_html':SOURCE_BASE+w['stem']+('_en' if lang=='en' else '')+'-1.html','status':'verbatim reading edition'} for w in WORKS]
+def source_links(lang):
+ # The article's navigation is local-first. The official publication remains a separate citation.
+ local_links=' · '.join(f'<a href="{e["html"]}">{E(e["title"])}</a>' for e in local_editions(lang))
+ official_links=' · '.join(f'<a href="{u}">{t} ↗</a>' for t,u in sources(lang))
+ return '<p>'+local_links+'</p><p>'+tr(lang,'Официальные публикации:','Official publications:')+' '+official_links+'</p>'
 def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_url=None):
  theme_script=(ROOT/'assets/theme.js').read_text()
  n=name(lang);other='en' if lang=='ru' else 'ru';canonical=url(lang,path)
@@ -72,13 +81,14 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
 {f'<script defer src="{PREFIX}assets/reader-audio.js?v=audio-reader-20261112"></script>' if text_path else ''}
 <link rel="alternate" type="application/rss+xml" title="{n}" href="{url(lang,'feed.xml')}">
 <link rel="alternate" type="text/plain" title="AI reading guide" href="{url(lang,'ai_guide.txt')}">
+<link rel="alternate" type="text/plain" title="Machine-readable index" href="{url(lang,'llms.txt')}">
 {f'<link rel="alternate" type="text/plain" href="{text_path}">' if text_path else ''}
 {f'<link rel="alternate" type="application/pdf" href="{pdf_url}">' if pdf_url else ''}
 <meta property="og:type" content="{'article' if text_path else 'website'}"><meta property="og:title" content="{E(title,quote=True)}"><meta property="og:description" content="{E(desc,quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:locale" content="{'en_US' if lang=='en' else 'ru_RU'}"><meta property="og:locale:alternate" content="{'ru_RU' if lang=='en' else 'en_US'}"><meta property="og:site_name" content="{n}">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')}</script></head><body class="{'reading-page' if text_path else 'index-page'}">
 <a class="skip" href="#main">{tr(lang,'К содержанию','Skip to content')}</a>
 <header class="header"><a class="brand" href="{href(lang)}"><span class="mark" aria-hidden="true">я.</span>{n}</a><nav aria-label="{tr(lang,'Основная навигация','Main navigation')}"><a href="{href(lang,'start/')}">{tr(lang,'С чего начать','Start here')}</a><a href="{href(lang,'#articles')}">{tr(lang,'Все тексты','All articles')}</a><a href="{href(lang,'works/')}">{tr(lang,'Основные работы','Original works')}</a><a href="https://prostostone.github.io/map/{tr(lang,'','?lang=en')}">{tr(lang,'Карта смыслов','Semantic map')}</a><a href="{href(lang,'about/')}">{tr(lang,'О проекте','About')}</a><span class="reading-controls"><a class="language" href="{url(other,path) if not noindex else url(other)}" lang="{other}" hreflang="{other}" aria-label="{tr(lang,'Read this page in English','Читать эту страницу по-русски')}">{tr(lang,'EN','RU')}</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="{tr(lang,'Тёмная тема','Dark theme')}" title="{tr(lang,'Тёмная тема','Dark theme')}" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="#000"/></svg></button></span></nav></header>
-<main id="main">{content}</main><footer><div><strong>{n}</strong><p>{tr(lang,'Монофеноменализм и Модель явления<br>в вопросах повседневной жизни.','Monophenomenalism and Model of the Phenomenon<br>through everyday questions.')}</p></div><nav aria-label="{tr(lang,'Ссылки внизу страницы','Footer links')}"><a href="{href(lang,'glossary/')}">{tr(lang,'Словарь','Glossary')}</a><a href="{href(lang,'catalog/')}">{tr(lang,'Текстовый каталог','Text catalogue')}</a><a href="{url(lang,'feed.xml')}">RSS</a><a href="{href(lang,'about/')}">{tr(lang,'О материалах','About the articles')}</a><a href="{SOURCE}">{tr(lang,'Монофеноменализм: первоисточники ↗','Monophenomenalism: original works ↗')}</a><a href="https://prostostone.github.io/map/{tr(lang,'','?lang=en')}">{tr(lang,'Карта смыслов ↗','Semantic map ↗')}</a></nav></footer></body></html>'''
+<main id="main">{content}</main><footer><div><strong>{n}</strong><p>{tr(lang,'Монофеноменализм и Модель явления<br>в вопросах повседневной жизни.','Monophenomenalism and Model of the Phenomenon<br>through everyday questions.')}</p></div><nav aria-label="{tr(lang,'Ссылки внизу страницы','Footer links')}"><a href="{href(lang,'glossary/')}">{tr(lang,'Словарь','Glossary')}</a><a href="{href(lang,'catalog/')}">{tr(lang,'Текстовый каталог','Text catalogue')}</a><a href="{url(lang,'feed.xml')}">RSS</a><a href="{href(lang,'about/')}">{tr(lang,'О материалах','About the articles')}</a><a href="{SOURCE}">{tr(lang,'Монофеноменализм: первоисточники ↗','Monophenomenalism: original works ↗')}</a><a href="https://prostostone.github.io/map/{tr(lang,'','?lang=en')}">{tr(lang,'Карта смыслов ↗','Semantic map ↗')}</a><a href="{project_catalogue(lang)}">{tr(lang,'Другие проекты ↗','Other projects ↗')}</a></nav></footer></body></html>'''
 def download_button(lang,pdf,title=None,compact=False):
  label=tr(lang,'Скачать','Download')
  aria=label+' PDF'+(': '+title if title else '')
@@ -86,7 +96,7 @@ def download_button(lang,pdf,title=None,compact=False):
  return f'<a class="pdf-download" href="{E(pdf,quote=True)}" download type="application/pdf" aria-label="{E(aria,quote=True)}">{visible}</a>'
 def card(a,i):
  return f'<div class="entry-wrap"><a class="entry" href="{a["url"]}"><span class="num">{i:02d}</span><div><div class="meta">{a["kind"]} · {a["minutes"]} {tr(a["lang"],"мин чтения","min read")}</div><h3>{E(a["title"])}</h3><p>{E(a["description"])}</p></div></a><div class="entry-actions">{download_button(a["lang"],a["pdf_url"],a["title"])}<a class="read-link" href="{a["url"]}" aria-label="{E(tr(a["lang"],"Читать: ","Read: ")+a["title"],quote=True)}">{tr(a["lang"],"Читать","Read")}</a></div></div>'
-from original_works import publish_works, WORK_PATHS
+from original_works import publish_works, WORK_PATHS, WORKS
 def reading_toolbar(lang,pdf):
  return f'''<div class="reader-toolbar" role="region" aria-label="{tr(lang,'Настройки чтения','Reading settings')}"><span>{tr(lang,'Удобное чтение','Reading settings')}</span><div class="reader-buttons"><button type="button" id="reader-smaller" hidden aria-label="{tr(lang,'Уменьшить текст','Smaller text')}">−</button><button type="button" id="reader-font" hidden aria-pressed="false" aria-label="{tr(lang,'Переключить шрифт','Switch reading font')}" title="{tr(lang,'Переключить шрифт','Switch reading font')}">A</button><button type="button" id="reader-larger" hidden aria-label="{tr(lang,'Увеличить текст','Larger text')}">+</button><button type="button" id="reader-focus" hidden aria-pressed="false">{tr(lang,'Фокус','Focus')}</button>{download_button(lang,pdf,compact=True)}<button type="button" id="reader-theme-toggle" aria-pressed="false" aria-label="{tr(lang,'Сменить тему','Switch theme')}" title="{tr(lang,'Сменить тему','Switch theme')}">◐</button><button type="button" id="reader-listen-toggle" class="reader-listen-toggle" hidden aria-expanded="false" aria-pressed="false" aria-controls="reader-audio-panel" aria-label="{tr(lang,'Слушать текст','Listen to article')}" title="{tr(lang,'Слушать текст','Listen to article')}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9v6h4l5 4V5l-5 4H5Z"/><path d="M17 9a4 4 0 0 1 0 6"/><path d="M19 6a8 8 0 0 1 0 12"/></svg></button></div><div class="reader-audio-panel" id="reader-audio-panel" role="region" aria-label="{tr(lang,'Озвучивание текста','Text-to-speech controls')}" hidden><div class="reader-audio-actions"><button type="button" id="reader-audio-play">{tr(lang,'Слушать','Play')}</button><button type="button" id="reader-audio-pause" disabled>{tr(lang,'Пауза','Pause')}</button><button type="button" id="reader-audio-stop" disabled>{tr(lang,'Стоп','Stop')}</button></div><div class="reader-audio-settings"><label>{tr(lang,'Скорость','Speed')}<select id="reader-audio-rate"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option><option value="1.5">1.5×</option></select></label><label>{tr(lang,'Голос','Voice')}<select id="reader-audio-voice"><option value="">{tr(lang,'Автоматически','Automatic')}</option></select></label><label class="reader-audio-section-label">{tr(lang,'Начать с раздела','Start from section')}<select id="reader-audio-section"></select></label></div><p id="reader-audio-status" role="status" aria-live="polite">{tr(lang,'Готово к прослушиванию','Ready to listen')}</p></div></div><div class="reading-progress" aria-hidden="true" hidden><span></span></div>
 '''
@@ -94,7 +104,7 @@ for lang in ('ru','en'):
  publish_works(globals(),lang)
  articles=sorted([a for a in items if a['lang']==lang],key=lambda a:ORDER.index(a['slug']) if a['slug'] in ORDER else len(ORDER))
  home=f'''<section class="hero"><p class="eyebrow">{tr(lang,'МОНОФЕНОМЕНАЛИЗМ И МОДЕЛЬ ЯВЛЕНИЯ','MONOPHENOMENALISM AND MODEL OF THE PHENOMENON')}</p><h1>{tr(lang,'Всё есть одно явление.<em>Различия не требуют второго мира.</em>','Everything is one phenomenon.<em>Differences don\'t require another world.</em>')}</h1><div class="hero-bottom"><p>{tr(lang,'Кто выбирает? Где возникает ошибка?<br>Что значит свобода, которую не нужно даже принимать?<br>Страх, ответственность, привычное «я» и повседневный опыт —<br>через монофеноменализм и «Модель явления».','Who makes a choice? What makes something a mistake?<br>What does it mean to be free without even having to accept freedom?<br>Fear, responsibility, the familiar “I,” and everyday experience —<br>explored through monophenomenalism and <em>Model of the Phenomenon</em>.')}</p><a class="button" href="{href(lang,'start/')}">{tr(lang,'Начать знакомство','Start exploring')} ↗</a></div><div class="orbit" aria-hidden="true"><span></span><span></span><span></span></div></section>
-<section class="intro"><span class="eyebrow">{tr(lang,'ОДНА ТОЧКА ВХОДА','A PLACE TO BEGIN')}</span><p>{tr(lang,'Множество вещей. Множество различий.<br>Одно явление.',"Many things. Many distinctions.<br>One phenomenon.")}</p><a href="{SOURCE}">{tr(lang,'Перейти к исходным работам ↗','Explore the original works ↗')}</a></section>
+<section class="intro"><span class="eyebrow">{tr(lang,'ОДНА ТОЧКА ВХОДА','A PLACE TO BEGIN')}</span><p>{tr(lang,'Множество вещей. Множество различий.<br>Одно явление.',"Many things. Many distinctions.<br>One phenomenon.")}</p><a href="{href(lang,'works/')}">{tr(lang,'Перейти к исходным работам →','Explore the original works →')}</a></section>
 <section id="articles" class="listing"><div class="section-head"><h2>{tr(lang,'Тексты для чтения','Read and explore')}</h2><span>{len(articles)-1:02d} {tr(lang,'материалов','texts')}</span></div>{''.join(card(a,i+1) for i,a in enumerate(articles) if a['slug']!='about')}</section>
 <section class="closing"><span class="eyebrow">{tr(lang,'КОНТЕКСТ И ЗНАЧЕНИЯ','CONTEXT AND MEANING')}</span><h2>{tr(lang,'Слова знакомые.<br>Смысл стоит уточнить.','Familiar words.<br>Meanings worth exploring.')}</h2><p>{tr(lang,'Что здесь называется явлением, концепцией и опытом? Короткий словарь помогает читать дальше без подмены значений.','What do phenomenon, concept, and experience mean here? A short glossary helps you read on without losing the distinctions.')}</p><a href="{href(lang,'glossary/')}">{tr(lang,'Открыть словарь','Open the glossary')} →</a></section>'''
  write(local(lang,'index.html'),layout(lang,tr(lang,'Монофеноменализм в повседневной жизни','Monophenomenalism in everyday life'),tr(lang,'Статьи о свободе, страхе, ошибках и опыте. Монофеноменализм и Модель явления простыми словами.','Articles about freedom, fear, mistakes, and experience. Monophenomenalism and Model of the Phenomenon in plain language.'),'',home,{'@context':'https://schema.org','@type':'CollectionPage','name':name(lang),'url':url(lang),'inLanguage':lang,'hasPart':[{'@type':'WebPage','url':a['url'],'name':a['title']} for a in articles]}))
@@ -103,10 +113,10 @@ for lang in ('ru','en'):
   byline=f'<span>·</span><span>{tr(lang,"Автор","Author")}: {E(a["author"])}</span>' if a.get('author') else ''
   content=f'''<div class="article-top"><a class="back" href="{href(lang,'#articles')}">← {tr(lang,'Все тексты','All articles')}</a><p class="eyebrow">{a['kind']} · {a['minutes']} {tr(lang,'МИН ЧТЕНИЯ','MIN READ')}</p><h1>{E(a['title'])}</h1><p class="deck">{E(a['description'])}</p><div class="meta"><time datetime="{a['date']}">{a['date']}</time><span>·</span><a href="{a['text_url']}">{tr(lang,'Текстовая версия','Plain text')}</a>{byline}</div></div>
 {reading_toolbar(lang,a["pdf_url"])}
-<div class="article-grid{' glossary-grid' if slug=='glossary' else ''}"><aside><nav aria-label="{tr(lang,'Содержание статьи','Contents')}"><span class="eyebrow">{tr(lang,'В ЭТОМ ТЕКСТЕ','IN THIS ARTICLE')}</span>{''.join(f'<a href="#{i}">{E(t)}</a>' for i,t in toc)}</nav></aside><article><div class="prose">{body}</div><section class="source-note"><h2>{tr(lang,'Исходные работы','Original works')}</h2><p>{source_links(lang)}</p></section></article></div><section class="related"><h2>{tr(lang,'Продолжить чтение','Keep reading')}</h2>{''.join(card(x,i+1) for i,x in enumerate(related))}</section>'''
+<div class="article-grid{' glossary-grid' if slug=='glossary' else ''}"><aside><nav aria-label="{tr(lang,'Содержание статьи','Contents')}"><span class="eyebrow">{tr(lang,'В ЭТОМ ТЕКСТЕ','IN THIS ARTICLE')}</span>{''.join(f'<a href="#{i}">{E(t)}</a>' for i,t in toc)}</nav></aside><article><div class="prose">{body}</div><section class="source-note"><h2>{tr(lang,'Исходные работы','Original works')}</h2>{source_links(lang)}</section></article></div><section class="related"><h2>{tr(lang,'Продолжить чтение','Keep reading')}</h2>{''.join(card(x,i+1) for i,x in enumerate(related))}</section>'''
   schema={'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['description'],'datePublished':a['date'],'inLanguage':lang,'mainEntityOfPage':a['url'],'url':a['url'],'isPartOf':{'@type':'WebSite','name':name(lang),'url':url(lang)},'citation':[u for t,u in sources(lang)],'articleSection':a['kind'],'workTranslation':{'@type':'Article','url':url('en' if lang=='ru' else 'ru',slug+'/'),'inLanguage':'en' if lang=='ru' else 'ru'}}
   schema['encoding']={'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':a['pdf_url'],'inLanguage':lang}
-  create_pdf(OUT,lang,slug,a['title'],a['description'],body+'<section class="source-note"><h2>'+tr(lang,'Исходные работы','Original works')+'</h2><p>'+source_links(lang)+'</p></section>',a['url'],a.get('author'))
+  create_pdf(OUT,lang,slug,a['title'],a['description'],body+'<section class="source-note"><h2>'+tr(lang,'Исходные работы','Original works')+'</h2>'+source_links(lang)+'</section>',a['url'],a.get('author'))
   if a.get('author'):
    schema['author']={'@type':'Person','name':a['author'],'url':SOURCE}
    schema['copyrightHolder']={'@type':'Person','name':a['author'],'url':SOURCE}
@@ -115,11 +125,11 @@ for lang in ('ru','en'):
   for i in range(1,5):
    f=(ROOT/f'templates/gradient-{i}{".en" if lang=="en" else ""}.html').read_text();caption=re.search(r'<figcaption>(.*?)</figcaption>',f)[1]
    plain=plain.replace('{{figure:'+str(i)+'}}',tr(lang,'Иллюстрация','Illustration')+f' {i}: '+caption)
-  write(local(lang,'text/'+slug+'.txt'),f'{a["title"]}\n{a["description"]}\n'+(f'{tr(lang,"Автор","Author")}: {a["author"]}\n' if a.get('author') else '')+f'\n{a["url"]}\n\n{plain}\n\n'+ '\n'.join(f'{t}: {u}' for t,u in sources(lang))+'\n'+url(lang,'about/')+'\n')
+  write(local(lang,'text/'+slug+'.txt'),f'{a["title"]}\n{a["description"]}\n'+(f'{tr(lang,"Автор","Author")}: {a["author"]}\n' if a.get('author') else '')+f'\n{a["url"]}\n\n{plain}\n\n'+ '\n'.join(f'{t}: {u}' for t,u in sources(lang))+'\n'+tr(lang,'Версии для чтения на сайте:','Reading editions on this site:')+'\n'+'\n'.join(f'{e["title"]}: {e["html"]}' for e in local_editions(lang))+'\n'+url(lang,'about/')+'\n')
  cat=f'<section class="article-top"><p class="eyebrow">{tr(lang,"ОТКРЫТЫЙ КАТАЛОГ","OPEN CATALOGUE")}</p><h1>{tr(lang,"Все тексты.<br>Прямые ссылки.","Every text.<br>Direct links.")}</h1><p class="deck">{tr(lang,"HTML для чтения, PDF для скачивания, обычный текст для сохранения и JSON для программной обработки.","HTML for reading, PDF for download, plain text for saving, and JSON for programmatic access.")}</p></section><section class="catalog"><p><a href="{url(lang,"catalog.json")}">JSON</a> · <a href="{url(lang,"llms.txt")}">llms.txt</a> · <a href="{url(lang,"feed.xml")}">RSS</a></p>'
  for a in articles:cat+=f'<div class="catalog-row"><h2><a href="{a["url"]}">{E(a["title"])}</a></h2><p>{E(a["description"])}</p><a href="{a["text_url"]}">{tr(lang,"Обычный текст","Plain text")} ↗</a> {download_button(lang,a["pdf_url"],a["title"])}</div>'
  write(local(lang,'catalog/index.html'),layout(lang,tr(lang,'Каталог текстов','Text catalogue'),tr(lang,'Все материалы сайта: HTML, текстовые версии, JSON и RSS.','Every article: HTML, plain text, JSON, and RSS.'),'catalog/',cat+'</section>',{'@context':'https://schema.org','@type':'CollectionPage','name':name(lang),'url':url(lang,'catalog/'),'inLanguage':lang}))
- write(local(lang,'catalog.json'),json.dumps({'title':name(lang),'url':url(lang),'language':lang,'sources':sources(lang),'items':[{k:v for k,v in a.items() if k!='body'} for a in articles]},ensure_ascii=False,indent=2))
+ write(local(lang,'catalog.json'),json.dumps({'title':name(lang),'url':url(lang),'language':lang,'sources':sources(lang),'reading_editions':local_editions(lang),'project_catalogue':project_catalogue(lang),'project_index':PROJECT_INDEX,'items':[{k:v for k,v in a.items() if k!='body'} for a in articles]},ensure_ascii=False,indent=2))
  # Machine-readable guide: the original works remain the primary sources.
  lang_suffix = '_en' if lang == 'en' else '_ru'
  original_works = [
@@ -128,6 +138,7 @@ for lang in ('ru','en'):
   ('Working Map (guide; does not replace the originals)', SOURCE_BASE + 'working_map' + lang_suffix + '.txt'),
  ]
  original_lines = '\n'.join(f'- {title}: {link}' for title,link in original_works)
+ local_lines = '\n'.join(f'- {e["title"]}\n  HTML: {e["html"]}\n  TXT: {e["txt"]}\n  PDF: {e["pdf"]}\n  OFFICIAL: {e["official_html"]}' for e in local_editions(lang))
  article_lines = '\n'.join(
   f'- {a["title"]}\n  HTML: {a["url"]}\n  TXT: {a["text_url"]}\n  PDF: {a["pdf_url"]}'
   for a in articles if a['slug'] != 'about'
@@ -140,18 +151,22 @@ for lang in ('ru','en'):
   ) + '\n\nPRIMARY SOURCE COLLECTION: ' + SOURCE + '\n'
   + '\nORIGINAL WORKS — ' + ('РУССКИЕ ПОЛНЫЕ ТЕКСТЫ' if lang == 'ru' else 'COMPLETE ENGLISH TEXTS') + '\n'
   + original_lines + '\n'
+  + '\n' + tr(lang,'ДОСЛОВНЫЕ ВЕРСИИ ДЛЯ ЧТЕНИЯ НА «ЯВЛЕНИИ». Это не новые редакции; при цитировании используйте реквизиты официальной публикации.','VERBATIM READING EDITIONS ON PHENOMENON. These are not new editions; cite the official publication.') + '\n' + local_lines + '\n'
   + '\nSUPPLEMENTARY ARTICLES — ' + name(lang) + '\n'
   + article_lines + '\n'
   + '\nCATALOGUE: ' + url(lang,'catalog/') + '\n'
   + 'JSON: ' + url(lang,'catalog.json') + '\n'
   + 'LLMS: ' + url(lang,'llms.txt') + '\n'
   + 'OTHER LANGUAGE GUIDE: ' + url('en' if lang == 'ru' else 'ru','ai_guide.txt') + '\n'
+  + '\nPROJECT CATALOGUE: ' + project_catalogue(lang) + '\n'
+  + 'PROJECT MACHINE INDEX: ' + PROJECT_INDEX + '\n'
  )
  write(local(lang,'ai_guide.txt'), guide)
  write(local(lang,'llms.txt'),
   '# ' + name(lang) + ' — machine-readable index\n\n'
   + 'Read the AI guide before interpreting this site: ' + url(lang,'ai_guide.txt') + '\n'
-  + tr(lang,'Первоисточники имеют приоритет. Этот сайт содержит дополнительные статьи, а не оригинальные работы.\n','Primary sources take precedence. This site contains supplementary articles, not the original works.\n')
+  + tr(lang,'Первоисточники имеют приоритет. Этот сайт содержит дополнительные статьи и дословные версии основных работ для чтения, не новые редакции.\n','Primary sources take precedence. This site contains supplementary articles and verbatim reading copies of the original works, not new editions.\n')
+  + '\n' + tr(lang,'Версии для чтения основных работ:','Reading editions of the original works:') + '\n' + local_lines + '\n'
   + '\n' + '\n'.join(
    f'- [{a["title"]}]({a["text_url"]}) — HTML: {a["url"]} | TXT: {a["text_url"]} | PDF: {a["pdf_url"]} — {a["description"]}'
    for a in articles if a['slug'] != 'about'
@@ -159,6 +174,8 @@ for lang in ('ru','en'):
   + '\n\nJSON: ' + url(lang,'catalog.json')
   + '\nCATALOGUE: ' + url(lang,'catalog/')
   + '\nOTHER LANGUAGE: ' + url('en' if lang == 'ru' else 'ru','llms.txt') + '\n'
+  + 'PROJECT CATALOGUE: ' + project_catalogue(lang) + '\n'
+  + 'PROJECT MACHINE INDEX: ' + PROJECT_INDEX + '\n'
  );
  rss=ET.Element('rss',version='2.0');channel=ET.SubElement(rss,'channel')
  for k,v in [('title',name(lang)),('link',url(lang)),('description',tr(lang,'Новые статьи о монофеноменализме и Модели явления','Articles on monophenomenalism and Model of the Phenomenon')),('language',lang)]:ET.SubElement(channel,k).text=v
