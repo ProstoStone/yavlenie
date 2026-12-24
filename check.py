@@ -341,7 +341,11 @@ for lang in ('ru','en'):
   assert schema['citation']==[u for _,u in sources(lang)],(lang,article['slug'],'official citations changed')
  for p in directory.rglob('*.html'):
   if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
-  footer=p.read_text().split('<footer>',1)[1]
+  html=p.read_text()
+  header=html.split('<header',1)[1].split('</header>',1)[0]
+  footer=html.split('<footer>',1)[1]
   project_link='<a href="'+project_catalogue(lang)+'">'+('All projects' if lang=='en' else 'Все проекты')+'</a>'
-  assert footer.count(project_link)==1,(lang,p,'missing or duplicate same-tab project portal link')
+  assert header.count(project_link)==1 and footer.count(project_link)==0,(lang,p,'project portal must appear once in the header')
+  assert 'https://prostostone.github.io/map/' not in header,(lang,p,'former semantic-map header link retained')
+  assert 'https://prostostone.github.io/map/' in footer,(lang,p,'semantic map footer reference lost')
 print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')
