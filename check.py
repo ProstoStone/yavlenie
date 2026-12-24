@@ -320,6 +320,7 @@ for lang in ('ru','en'):
  llms=(directory/'llms.txt').read_text()
  cat=json.loads((directory/'catalog.json').read_text())
  assert cat['reading_editions']==editions and len(editions)==3
+ assert project_catalogue(lang)=='https://prostostone.github.io/'+('#en' if lang=='en' else '')
  assert cat['project_catalogue']==project_catalogue(lang) and cat['project_index']==PROJECT_INDEX
  for machine_index in (guide,llms):
   assert project_catalogue(lang) in machine_index and PROJECT_INDEX in machine_index
@@ -337,5 +338,6 @@ for lang in ('ru','en'):
  for p in directory.rglob('*.html'):
   if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
   footer=p.read_text().split('<footer>',1)[1]
-  assert 'href="'+project_catalogue(lang)+'"' in footer,(lang,p,'missing project catalogue')
+  project_link='<a href="'+project_catalogue(lang)+'">'+('All projects' if lang=='en' else 'Все проекты')+'</a>'
+  assert footer.count(project_link)==1,(lang,p,'missing or duplicate same-tab project portal link')
 print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')
