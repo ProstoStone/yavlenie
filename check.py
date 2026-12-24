@@ -332,7 +332,7 @@ for lang in ('ru','en'):
    assert 'href="'+e['html']+'"' in nav,(lang,article['slug'],'missing local work')
    assert 'href="'+e['official_html']+'"' in nav,(lang,article['slug'],'missing official work')
    assert nav.index(e['html'])<nav.index(e['official_html'])
-  schema=json.loads(re.search(r'<script type="application/ld\\+json">(.*?)</script>',s,re.S)[1])
+  schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)[1])
   assert schema['citation']==[u for _,u in sources(lang)],(lang,article['slug'],'official citations changed')
  for p in directory.rglob('*.html'):
   if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
