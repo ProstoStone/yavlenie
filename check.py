@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
 import json,re
-from build import OUT,BASE,PREFIX
+from build import OUT,BASE,PREFIX,PORTAL_RETURN_SCRIPT
 from pdf_export import pdf_path
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.links=[];self.ids=set();self.h1=0;self.canon=[];self.json=False;self.scripts=[]
@@ -17,7 +17,7 @@ class Page(HTMLParser):
   if t=='script':
    self.json=a.get('type')=='application/ld+json'
    assert self.json or (a.get('id')=='reading-theme' and 'src' not in a) or (
-    a.get('src')==PREFIX+'assets/reader-audio.js?v=audio-reader-20261112' and 'defer' in a
+    a.get('src') in (PREFIX+'assets/reader-audio.js?v=audio-reader-20261112',PORTAL_RETURN_SCRIPT) and 'defer' in a
    )
  def handle_endtag(self,t):
   if t=='script':self.json=False
@@ -25,7 +25,10 @@ class Page(HTMLParser):
   if self.json:json.loads(s)
 pages={}
 for p in OUT.rglob('*.html'):
- q=Page();q.feed(p.read_text());assert q.h1==1,(p,q.h1);assert len(q.canon)==1;p.resolve();pages[p.resolve()]=q
+ s=p.read_text()
+ assert s.count('<script defer src="'+PORTAL_RETURN_SCRIPT+'"></script>')==1,(p,'portal return script')
+ assert s.count('data-portal-return-anchor')==1,(p,'portal return anchor')
+ q=Page();q.feed(s);assert q.h1==1,(p,q.h1);assert len(q.canon)==1;p.resolve();pages[p.resolve()]=q
 for p,q in pages.items():
  for href in q.links:
   u=urlsplit(href)
