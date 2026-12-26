@@ -179,3 +179,11 @@ html[data-reading-font=arial] .reading-page .prose h4{
 }
 @media print{.reader-audio-panel{display:none!important}}
 
+
+/* The home illustration replaces the orbit; the article layout is unchanged. */
+.hero-contrast{position:absolute;right:48px;bottom:48px;width:clamp(210px,19vw,252px);margin:0;z-index:2}
+.hero-contrast svg{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.hero-contrast figcaption{margin-top:7px;color:var(--muted);font-size:13px;line-height:1.35}
+.hero-contrast a:focus-visible{outline-offset:3px}
+@media(max-width:1099px){.hero-contrast{position:relative;right:auto;bottom:auto;margin:22px 0 0 auto}}
+@media(max-width:680px){.hero-contrast{width:min(190px,100%);margin:18px 0 0 auto}}
