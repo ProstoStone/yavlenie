@@ -179,16 +179,25 @@ html[data-reading-font=arial] .reading-page .prose h4{
 }
 @media print{.reader-audio-panel{display:none!important}}
 
-
-/* Keep the selected home illustration separate from the article layout. */
-.hero-contrast{position:absolute;right:48px;top:137px;width:clamp(242px,24vw,310px);margin:0;z-index:2}
-.hero-contrast svg{display:block;width:100%;height:auto;border:1px solid var(--line);--contrast-pale:var(--paper);--contrast-mid:var(--muted);--contrast-deep:var(--ink)}
-html[data-theme="dark"] .hero-contrast svg{--contrast-pale:var(--ink);--contrast-mid:var(--muted);--contrast-deep:var(--paper)}
-.hero-contrast figcaption{margin-top:7px;padding-top:7px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.35}
-.hero-contrast a:focus-visible{outline-offset:3px}
-@media(min-width:1050px) and (max-width:1199px){.hero-contrast{right:36px;width:242px}}
-@media(max-width:1049px){.hero-contrast{position:relative;right:auto;top:auto;width:min(310px,100%);margin:24px 0 0 auto}}
-@media(max-width:680px){.hero-contrast{margin:22px auto 0}}
-@media(min-width:850px) and (max-width:1049px){
- html[lang=ru] .hero-contrast{position:absolute;right:44px;top:125px;width:clamp(225px,27.5vw,280px);margin:0}
+/* Decorative layer: it never takes up space or receives pointer events. */
+.hero{isolation:isolate}
+.hero-contrast{
+ position:absolute;z-index:-1;pointer-events:none;display:block;
+ right:-8px;top:56%;transform:translateY(-50%);
+ width:clamp(355px,42vw,540px);height:auto;opacity:.64;
+ mask-image:linear-gradient(112deg,transparent 4%,#000 64%);
+ --contrast-pale:var(--paper);--contrast-mid:var(--muted);--contrast-deep:var(--ink)
 }
+html[data-theme="dark"] .hero-contrast{
+ --contrast-pale:var(--ink);--contrast-mid:var(--muted);--contrast-deep:var(--paper)
+}
+@media(max-width:1050px){
+ .hero-contrast{right:-16px;opacity:.36}
+}
+@media(max-width:680px){
+ .hero-contrast{
+  width:clamp(265px,80vw,420px);right:-25px;top:54%;opacity:.16;
+  mask-image:linear-gradient(112deg,transparent 0%,#000 70%)
+ }
+}
+@media print{.hero-contrast{display:none}}
