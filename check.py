@@ -194,6 +194,20 @@ for lang,slug,page in editions:
  assert page_html.count('class="pdf-download" href="'+pdf_url+'"')>=1,(page,lang)
  assert '<link rel="alternate" type="application/pdf" href="'+pdf_url+'">' in page_html
  assert any(p.get('/Annots') for p in reader.pages),('Missing PDF links',pdf)
+# The original-work TXT exports preserve the HTML prose, apart from the six known
+# inline-emphasis word boundaries repaired only in the Russian Working Map.
+from original_works import WORKING_MAP_RU_TXT_WORDS
+for lang in ('ru','en'):
+ directory=OUT/('en/' if lang=='en' else '')
+ for w in WORKS:
+  slug=w['slug']
+  html_text=(directory/'works'/slug/'index.html').read_text()
+  expected=plain(re.search(r'<div class="prose">(.*?)</div><section class="source-note">',html_text,re.S)[1])
+  if lang=='ru' and slug=='working-map':
+   for broken,whole in WORKING_MAP_RU_TXT_WORDS:
+    assert expected.count(broken)==1,(lang,slug,broken)
+    expected=expected.replace(broken,whole,1)
+  assert (directory/'text'/('work-'+slug+'.txt')).read_text()==expected+'\n',(lang,slug,'TXT differs from HTML')
 # Both reading languages and original-work editions expose a static theme button
 # immediately after their PDF download link; JavaScript binds it to the shared theme.
 for lang in ('ru', 'en'):

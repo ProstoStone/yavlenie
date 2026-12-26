@@ -12,6 +12,23 @@ class Text(HTMLParser):
  def handle_data(self,s):self.parts.append(s)
 def plain(s):
  p=Text();p.feed(s);return ' '.join(' '.join(p.parts).split())
+# Inline emphasis in the Russian Working Map can split a single word in plain().
+# Repair only the six known TXT-export boundaries; leave HTML, PDF and all other editions untouched.
+WORKING_MAP_RU_TXT_WORDS = (
+ ('про являет', 'проявляет'),
+ ('построе ния', 'построения'),
+ ('смыс л', 'смысл'),
+ ('п р имеры', 'примеры'),
+ ('явлени я', 'явления'),
+ ('с пециальный', 'специальный'),
+)
+def work_text(body,slug,lang):
+ text=plain(body)
+ if slug=='working-map' and lang=='ru':
+  for broken,whole in WORKING_MAP_RU_TXT_WORDS:
+   assert text.count(broken)==1,('Unexpected Working Map TXT boundary',broken)
+   text=text.replace(broken,whole,1)
+ return text
 def fragment(name):
  s=(ROOT/'originals'/name).read_text()
  a=re.search(r'<article[^>]*>(.*?)</article>',s,re.S)
@@ -59,7 +76,7 @@ def publish_works(g,lang):
   schema={'@context':'https://schema.org','@type':'ScholarlyArticle','headline':title,'author':{'@type':'Person','name':author},'inLanguage':lang,'url':url(lang,path),'isBasedOn':original,'workTranslation':{'@type':'ScholarlyArticle','url':url('en' if lang=='ru' else 'ru',path)}}
   schema['encoding']={'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':pdf,'inLanguage':lang}
   write(local(lang,path+'index.html'),layout(lang,title,desc,path,content,schema,url(lang,txt),pdf_url=pdf))
-  write(local(lang,txt),plain(body)+'\n')
+  write(local(lang,txt),work_text(body,w['slug'],lang)+'\n')
  title=tr(lang,'Основные работы','Original works')
  desc=tr(lang,'Три работы Романа Дудникова. Полные тексты для последовательного чтения.','Three works by Roman Dudnikov. Complete texts for uninterrupted reading.')
  secondary='https://model-of-the-phenomenon.starryadage.chatgpt.site/'+('ru/' if lang=='ru' else '')
