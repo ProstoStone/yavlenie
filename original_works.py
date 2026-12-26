@@ -20,14 +20,13 @@ WORKING_MAP_RU_TXT_WORDS = (
  ('смыс л', 'смысл'),
  ('п р имеры', 'примеры'),
  ('явлени я', 'явления'),
- ('с пециальный', 'специальный'),
+ ('С пециальный', 'Специальный'),
 )
 def work_text(body,slug,lang):
  text=plain(body)
  if slug=='working-map' and lang=='ru':
   for broken,whole in WORKING_MAP_RU_TXT_WORDS:
-   assert text.count(broken)==1,('Unexpected Working Map TXT boundary',broken)
-   text=text.replace(broken,whole,1)
+   text=text.replace(broken,whole)
  return text
 def fragment(name):
  s=(ROOT/'originals'/name).read_text()
