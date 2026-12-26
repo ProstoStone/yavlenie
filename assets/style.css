@@ -180,10 +180,12 @@ html[data-reading-font=arial] .reading-page .prose h4{
 @media print{.reader-audio-panel{display:none!important}}
 
 
-/* The home illustration replaces the orbit; the article layout is unchanged. */
-.hero-contrast{position:absolute;right:48px;bottom:48px;width:clamp(210px,19vw,252px);margin:0;z-index:2}
-.hero-contrast svg{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.hero-contrast figcaption{margin-top:7px;color:var(--muted);font-size:13px;line-height:1.35}
+/* Keep the selected home illustration separate from the article layout. */
+.hero-contrast{position:absolute;right:48px;top:137px;width:clamp(242px,24vw,310px);margin:0;z-index:2}
+.hero-contrast svg{display:block;width:100%;height:auto;--contrast-pale:var(--detail-wash,#f0e9e0);--contrast-mid:#b9aea3;--contrast-deep:#38322e;--contrast-sample:#968a7e}
+html[data-theme="dark"] .hero-contrast svg{--contrast-pale:#867568;--contrast-mid:#5d5147;--contrast-deep:var(--detail-wash,#26221d);--contrast-sample:#6b5c50}
+.hero-contrast figcaption{margin-top:7px;padding-top:7px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.35}
 .hero-contrast a:focus-visible{outline-offset:3px}
-@media(max-width:1099px){.hero-contrast{position:relative;right:auto;bottom:auto;margin:22px 0 0 auto}}
-@media(max-width:680px){.hero-contrast{width:min(190px,100%);margin:18px 0 0 auto}}
+@media(min-width:1050px) and (max-width:1199px){.hero-contrast{right:36px;width:242px}}
+@media(max-width:1049px){.hero-contrast{position:relative;right:auto;top:auto;width:min(310px,100%);margin:24px 0 0 auto}}
+@media(max-width:680px){.hero-contrast{margin:22px auto 0}}
