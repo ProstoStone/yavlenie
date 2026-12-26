@@ -78,7 +78,7 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
 <title>{E(title)} — {n}</title><meta name="description" content="{E(desc,quote=True)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-snippet:-1,max-image-preview:large'}"><link rel="canonical" href="{canonical}">{alts}
 <script id="reading-theme">{theme_script}</script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-logo-20261112">
-<link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-contrast-demo-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
+<link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-contrast-cut-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
 {f'<script defer src="{PREFIX}assets/reader-audio.js?v=audio-reader-20261112"></script>' if text_path else ''}
 <script defer src="{PORTAL_RETURN_SCRIPT}"></script>
 <link rel="alternate" type="application/rss+xml" title="{n}" href="{url(lang,'feed.xml')}">
@@ -106,7 +106,16 @@ for lang in ('ru','en'):
  publish_works(globals(),lang)
  articles=sorted([a for a in items if a['lang']==lang],key=lambda a:ORDER.index(a['slug']) if a['slug'] in ORDER else len(ORDER))
  home=f'''<section class="hero"><p class="eyebrow">{tr(lang,'МОНОФЕНОМЕНАЛИЗМ И МОДЕЛЬ ЯВЛЕНИЯ','MONOPHENOMENALISM AND MODEL OF THE PHENOMENON')}</p><h1>{tr(lang,'Всё есть одно явление.<em>Различия не требуют второго мира.</em>','Everything is one phenomenon.<em>Differences don\'t require another world.</em>')}</h1><div class="hero-bottom"><p>{tr(lang,'Кто выбирает? Где возникает ошибка?<br>Что значит свобода, которую не нужно даже принимать?<br>Страх, ответственность, привычное «я» и повседневный опыт —<br>через монофеноменализм и «Модель явления».','Who makes a choice? What makes something a mistake?<br>What does it mean to be free without even having to accept freedom?<br>Fear, responsibility, the familiar “I,” and everyday experience —<br>explored through monophenomenalism and <em>Model of the Phenomenon</em>.')}</p><a class="button" href="{href(lang,'start/')}">{tr(lang,'Начать знакомство','Start exploring')} ↗</a></div><figure class="hero-contrast">
-  <svg viewBox="0 0 320 207" role="img" aria-label="{tr(lang,'Три одинаково серых прямоугольника выглядят по-разному на светлом, среднем и тёмном фоне.','Three identical grey rectangles look different against light, mid-tone and dark backgrounds.')}"><rect width="320" height="207" fill="var(--contrast-pale, #f0e9e0)"/><path d="M119 0h83v207h-83z" fill="var(--contrast-mid, #b9aea3)"/><path d="M203 0h117v207H203z" fill="var(--contrast-deep, #38322e)"/><path d="M119 46h82v115h-82z" fill="var(--contrast-sample, #968a7e)"/><path d="M203 46h79v115h-79z" fill="var(--contrast-sample, #968a7e)"/><path d="M46 46h72v115H46z" fill="var(--contrast-sample, #968a7e)"/></svg>
+  <svg viewBox="0 0 320 207" role="img" aria-label="{tr(lang,'Три прямоугольника разной светлоты вырезаны из фона и переставлены: тёмный слева, светлый посередине, серый справа.','Three rectangles of different shades are cut out and rearranged: dark on the left, light in the middle, grey on the right.')}">
+    <g fill-rule="evenodd">
+      <path d="M0 0h120v207H0zM38 46h82v115H38z" fill="var(--contrast-pale)"/>
+      <path d="M120 0h82v207h-82zM120 46h82v115h-82z" fill="var(--contrast-mid)"/>
+      <path d="M202 0h118v207H202zM202 46h82v115h-82z" fill="var(--contrast-deep)"/>
+    </g>
+    <rect x="38" y="46" width="82" height="115" fill="var(--contrast-deep)"/>
+    <rect x="120" y="46" width="82" height="115" fill="var(--contrast-pale)"/>
+    <rect x="202" y="46" width="82" height="115" fill="var(--contrast-mid)"/>
+  </svg>
   <figcaption><a href="{href(lang,'gradient/')}">{tr(lang,'Как из градиента получается картина','How a gradient becomes a picture')}</a></figcaption>
 </figure></section>
 <section class="intro"><span class="eyebrow">{tr(lang,'ОДНА ТОЧКА ВХОДА','A PLACE TO BEGIN')}</span><p>{tr(lang,'Множество вещей. Множество различий.<br>Одно явление.',"Many things. Many distinctions.<br>One phenomenon.")}</p><a href="{href(lang,'works/')}">{tr(lang,'Перейти к исходным работам →','Explore the original works →')}</a></section>
