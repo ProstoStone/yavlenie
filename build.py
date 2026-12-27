@@ -77,7 +77,7 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
  return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)} — {n}</title><meta name="description" content="{E(desc,quote=True)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-snippet:-1,max-image-preview:large'}"><link rel="canonical" href="{canonical}">{alts}
 <script id="reading-theme">{theme_script}</script>
-<link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-logo-20261112">
+<link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-rounded-20261224">
 <link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-gradient-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
 {f'<script defer src="{PREFIX}assets/reader-audio.js?v=audio-reader-20261112"></script>' if text_path else ''}
 <script defer src="{PORTAL_RETURN_SCRIPT}"></script>
