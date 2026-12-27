@@ -70,6 +70,13 @@ for lang in ('ru','en'):
    assert f'hreflang="{other}" href="{url(other,path)}"' in s
   assert 'noindex' not in s
   assert '{{figure:' not in s
+  if path in [slug+'/' for slug in ALL_SLUGS]+WORK_PATHS:
+   data=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)[1])
+   assert data.get('@type') in ('Article','ScholarlyArticle'),(lang,path,'work or article metadata missing')
+   rel_key='workTranslation' if lang=='ru' else 'translationOfWork'
+   other_key='translationOfWork' if lang=='ru' else 'workTranslation'
+   other_lang='en' if lang=='ru' else 'ru'
+   assert data.get(rel_key,{}).get('url')==url(other_lang,path) and other_key not in data,(lang,path,'incorrect original/translation relationship')
  for f in ('feed.xml','catalog.json','llms.txt'):
   assert (OUT/('en' if lang=='en' else '')/f).exists()
  for slug in ORDER:
