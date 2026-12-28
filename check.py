@@ -345,7 +345,7 @@ for lang in ('ru','en'):
  llms=(directory/'llms.txt').read_text()
  cat=json.loads((directory/'catalog.json').read_text())
  assert cat['reading_editions']==editions and len(editions)==3
- assert project_catalogue(lang)=='https://prostostone.github.io/'+('#en' if lang=='en' else '')
+ assert project_catalogue(lang)=='https://prostostone.github.io/'+('en/' if lang=='en' else '')
  assert cat['project_catalogue']==project_catalogue(lang) and cat['project_index']==PROJECT_INDEX
  for machine_index in (guide,llms):
   assert project_catalogue(lang) in machine_index and PROJECT_INDEX in machine_index
@@ -368,5 +368,5 @@ for lang in ('ru','en'):
   project_link='<a href="'+project_catalogue(lang)+'">'+('All projects' if lang=='en' else 'Все проекты')+'</a>'
   assert header.count(project_link)==1 and footer.count(project_link)==0,(lang,p,'project portal must appear once in the header')
   assert 'https://prostostone.github.io/map/' not in header,(lang,p,'former semantic-map header link retained')
-  assert 'https://prostostone.github.io/map/' in footer,(lang,p,'semantic map footer reference lost')
+  assert 'href="https://prostostone.github.io/map/'+('en.html' if lang=='en' else '')+'"' in footer,(lang,p,'semantic map footer reference lost')
 print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')
