@@ -39,7 +39,7 @@ The Model of the Phenomenon does not introduce such a foundation. “Phenomenon�
 
 The word “something” tells us nothing about the form of what is occurring. But failing to describe a form does not mean that we have discovered something formless. “We do not yet know what this is” and “we have established that it has no determinate character” are different claims.
 
-That is why the phrase “without a description, the phenomenon does not exist” needs qualification. Without further description, the word does not tell us exactly what is being considered. What is happening need not wait to be named. The model does not posit another, “pure” phenomenon existing separately behind a particular experience.
+That is why the phrase “without a description, the phenomenon does not exist” needs qualification. Without further description, the word does not tell us exactly what is being considered. What is happening need not wait to be named. The model does not posit another, “pure” phenomenon existing separately behind a particular instance of experiencing.
 
 ## Why the model speaks of experiencing
 

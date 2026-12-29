@@ -55,7 +55,7 @@ No. That conclusion would be far too quick.
 
 Our assertions about reality, and the ways we test them, are available to us within experience. This gives us a reason to examine the role of experiencing in our descriptions of the world.
 
-But the fact that an assertion about an object is given in experience **does not logically entail** that the object cannot exist independently of a particular experience.
+But the fact that an assertion about an object is given in experience **does not logically entail** that the object cannot exist independently of a particular instance of experiencing.
 
 Monophenomenalism does not prove the absence of the external world. It proposes that we not treat an independently existing external source as a compulsory starting assumption unless the need for that assumption has been argued for.
 
@@ -67,7 +67,7 @@ There is no need to reject science or call matter an illusion. Physics, biology,
 
 ## The position and the model are not the same thing
 
-This approach has two connected but different works.
+The position and the model are set out in two related but distinct works.
 
 **Monophenomenalism** states the starting philosophical position: everything that exists is considered one phenomenon. It discusses why one might adopt that position, where the available arguments run out, and what remains open.
 
@@ -349,7 +349,7 @@ Losing a job can be a serious real-world problem. It affects money, relationship
 
 But the conclusion “I'm worthless” is not a necessary logical consequence of being dismissed.
 
-To reach it, one must add a criterion: “A person has value only if they achieve a certain kind of success.”
+To reach it, one must add a criterion: “A person has value only if they achieve a certain kind of success.” And one must also assume that losing the job means the absence of such success.
 
 We can investigate where that criterion comes from, what it leads to, and how it relates to other values.
 
