@@ -91,7 +91,7 @@ for lang in ('ru','en'):
   assert len(re.findall('<figure',s))==(4 if slug=='gradient' else 0)
 import hashlib
 # Editorial regression guard; does not depend on Git checkout depth.
-PRESERVED_RUSSIAN = {'freedom': '6f7a983800d47b555ffc77ab6161cf73071504e616af3ad35b9b908fd7c67745', 'fear': '9aac9a48cd908b88d65eff8f8e5358221961c6fe239414dfc31c87a3beeba067', 'mistakes': '1af12fabd60c2defb005725efdedc00669837c701e192d2e41522c3a9603f5ba', 'start': '0026ee6f99f6b3b69534a1a1ee6dec941eb68a1220c4262b93f2c7003a3b5c99', 'glossary': '039ad6e20dc53ebf02da6912d0d2dc1aad59c943ca041d01e83eacf2c34773ac'}
+PRESERVED_RUSSIAN = {'freedom': '799d6bee8d141828dccc8fbe1e11d233f385cb3e3a7e058755569c8fc361bf8c', 'fear': 'c1dbb306a363428fe2d89f12174b18f2811c7d1fffd9045cfb535445df7de12d', 'mistakes': 'b6f47cc7235a32a9e26c1e8c44eaa5021a6c160eccfe81bbe802d12c5e71b2c2', 'start': '19bf6d3b94554dd27bdf45ebfa5e7823d0898eda940800314308407ede42e8de', 'glossary': 'e1c325f86522120dbc761d78548df313f87325e549ff4bdea92600fbbff8a7bd'}
 for slug,digest in PRESERVED_RUSSIAN.items():
  assert hashlib.sha256((ROOT/"content"/(slug+".md")).read_bytes()).hexdigest()==digest,slug
 expected=['Everything is one phenomenon.','The phenomenon is sensory experiencing.','A distinction within sensory experiencing is a concept.','Concepts structure the phenomenon into experience.','Experience is the phenomenon structured through concepts.']

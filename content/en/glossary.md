@@ -3,7 +3,7 @@ Clear explanations of key terms, with examples, distinctions in meaning, and the
 Reference
 2026-11-04
 
-Ordinary words sometimes become surprisingly difficult when we use them to describe experiencing itself. “I see a tree,” “this is a real thing,” “I made a decision,” “my life has meaning”—these phrases rarely need explaining in everyday conversation. The philosophical question begins when we ask what we have already assumed by saying them.
+Ordinary words sometimes become surprisingly difficult when we use them to describe experiencing itself. “I see a tree,” “this is a real thing,” “I made a decision,” “my life has meaning”-these phrases rarely need explaining in everyday conversation. The philosophical question begins when we ask what we have already assumed by saying them.
 
 *Model of the Phenomenon* offers a particular vocabulary for investigating those assumptions. It is not an attempt to replace every familiar word with a new one. It is a way of noticing distinctions that usually go unquestioned.
 
@@ -51,7 +51,7 @@ Imagine a conversation: two voices are heard as two voices even though the conve
 
 **In the model:** everything experienced, including sensations, emotions, thoughts, and states.
 
-The name can be misleading: it may sound as if only the five senses—sight, hearing, touch, taste, and smell—are meant. But remembering, worrying, imagining tomorrow, and thinking “I doubt” also count as experiencing in the model.
+The name can be misleading: it may sound as if only the five senses-sight, hearing, touch, taste, and smell-are meant. But remembering, worrying, imagining tomorrow, and thinking “I doubt” also count as experiencing in the model.
 
 When you feel cold and remember a previous winter, the cold and the memory are different. The model does not make them one physical process or erase the difference between them. It investigates them as distinguishable within experiencing.
 
@@ -123,7 +123,7 @@ The fact that experiencing is given as a starting point for inquiry does not aut
 
 ## The “I” and the subject
 
-“I see,” “I remember,” “this belongs to me”—these are necessary and intelligible expressions in everyday life. A person differs from other people and has a body, a history, a name, and relationships.
+“I see,” “I remember,” “this belongs to me”-these are necessary and intelligible expressions in everyday life. A person differs from other people and has a body, a history, a name, and relationships.
 
 But what exactly does “I” designate when made into a philosophical question?
 
@@ -151,7 +151,7 @@ No.
 
 When you see a tree, you can scientifically investigate its growth, its cells, and its interactions with light. Such explanations remain useful, testable, and significant.
 
-Monophenomenalism directs our attention elsewhere: every justification available to us—observation, experiment, logical inference—is formulated and assessed within experience. This **does not entail** that an object existing independently of a particular experience has been proved not to exist.
+Monophenomenalism directs our attention elsewhere: every justification available to us-observation, experiment, logical inference-is formulated and assessed within experience. This **does not entail** that an object existing independently of a particular experience has been proved not to exist.
 
 **Reading rule:** “the independent external world is not introduced as a compulsory starting foundation” is not equivalent to “the external world has been proved absent.” The model does not require us to declare matter imaginary.
 
@@ -185,7 +185,7 @@ A kettle heats water. Rain makes clothes wet. Medicine affects someone's conditi
 
 The model does not ask us to abandon such explanations.
 
-Instead it asks: when we say “cause” and “effect,” which distinctions are already involved—“earlier and later,” “condition and outcome,” “what would have happened otherwise”?
+Instead it asks: when we say “cause” and “effect,” which distinctions are already involved-“earlier and later,” “condition and outcome,” “what would have happened otherwise”?
 
 In this vocabulary causality is considered within experience, not as a separately established law that must govern the phenomenon *from outside*.
 
@@ -259,7 +259,7 @@ But the second statement already attributes a special nature to it.
 
 The same happens with “outside space,” “without a cause,” “without a subject,” or “absolutely free,” if such phrases are understood as a list of properties belonging to a mysterious entity.
 
-**The rule is symmetrical:** we must not ascribe positive properties to the phenomenon without grounds, but neither may we declare their opposites—timelessness, spacelessness, absolute absence of causality—to be proven.
+**The rule is symmetrical:** we must not ascribe positive properties to the phenomenon without grounds, but neither may we declare their opposites-timelessness, spacelessness, absolute absence of causality-to be proven.
 
 It is more precise to speak about the limits of *our description*: the model does not adopt time, space, causality, or a separate owner as compulsory independent foundations. This does not reveal a hidden nature of the phenomenon, not even a “nature of having no properties.”
 

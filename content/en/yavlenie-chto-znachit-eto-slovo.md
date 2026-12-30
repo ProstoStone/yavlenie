@@ -69,7 +69,7 @@ The word “phenomenon” also belongs to this description. We can begin our exp
 
 In everyday speech, rain, a rainbow, and a memory are different phenomena. This usage remains valid: it lets us distinguish, count, and investigate events.
 
-Monophenomenalism’s starting position — **“Everything that exists is a phenomenon. The phenomenon is one.”** — addresses a different question. It does not assemble many objects into one enormous object. Within this position, distinctions are not taken as already established independent first principles that must then be connected.
+Monophenomenalism’s starting position - **“Everything that exists is a phenomenon. The phenomenon is one.”** - addresses a different question. It does not assemble many objects into one enormous object. Within this position, distinctions are not taken as already established independent first principles that must then be connected.
 
 Thus, “one” does not mean “the same.” Declining to treat distinctions as independent first principles does not deny differences among people, things, and experiences.
 
@@ -84,9 +84,9 @@ Sources and further reading:
 
 “Явление” (yavlenie): the *Bolshoi universalnyi slovar russkogo yazyka* and *Bolshoi tolkovyi slovar russkogo yazyka*, available through Gramota.ru: [Source](https://gramota.ru/poisk?mode=slovari&query=явление)
 
-*Stanford Encyclopedia of Philosophy*, “Phenomenology”: [Source](https://plato.stanford.edu/entries/phenomenology/) — an example of a more specialized philosophical use of the term.
+*Stanford Encyclopedia of Philosophy*, “Phenomenology”: [Source](https://plato.stanford.edu/entries/phenomenology/) - an example of a more specialized philosophical use of the term.
 
-*Monophenomenalism*, *The Model of the Phenomenon*, and *Working Map* — the original works: [Source](https://prostostone.github.io/Monophenomenalism/index.html)
+*Monophenomenalism*, *The Model of the Phenomenon*, and *Working Map* - the original works: [Source](https://prostostone.github.io/Monophenomenalism/index.html)
 
 
 The dictionaries and the comparative philosophical reference are included to distinguish usages of the word, not to justify monophenomenalism’s starting position.

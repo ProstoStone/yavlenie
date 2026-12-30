@@ -166,7 +166,7 @@ Chapter 17, part of the Outer rather than the Inner Chapters, contains the celeb
 
 The story is especially valuable because the formula “all beings are one” does not settle it. The dispute involves real differences between humans and fish, access to states, the meaning of “from where” and “how,” reasons for ascribing happiness, and the right to reject that ascription. Philosophical interpretations range from criticism of a faulty argument to inquiry into perspectival knowledge and participation in the world. [9]
 
-Zhuangzi need not prove that he infallibly knows the fish's internal state. But Huizi's position—“because you are not a fish, you cannot know”—also involves a substantial additional assumption. The issue concerns the limits of knowledge, the possibility of indirect understanding, and how disputants tacitly establish standards for an acceptable answer.
+Zhuangzi need not prove that he infallibly knows the fish's internal state. But Huizi's position-“because you are not a fish, you cannot know”-also involves a substantial additional assumption. The issue concerns the limits of knowledge, the possibility of indirect understanding, and how disputants tacitly establish standards for an acceptable answer.
 
 Even within the Daoist tradition, “another's experience” is not resolved merely by invoking Dao. It remains a distinct question about perspectives, signs, communication, and what counts as knowledge.
 
@@ -202,7 +202,7 @@ This study does not attempt a detailed account of the Daoist canon, alchemy, the
 
 Can a complete ethics be deduced from *wuwei*? No. But it is equally wrong to say that Daoism contains no ethical preferences. The *Daodejing* values restraint, moderation, avoiding aggressive war, concern for life, and rejection of self-aggrandizement. The *Zhuangzi* criticizes the cruelty of dogmatic standards and violence against the diversity of living beings. At the same time, it can question familiar norms of what “ought” to be done, while the *Daodejing* sometimes permits paternalistic politics.
 
-This is no license to select only agreeable passages and dismiss the rest as irrelevant mistakes. Restraint can mean freedom from obsessive control—or a method of concealed domination. Flexibility can mean understanding circumstances—or evading responsibility. Naturalness can help someone avoid self-destruction—or become an excuse for injustice on the grounds that “such is the Way.”
+This is no license to select only agreeable passages and dismiss the rest as irrelevant mistakes. Restraint can mean freedom from obsessive control-or a method of concealed domination. Flexibility can mean understanding circumstances-or evading responsibility. Naturalness can help someone avoid self-destruction-or become an excuse for injustice on the grounds that “such is the Way.”
 
 For these reasons, applying Daoist thought to present-day problems requires further ethical and social arguments. Questions about care, justice, protection from violence, and the right to challenge a ruler are not answered by an attractive image of water alone.
 
@@ -332,7 +332,7 @@ Monophenomenalism makes it possible to pose a different question: why should the
 
 This move does not establish that a particular fish is happy or that a human knows its state infallibly. The question of which signs support attributing a state to a living creature remains substantive. Nor should a theory of monophenomenalism be attributed to Zhuangzi: his dialogue raises an epistemological problem within another context.
 
-Two legitimate results meet here. There is no requirement to accept independent “owners” of experiencing as an initial premise. At the same time, ways of understanding other beings must still be investigated—through behavior, communication, empathy, and testable knowledge. Refusal of a particular metaphysical assumption does not replace that inquiry.
+Two legitimate results meet here. There is no requirement to accept independent “owners” of experiencing as an initial premise. At the same time, ways of understanding other beings must still be investigated-through behavior, communication, empathy, and testable knowledge. Refusal of a particular metaphysical assumption does not replace that inquiry.
 
 ### 12. “Nothing to connect” and a possible resemblance in how questions are posed
 
@@ -433,7 +433,7 @@ One question does not cancel the other. The comparison therefore concludes not w
 
 [M3] “Working Map: Model of the Phenomenon and Monophenomenalism,” [working document](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html). A methodological commentary on the two original works, not a third independent foundational philosophical position.
 
-### Earlier articles in this series—explanations and comparisons, not additional primary sources
+### Earlier articles in this series-explanations and comparisons, not additional primary sources
 
 [R1] “Advaita Vedanta and monophenomenalism: two starting points,” [article](https://prostostone.github.io/yavlenie/en/advaita-monophenomenalism/).
 

@@ -21,7 +21,7 @@ This is a powerful answer. It offers no consolation postponed to another world. 
 
 And yet, after the rejection of inherited foundations, another question can be heard:
 
-**Why should existence require any affirmation at all—even the freest, most courageous, most creative affirmation?**
+**Why should existence require any affirmation at all-even the freest, most courageous, most creative affirmation?**
 
 Could the search for ultimate justification end, not because another justification has been created, but because justification is no longer required?
 
@@ -81,7 +81,7 @@ But another question now arises:
 
 What if the camel, the lion, and the child require no final evaluation on the part of the phenomenon as a whole?
 
-One may continue bearing a burden. One may revolt. One may play. One may pass from one to another—or undergo no discernible transformation.
+One may continue bearing a burden. One may revolt. One may play. One may pass from one to another-or undergo no discernible transformation.
 
 Within human life, these differences have different meanings and consequences. Yet it does not follow that the phenomenon itself must prefer one form over another.
 
@@ -93,7 +93,7 @@ Here begins the possibility of thinking a freedom that requires no transition in
 
 Nietzsche's most extreme test of life-affirmation is associated with eternal recurrence.
 
-In §341 of *The Gay Science*, he asks us to imagine that our life—with every joy, suffering, decision, and smallest detail—must recur again, innumerable times.
+In §341 of *The Gay Science*, he asks us to imagine that our life-with every joy, suffering, decision, and smallest detail-must recur again, innumerable times.
 
 This image admits different readings. It may be discussed as a thought experiment, a cosmological hypothesis, or a way of testing one's relationship to one's own existence. The precise status of eternal recurrence in Nietzsche remains a matter of interpretation.
 
@@ -151,7 +151,7 @@ Nor does it mean that the single phenomenon is a secret subject governing everyt
 
 The question of the Übermensch therefore changes shape.
 
-Instead of asking primarily which form of humanity ought to replace the old one, we ask on what grounds the phenomenon itself—within which human beings, change, higher and lower, desire and evaluation are distinguished—must conform to any form.
+Instead of asking primarily which form of humanity ought to replace the old one, we ask on what grounds the phenomenon itself-within which human beings, change, higher and lower, desire and evaluation are distinguished-must conform to any form.
 
 Suppose a person creates new values.
 
@@ -227,7 +227,7 @@ We therefore cannot portray his philosophy as a prison of necessity from which m
 
 Perhaps, at this level, Nietzsche has no need for an “after” at all.
 
-Yet his philosophy retains another dimension: pronounced evaluations of particular ways of existing. Strength, creativity, the capacity to affirm, self-overcoming, the art of giving style to one's character—all have special significance for him.
+Yet his philosophy retains another dimension: pronounced evaluations of particular ways of existing. Strength, creativity, the capacity to affirm, self-overcoming, the art of giving style to one's character-all have special significance for him.
 
 This is not necessarily a universal command. Nietzsche need not believe that everyone should embody the same ideal in the same way. Yet his images can easily be turned into a modern order: “Become stronger. Overcome yourself. Learn to say Yes to life.” Our question concerns chiefly **whether such an order must bind the reader**, not whether Nietzsche failed to see the innocence of becoming.
 
@@ -279,7 +279,7 @@ They may devote years to an ambitious undertaking, seek recognition, struggle wi
 
 They do not thereby suffer a metaphysical fall from absolute freedom.
 
-They simply live—with all the distinctions that make their life what it is.
+They simply live-with all the distinctions that make their life what it is.
 
 If freedom requires the absence of desire, it depends upon desire.
 
@@ -389,7 +389,7 @@ Instead of searching for a form of existence liberated from an earlier dependenc
 
 These questions do not make Nietzsche wrong.
 
-But they change the direction of philosophical inquiry. **You can grow from curiosity about life rather than hatred of who you are today.** Self-overcoming can be a fascination, an act of creation, or a response to a concrete challenge—not a compulsory examination in deserving to exist.
+But they change the direction of philosophical inquiry. **You can grow from curiosity about life rather than hatred of who you are today.** Self-overcoming can be a fascination, an act of creation, or a response to a concrete challenge-not a compulsory examination in deserving to exist.
 
 In Nietzsche we encounter a profound critique of inherited foundations and an equally profound effort to think human greatness after their collapse.
 
@@ -397,7 +397,7 @@ Here we investigate the possibility that the very requirement of greatness need 
 
 This is not proof of philosophical superiority.
 
-It is a different way of posing the problem—and perhaps another limit of the same movement of thought.
+It is a different way of posing the problem-and perhaps another limit of the same movement of thought.
 
 ## After the Übermensch
 
@@ -475,12 +475,12 @@ It is the freedom not even to become one.
 
 The main Nietzsche texts on which this comparison draws are:
 
-1. [*Thus Spoke Zarathustra*](https://www.gutenberg.org/files/1998/1998-h/1998-h.htm) — Prologue, §§3–4; Part I, “On the Three Metamorphoses.”
-2. [*Beyond Good and Evil*](https://www.gutenberg.org/files/4363/4363-h/4363-h.htm) — §21.
-3. [*On the Genealogy of Morality*](https://www.gutenberg.org/files/52319/52319-h/52319-h.htm) — First Essay, §13.
-4. [*The Gay Science*, Book IV](https://teachers.americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-fourth-sanctus-januarius) — §§290, 341.
-5. [*Twilight of the Idols*](https://www.gutenberg.org/files/52263/52263-h/52263-h.htm) — “The Four Great Errors,” §§7–8.
-6. [Stanford Encyclopedia of Philosophy: Nietzsche](https://plato.stanford.edu/entries/nietzsche/) — scholarly context for interpretations of self-fashioning, affirmation, and eternal recurrence.
+1. [*Thus Spoke Zarathustra*](https://www.gutenberg.org/files/1998/1998-h/1998-h.htm) - Prologue, §§3–4; Part I, “On the Three Metamorphoses.”
+2. [*Beyond Good and Evil*](https://www.gutenberg.org/files/4363/4363-h/4363-h.htm) - §21.
+3. [*On the Genealogy of Morality*](https://www.gutenberg.org/files/52319/52319-h/52319-h.htm) - First Essay, §13.
+4. [*The Gay Science*, Book IV](https://teachers.americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-fourth-sanctus-januarius) - §§290, 341.
+5. [*Twilight of the Idols*](https://www.gutenberg.org/files/52263/52263-h/52263-h.htm) - “The Four Great Errors,” §§7–8.
+6. [Stanford Encyclopedia of Philosophy: Nietzsche](https://plato.stanford.edu/entries/nietzsche/) - scholarly context for interpretations of self-fashioning, affirmation, and eternal recurrence.
 
 The proposed response draws on the starting position of *Monophenomenalism* and on the definitions in *Model of the Phenomenon*, especially the discussions of the “I,” liberation, freedom, causality, responsibility, and meaning. Links to the three original works appear below the article.
 

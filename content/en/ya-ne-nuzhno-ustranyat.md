@@ -27,7 +27,7 @@ Monophenomenalism prescribes no such work. A weaker sense of “I” does not pr
 
 How someone experiences themselves can vary. At times the “I” stands out as a clear center of events; at others, a person is absorbed in an activity and scarcely thinks about themselves. Sometimes a sense of being an observer arises; sometimes the usual point of reference loses its definition. All this can be investigated. But none of these states needs to be granted the privilege of being the final truth about how experiencing ought to be.
 
-Allowing the “I” a place in experience does not mean committing to keep it unchanged. Monophenomenalism does not demand that the everyday “I” be changed or eliminated. It may remain, change, recede from attention, or reappear—without any special philosophical instruction.
+Allowing the “I” a place in experience does not mean committing to keep it unchanged. Monophenomenalism does not demand that the everyday “I” be changed or eliminated. It may remain, change, recede from attention, or reappear-without any special philosophical instruction.
 
 What changes, above all, is its status within an explanation: the “I” is not taken as an independent first principle. This is not an instruction to weaken the sense of self. Someone can still experience themselves distinctly as a person without treating that experience as proof of a separate owner of the phenomenon.
 

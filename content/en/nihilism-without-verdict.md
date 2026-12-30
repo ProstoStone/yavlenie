@@ -35,7 +35,7 @@ Life is meaningless.
 
 But before accepting it, we should ask:
 
-**What exactly has been discovered—the absence of meaning, or the world's failure to meet our demand that it have meaning?**
+**What exactly has been discovered-the absence of meaning, or the world's failure to meet our demand that it have meaning?**
 
 These are not the same question.
 
@@ -731,11 +731,11 @@ And if there is no need to hold on, perhaps there is no need to fall.
 
 ## Sources and the philosophical status of the comparison
 
-1. [Friedrich Nietzsche, the posthumous compilation *The Will to Power*](https://www.gutenberg.org/files/52914/52914-h/52914-h.htm) — material on nihilism, purpose, unity, truth, and the devaluation of the highest values. This compilation is not a completed book prepared by Nietzsche for publication.
-2. [Stanford Encyclopedia of Philosophy: The Meaning of Life](https://plato.stanford.edu/entries/life-meaning/) — different philosophical grounds for denying life's meaning.
-3. [Stanford Encyclopedia of Philosophy: Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) — nihilism, life-affirmation, and the revaluation of values.
-4. [Internet Encyclopedia of Philosophy: Nihilism](https://iep.utm.edu/nihilism/) — historical and philosophical varieties of nihilism.
+1. [Friedrich Nietzsche, the posthumous compilation *The Will to Power*](https://www.gutenberg.org/files/52914/52914-h/52914-h.htm) - material on nihilism, purpose, unity, truth, and the devaluation of the highest values. This compilation is not a completed book prepared by Nietzsche for publication.
+2. [Stanford Encyclopedia of Philosophy: The Meaning of Life](https://plato.stanford.edu/entries/life-meaning/) - different philosophical grounds for denying life's meaning.
+3. [Stanford Encyclopedia of Philosophy: Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) - nihilism, life-affirmation, and the revaluation of values.
+4. [Internet Encyclopedia of Philosophy: Nihilism](https://iep.utm.edu/nihilism/) - historical and philosophical varieties of nihilism.
 
 The proposed response draws on *Monophenomenalism* and *Model of the Phenomenon*, especially their discussions of death, freedom, causality, meaning, value, the subject, and error. Direct links to the original works appear below the article.
 
-The transition proposed here—from a critique of negative nihilism to freedom from mandatory meaning—is a philosophical interpretation, not a formally proven consequence of the starting thesis. Not every form of nihilism presupposes the end of existence or a negative evaluation of life.
+The transition proposed here-from a critique of negative nihilism to freedom from mandatory meaning-is a philosophical interpretation, not a formally proven consequence of the starting thesis. Not every form of nihilism presupposes the end of existence or a negative evaluation of life.

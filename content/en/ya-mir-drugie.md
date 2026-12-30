@@ -45,7 +45,7 @@ Where are the other experiences, established as separate from what is?
 
 We can point to a person, a tree, a thought about another mind, a memory. All these are distinguished. But where has it been shown that every such distinction represents an independent foundation of existence?
 
-**We accepted division—and now we are trying to explain what we divided.**
+**We accepted division-and now we are trying to explain what we divided.**
 
 Before seeking connections between supposedly separate foundations, perhaps we should examine where their assumed independence came from.
 
@@ -121,7 +121,7 @@ Monophenomenalism accepts one phenomenon as its starting philosophical position,
 
 But it is a definite and radically different starting point from the usual division of person, consciousness, and world.
 
-What was previously treated as an independent foundation is considered as a distinction within experience—without the need to posit independent existence behind that distinction. The necessity of each additional foundation can be examined without assuming some other independent foundation as its measure. There was no prior obligation to divide the phenomenon.
+What was previously treated as an independent foundation is considered as a distinction within experience-without the need to posit independent existence behind that distinction. The necessity of each additional foundation can be examined without assuming some other independent foundation as its measure. There was no prior obligation to divide the phenomenon.
 
 ## Five theses
 
@@ -253,7 +253,7 @@ Personal identity is already a question within a particular conceptual structure
 
 David Hume made an exceptionally bold move.
 
-Looking within experience for an unchanging “I,” he found no such impression. He encountered perceptions—feelings, thoughts, pleasures, suffering—but no separate, constant impression of their supposed owner.
+Looking within experience for an unchanging “I,” he found no such impression. He encountered perceptions-feelings, thoughts, pleasures, suffering-but no separate, constant impression of their supposed owner.
 
 That brings him close to our question: why must there be an independent owner of experiencing at all?
 

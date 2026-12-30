@@ -47,7 +47,7 @@ Consciousness here is not another object discovered within the mind. If an inner
 
 The term *sākṣin*, witnessing consciousness, helps explain this. But the witness is not an inner person seated behind thoughts. Nor is the relationship between witness and witnessed the final truth of nonduality: ultimately Brahman does not stand opposite a second, independent object.
 
-The *Chāndogya Upaniṣad* (6.8.7) gives this teaching its celebrated expression: **tat tvam asi — “You are That.”** It is not the identification of a personal biography with the cosmos. It asserts the identity of the true self with ultimate reality.
+The *Chāndogya Upaniṣad* (6.8.7) gives this teaching its celebrated expression: **tat tvam asi - “You are That.”** It is not the identification of a personal biography with the cosmos. It asserts the identity of the true self with ultimate reality.
 
 Two steps must be distinguished. The content of experiencing changes, while consciousness in Advaita is not reducible to any particular change. But that observation alone does not establish the identity of consciousness and Brahman without the other grounds of Advaita's teaching, above all the testimony of the Upaniṣads.
 
@@ -113,7 +113,7 @@ Monophenomenalism **adopts** the one phenomenon as a philosophical starting poin
 4. Concepts structure the phenomenon into experience.
 5. Experience is the phenomenon structured through concepts.
 
-Here *sensory experiencing* includes not only sight, sound, and touch, but also thoughts, emotions, and states—everything that is experienced.
+Here *sensory experiencing* includes not only sight, sound, and touch, but also thoughts, emotions, and states-everything that is experienced.
 
 The five theses do not describe five things or successive stages in time. Concepts do not take initially formless experiencing and manufacture a finished experience from it.
 
@@ -171,7 +171,7 @@ This does not make obstacles imaginary. A locked door really restricts movement.
 
 But a particular difficulty does not automatically become a verdict on existence as a whole.
 
-We can change circumstances, protect ourselves, make decisions, care for others, and continue living with unanswered questions—without turning life into a wait for final liberation.
+We can change circumstances, protect ourselves, make decisions, care for others, and continue living with unanswered questions-without turning life into a wait for final liberation.
 
 **This is a possible practical significance of the perspective, not a necessary consequence of adopting it.** Philosophical understanding imposes no duty to feel happy at all times and does not guarantee that suffering will disappear.
 
@@ -187,7 +187,7 @@ The most important boundaries are worth making explicit.
 
 ## Brahman and the phenomenon
 
-**Advaita understands ultimate reality as Brahman—nondual pure consciousness.**
+**Advaita understands ultimate reality as Brahman-nondual pure consciousness.**
 
 **Monophenomenalism, as a philosophical position, takes everything that exists as one phenomenon. *Model of the Phenomenon* is a distinct instrument of inquiry within that position: it defines the phenomenon as sensory experiencing and examines its distinctions through concepts.**
 
@@ -249,13 +249,13 @@ This is why questions familiar from Advaita may take a different shape within ou
 
 We can examine people, consciousness, distinctions, and freedom in depth without having to resolve every question of another tradition on that tradition's own terms.
 
-**We can see where Advaita and monophenomenalism resonate—and at the same time understand why they are distinct philosophies.**
+**We can see where Advaita and monophenomenalism resonate-and at the same time understand why they are distinct philosophies.**
 
 The comparison does not require treating either as a refutation of the other. Its result is greater clarity about starting commitments, the content of distinctions, and the possibilities of further inquiry.
 
 ## Sources
 
-1. [Śaṅkara — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/shankara/) — a study of Śaṅkara's philosophy and its foundations.
-2. [Advaita Vedānta — Internet Encyclopedia of Philosophy](https://iep.utm.edu/advaita-vedanta/) — classical Advaita and later schools.
+1. [Śaṅkara - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/shankara/) - a study of Śaṅkara's philosophy and its foundations.
+2. [Advaita Vedānta - Internet Encyclopedia of Philosophy](https://iep.utm.edu/advaita-vedanta/) - classical Advaita and later schools.
 3. *Chāndogya Upaniṣad*, 6.1.4 (clay and vessels) and 6.8.7 (*tat tvam asi*); *Bṛhadāraṇyaka Upaniṣad*, 2.3–2.4; *Māṇḍūkya Upaniṣad*; Gauḍapāda's *Māṇḍūkya Kārikā* 2.32; Śaṅkara's introduction to his commentary on the *Brahma Sūtras*.
-4. [*Model of the Phenomenon*](https://prostostone.github.io/Monophenomenalism/model_en-1.html), [*Monophenomenalism*](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html), and the [*Working Map*](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html) — the primary sources for the second part and the comparison.
+4. [*Model of the Phenomenon*](https://prostostone.github.io/Monophenomenalism/model_en-1.html), [*Monophenomenalism*](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html), and the [*Working Map*](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html) - the primary sources for the second part and the comparison.

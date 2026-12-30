@@ -36,7 +36,7 @@ python3 build.py
 python3 check.py
 ```
 
-Результат — `dist/`. Постоянный адрес задан BASE и PREFIX в build.py; меняйте их вместе при переносе.
+Результат - `dist/`. Постоянный адрес задан BASE и PREFIX в build.py; меняйте их вместе при переносе.
 
 ## Редакционный план
 
@@ -46,7 +46,7 @@ python3 check.py
 
 ## Индексация и машинное чтение
 
-Полный HTML не требует JavaScript. Есть canonical, description, Open Graph, JSON-LD, sitemap.xml, RSS, catalog.json, llms.txt и текстовые версии. llms.txt — вспомогательный указатель, а не гарантия использования ИИ. Видимый и текстовый контент совпадают по смыслу; скрытого рекламного текста нет.
+Полный HTML не требует JavaScript. Есть canonical, description, Open Graph, JSON-LD, sitemap.xml, RSS, catalog.json, llms.txt и текстовые версии. llms.txt - вспомогательный указатель, а не гарантия использования ИИ. Видимый и текстовый контент совпадают по смыслу; скрытого рекламного текста нет.
 
 GitHub Pages project site расположен в подкаталоге: robots.txt применяется только в корне домена https://prostostone.github.io/robots.txt. Этот проект не меняет его и не выдаёт файл внутри подкаталога за действующий robots.txt. Для включения в поиск после публикации можно отправить URL sitemap.xml в Google Search Console и Яндекс Вебмастер при наличии подтверждённого доступа к сайту. Индексация и цитирование не гарантированы.
 

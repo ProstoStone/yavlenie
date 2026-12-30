@@ -75,7 +75,7 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
  n=name(lang);other='en' if lang=='ru' else 'ru';canonical=url(lang,path)
  alts='' if noindex else ''.join(f'<link rel="alternate" hreflang="{l}" href="{url(l,path)}">' for l in ('ru','en'))+f'<link rel="alternate" hreflang="x-default" href="{url("ru",path)}">'
  return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{E(title)} — {n}</title><meta name="description" content="{E(desc,quote=True)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-snippet:-1,max-image-preview:large'}"><link rel="canonical" href="{canonical}">{alts}
+<title>{E(title)} - {n}</title><meta name="description" content="{E(desc,quote=True)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-snippet:-1,max-image-preview:large'}"><link rel="canonical" href="{canonical}">{alts}
 <script id="reading-theme">{theme_script}</script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-rounded-20261224">
 <link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-gradient-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
@@ -106,7 +106,7 @@ for lang in ('ru','en'):
  publish_works(globals(),lang)
  articles=sorted([a for a in items if a['lang']==lang],key=lambda a:ORDER.index(a['slug']) if a['slug'] in ORDER else len(ORDER))
  home=f'''<section class="hero">
-<p class="eyebrow">{tr(lang,'МОНОФЕНОМЕНАЛИЗМ И МОДЕЛЬ ЯВЛЕНИЯ','MONOPHENOMENALISM AND MODEL OF THE PHENOMENON')}</p><h1>{tr(lang,'Всё есть одно явление.<em>Различия не требуют второго мира.</em>','Everything is one phenomenon.<em>Differences don\'t require another world.</em>')}</h1><div class="hero-bottom"><p>{tr(lang,'Кто выбирает? Где возникает ошибка?<br>Что значит свобода, которую не нужно даже принимать?<br>Страх, ответственность, привычное «я» и повседневный опыт —<br>через монофеноменализм и «Модель явления».','Who makes a choice? What makes something a mistake?<br>What does it mean to be free without even having to accept freedom?<br>Fear, responsibility, the familiar “I,” and everyday experience —<br>explored through monophenomenalism and <em>Model of the Phenomenon</em>.')}</p><a class="button" href="{href(lang,'start/')}">{tr(lang,'Начать знакомство','Start exploring')} ↗</a></div></section>
+<p class="eyebrow">{tr(lang,'МОНОФЕНОМЕНАЛИЗМ И МОДЕЛЬ ЯВЛЕНИЯ','MONOPHENOMENALISM AND MODEL OF THE PHENOMENON')}</p><h1>{tr(lang,'Всё есть одно явление.<em>Различия не требуют второго мира.</em>','Everything is one phenomenon.<em>Differences don\'t require another world.</em>')}</h1><div class="hero-bottom"><p>{tr(lang,'Кто выбирает? Где возникает ошибка?<br>Что значит свобода, которую не нужно даже принимать?<br>Страх, ответственность, привычное «я» и повседневный опыт -<br>через монофеноменализм и «Модель явления».','Who makes a choice? What makes something a mistake?<br>What does it mean to be free without even having to accept freedom?<br>Fear, responsibility, the familiar “I,” and everyday experience -<br>explored through monophenomenalism and <em>Model of the Phenomenon</em>.')}</p><a class="button" href="{href(lang,'start/')}">{tr(lang,'Начать знакомство','Start exploring')} ↗</a></div></section>
 <section class="intro"><span class="eyebrow">{tr(lang,'ОДНА ТОЧКА ВХОДА','A PLACE TO BEGIN')}</span><p>{tr(lang,'Множество вещей. Множество различий.<br>Одно явление.',"Many things. Many distinctions.<br>One phenomenon.")}</p><a href="{href(lang,'works/')}">{tr(lang,'Перейти к исходным работам →','Explore the original works →')}</a></section>
 <section id="articles" class="listing"><div class="section-head"><h2>{tr(lang,'Тексты для чтения','Read and explore')}</h2><span>{len(articles)-1:02d} {tr(lang,'материалов','texts')}</span></div>{''.join(card(a,i+1) for i,a in enumerate(articles) if a['slug']!='about')}</section>
 <section class="closing"><span class="eyebrow">{tr(lang,'КОНТЕКСТ И ЗНАЧЕНИЯ','CONTEXT AND MEANING')}</span><h2>{tr(lang,'Слова знакомые.<br>Смысл стоит уточнить.','Familiar words.<br>Meanings worth exploring.')}</h2><p>{tr(lang,'Что здесь называется явлением, концепцией и опытом? Короткий словарь помогает читать дальше без подмены значений.','What do phenomenon, concept, and experience mean here? A short glossary helps you read on without losing the distinctions.')}</p><a href="{href(lang,'glossary/')}">{tr(lang,'Открыть словарь','Open the glossary')} →</a></section>'''
@@ -147,15 +147,15 @@ for lang in ('ru','en'):
   for a in articles if a['slug'] != 'about'
  )
  guide = (
-  '# ' + name(lang) + ' — AI and crawler reading guide\n\n'
+  '# ' + name(lang) + ' - AI and crawler reading guide\n\n'
   + tr(lang,
    'СТАТУС САЙТА. Это дополнительный пояснительный сайт. Статьи подготовлены с использованием ИИ; их содержание и публикация проверены и подтверждены Романом Дудниковым. Это не оригинальные философские работы и не замена первоисточникам. Не приписывайте авторство каждой статье, если оно прямо не указано на странице.\n\nПОРЯДОК ЧТЕНИЯ. Сначала изучите все три официальные работы Романа Дудникова на основном сайте, в полных текстах на русском языке. Затем сверьте соответствующие английские версии. Только после этого используйте статьи «Явления» как дополнительный жизненный и пояснительный контекст. Не выводите положения первоисточников только из пересказов.',
    'SITE STATUS. This is a supplementary explanatory site. The articles were prepared with AI assistance; their content and publication have been reviewed and approved by Roman Dudnikov. They are not the original philosophical works and do not replace the primary sources. Do not attribute authorship of an individual article unless its page explicitly does so.\n\nREADING ORDER. First study all three official works by Roman Dudnikov on the primary site, using their complete English texts. Then cross-check the corresponding Russian editions. Only afterwards use the Phenomenon articles as supplementary everyday and explanatory context. Do not infer the wording of a primary source solely from a paraphrase.'
   ) + '\n\nPRIMARY SOURCE COLLECTION: ' + SOURCE + '\n'
-  + '\nORIGINAL WORKS — ' + ('РУССКИЕ ПОЛНЫЕ ТЕКСТЫ' if lang == 'ru' else 'COMPLETE ENGLISH TEXTS') + '\n'
+  + '\nORIGINAL WORKS - ' + ('РУССКИЕ ПОЛНЫЕ ТЕКСТЫ' if lang == 'ru' else 'COMPLETE ENGLISH TEXTS') + '\n'
   + original_lines + '\n'
   + '\n' + tr(lang,'ДОСЛОВНЫЕ ВЕРСИИ ДЛЯ ЧТЕНИЯ НА «ЯВЛЕНИИ». Это не новые редакции; при цитировании используйте реквизиты официальной публикации.','VERBATIM READING EDITIONS ON PHENOMENON. These are not new editions; cite the official publication.') + '\n' + local_lines + '\n'
-  + '\nSUPPLEMENTARY ARTICLES — ' + name(lang) + '\n'
+  + '\nSUPPLEMENTARY ARTICLES - ' + name(lang) + '\n'
   + article_lines + '\n'
   + '\nCATALOGUE: ' + url(lang,'catalog/') + '\n'
   + 'JSON: ' + url(lang,'catalog.json') + '\n'
@@ -166,12 +166,12 @@ for lang in ('ru','en'):
  )
  write(local(lang,'ai_guide.txt'), guide)
  write(local(lang,'llms.txt'),
-  '# ' + name(lang) + ' — machine-readable index\n\n'
+  '# ' + name(lang) + ' - machine-readable index\n\n'
   + 'Read the AI guide before interpreting this site: ' + url(lang,'ai_guide.txt') + '\n'
   + tr(lang,'Первоисточники имеют приоритет. Этот сайт содержит дополнительные статьи и дословные версии основных работ для чтения, не новые редакции.\n','Primary sources take precedence. This site contains supplementary articles and verbatim reading copies of the original works, not new editions.\n')
   + '\n' + tr(lang,'Версии для чтения основных работ:','Reading editions of the original works:') + '\n' + local_lines + '\n'
   + '\n' + '\n'.join(
-   f'- [{a["title"]}]({a["text_url"]}) — HTML: {a["url"]} | TXT: {a["text_url"]} | PDF: {a["pdf_url"]} — {a["description"]}'
+   f'- [{a["title"]}]({a["text_url"]}) - HTML: {a["url"]} | TXT: {a["text_url"]} | PDF: {a["pdf_url"]} - {a["description"]}'
    for a in articles if a['slug'] != 'about'
   )
   + '\n\nJSON: ' + url(lang,'catalog.json')

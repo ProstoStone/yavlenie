@@ -59,7 +59,7 @@ Sometimes the answers are important and concrete. If someone cannot pay their re
 
 Yet a particular difficulty does not entail the metaphysical defeat of existence.
 
-**Weightlessness begins as a question about the need for the vertical axis itself—not as a command to stop feeling heavy.**
+**Weightlessness begins as a question about the need for the vertical axis itself-not as a command to stop feeling heavy.**
 
 ## Not a final victory over Nietzsche
 
@@ -69,7 +69,7 @@ If inherited higher values have lost their unconditional authority, human beings
 
 Nietzsche cannot be reduced to a demand for heroic achievement. His image of the child, who plays and begins anew, already calls into question the heavy obligations of conventional morality. Nor does he need a simplistic notion of a separate free will that governs actions without causes.
 
-Still, a question remains—one directed not so much against Nietzsche as beyond him.
+Still, a question remains-one directed not so much against Nietzsche as beyond him.
 
 **Why should existence require even affirmation?**
 
@@ -109,7 +109,7 @@ And then, “So everything is futile.”
 
 Yet “futile” already presupposes a criterion for how everything should have turned out.
 
-The point is not to prove the opposite—that everything must be wonderful, saturated with meaning, or moving toward a happy ending.
+The point is not to prove the opposite-that everything must be wonderful, saturated with meaning, or moving toward a happy ending.
 
 That would simply replace one verdict with another.
 
@@ -155,7 +155,7 @@ But it does not follow that human beings disappear.
 
 A person may fear, love, plan, wish to stay alive, or seek help. Their experience is not declared nonexistent.
 
-We merely decline, without further grounds, to posit another independent holder behind all this—a holder who must possess and maintain everything that happens as their property.
+We merely decline, without further grounds, to posit another independent holder behind all this-a holder who must possess and maintain everything that happens as their property.
 
 The possibility of weightlessness arises where two questions meet.
 
@@ -359,7 +359,7 @@ If work matters, you can work.
 
 If you need to protect yourself, protecting yourself may be the sensible thing to do.
 
-If you do not want to act, that desire can also be examined—without a duty to turn it immediately into a virtue.
+If you do not want to act, that desire can also be examined-without a duty to turn it immediately into a virtue.
 
 Weightlessness does not say that actions have no consequences.
 
@@ -485,7 +485,7 @@ They may enjoy writing.
 
 They may enjoy sitting.
 
-Or they may feel bored, anxious, cold—and then leave.
+Or they may feel bored, anxious, cold-and then leave.
 
 None of this has to prove that life is being lived correctly.
 

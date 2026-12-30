@@ -17,7 +17,7 @@ But monophenomenalism is not asking us to close our eyes to differences. Its que
 
 Perhaps describing a multitude of things does not require adding a second world behind what is already there.
 
-This thought, by itself, does not free anyone from fear or prove the structure of the universe. But it changes how we ask familiar questions—about the self, consciousness, reality, choice, and meaning.
+This thought, by itself, does not free anyone from fear or prove the structure of the universe. But it changes how we ask familiar questions-about the self, consciousness, reality, choice, and meaning.
 
 Let us explore this without mysticism, compulsory belief, or special states one is supposedly required to attain.
 
@@ -259,7 +259,7 @@ But where is the independent chooser who must first separate from everything hap
 
 If such a chooser need not be assumed, the question of freedom changes.
 
-We can continue to talk about ordinary freedom—rights, opportunities, coercion, choices, and consequences. These differences do not become less important.
+We can continue to talk about ordinary freedom-rights, opportunities, coercion, choices, and consequences. These differences do not become less important.
 
 But “absolute freedom” cannot simply be an unlimited version of freedom of choice.
 
