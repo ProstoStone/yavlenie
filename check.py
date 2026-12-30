@@ -364,14 +364,17 @@ for lang in ('ru','en'):
   if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
   html=p.read_text()
   header=html.split('<header',1)[1].split('</header>',1)[0]
-  footer=html.split('<footer class="ecosystem-footer">',1)[1].split('</footer>',1)[0]
+  tools,footer=html.split('<div class="ecosystem-footer-tools">',1)[1].split('<footer class="ecosystem-footer">',1)
+  footer=footer.split('</footer>',1)[0]
+  assert tools.endswith('</div>'),(lang,p,'tools row must sit immediately above footer')
+  assert tools.count('class="es-footer-tools-links"')==1 and tools.count('class="es-footer-to-top"')==1
   project_link='<a href="'+project_catalogue(lang)+'">'+('All projects' if lang=='en' else 'Все проекты')+'</a>'
   assert header.count(project_link)==1 and footer.count(project_link)==1,(lang,p,'project portal must appear once in the header and once in the shared footer')
   assert 'https://prostostone.github.io/map/' not in header,(lang,p,'former semantic-map header link retained')
   assert footer.count('class="es-footer-local"')==1 and footer.count('class="es-footer-common"')==1
   assert footer.count('class="es-footer-group"')==3
-  assert html.count('href="https://prostostone.github.io/assets/ecosystem-footer.css"')==1
-  assert html.count('id="top"')==1 and footer.count('href="#top"')==1
+  assert html.count('href="https://prostostone.github.io/assets/ecosystem-footer.css?v=2"')==1
+  assert html.count('id="top"')==1 and tools.count('href="#top"')==1 and 'href="#top"' not in footer
   common_links=[
    project_catalogue(lang),SOURCE,'https://prostostone.github.io/map/'+('en.html' if lang=='en' else ''),
    'https://prostostone.github.io/search/',SOURCE_BASE+'texts.html',SOURCE_BASE+'preprints.html',
@@ -383,5 +386,5 @@ for lang in ('ru','en'):
   assert all(footer.count('href="'+link+'"')==1 for link in common_links),(lang,p,'shared footer link missing or duplicated')
   assert footer.count('target="_blank" rel="noopener noreferrer"')==2
   local_links=[href(lang,'glossary/'),href(lang,'catalog/'),url(lang,'feed.xml'),href(lang,'about/')]
-  assert all(footer.count('href="'+link+'"')==1 for link in local_links),(lang,p,'site-specific footer link lost')
+  assert all(tools.count('href="'+link+'"')==1 and 'href="'+link+'"' not in footer for link in local_links),(lang,p,'site-specific footer tools link lost or duplicated')
 print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')

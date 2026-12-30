@@ -77,7 +77,6 @@ def ecosystem_footer(lang):
   (tr(lang,'Текстовый каталог','Text catalogue'),href(lang,'catalog/')),
   ('RSS',url(lang,'feed.xml')),
   (tr(lang,'О материалах','About the articles'),href(lang,'about/')),
-  (tr(lang,'Наверх ↑','Back to top ↑'),'#top'),
  ]
  groups=[
   (tr(lang,'Экосистема','Ecosystem'),[
@@ -107,7 +106,8 @@ def ecosystem_footer(lang):
   return f'<a href="{E(address,quote=True)}"{external}>{E(label)}</a>'
  note=tr(lang,'Монофеноменализм и Модель явления<br>в вопросах повседневной жизни.','Monophenomenalism and Model of the Phenomenon<br>through everyday questions.')
  common=''.join(f'<nav class="es-footer-group" aria-label="{E(label)}"><span class="es-footer-label">{E(label)}</span><div class="es-footer-links">'+''.join(link(*item) for item in links)+'</div></nav>' for label,links in groups)
- return f'<footer class="ecosystem-footer"><div class="es-footer-local"><strong class="es-footer-local-title">{name(lang)}</strong><p class="es-footer-local-note">{note}</p><nav class="es-footer-local-links" aria-label="{tr(lang,"Ссылки проекта","Project links")}">'+''.join(link(*item) for item in local_links)+'</nav></div><div class="es-footer-common">'+common+'</div></footer>'
+ tools=f'<div class="ecosystem-footer-tools"><nav class="es-footer-tools-links" aria-label="{tr(lang,"Ссылки проекта","Project links")}">'+''.join(link(*item) for item in local_links)+f'</nav><a class="es-footer-to-top" href="#top">{tr(lang,"Наверх ↑","Back to top ↑")}</a></div>'
+ return tools+f'<footer class="ecosystem-footer"><div class="es-footer-local"><strong class="es-footer-local-title">{name(lang)}</strong><p class="es-footer-local-note">{note}</p></div><div class="es-footer-common">'+common+'</div></footer>'
 def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_url=None):
  theme_script=(ROOT/'assets/theme.js').read_text()
  n=name(lang);other='en' if lang=='ru' else 'ru';canonical=url(lang,path)
@@ -117,7 +117,8 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
 <script id="reading-theme">{theme_script}</script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-rounded-20261224">
 <link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-gradient-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
-<link rel="stylesheet" href="https://prostostone.github.io/assets/ecosystem-footer.css">
+<link rel="stylesheet" href="https://prostostone.github.io/assets/ecosystem-footer.css?v=2">
+<style>.ecosystem-footer-tools{{max-width:1224px;margin-inline:auto;color:var(--muted)}}@media(max-width:1000px){{.ecosystem-footer-tools{{margin-inline:48px}}}}@media(max-width:680px){{.ecosystem-footer-tools{{margin-inline:22px}}}}</style>
 {f'<script defer src="{PREFIX}assets/reader-audio.js?v=audio-reader-20261112"></script>' if text_path else ''}
 <script defer src="{PORTAL_RETURN_SCRIPT}"></script>
 <link rel="alternate" type="application/rss+xml" title="{n}" href="{url(lang,'feed.xml')}">
