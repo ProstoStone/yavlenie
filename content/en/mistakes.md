@@ -11,7 +11,7 @@ In the shards? In the movement of a hand? In the sound of the impact? In the reg
 
 The shards are still shards. What has changed is **what we compare the event against**.
 
-This is not wordplay. It leads to a question we seldom notice ourselves asking: can a mistake exist in its own right, apart from the standpoint and standards by which something is called a mistake? And can it be not merely a person who makes a mistake in a particular task, but existence itself-the phenomenon as such?
+This is not wordplay. It leads to a question we seldom notice ourselves asking: can a mistake exist in its own right, apart from the standpoint and standards by which something is called a mistake? And can it be not merely a person who makes a mistake in a particular task, but existence itself - the phenomenon as such?
 
 ## To make a mistake, you first need a standard
 
@@ -31,9 +31,9 @@ Now we can take the step that makes this question worth asking.
 
 To call the broken cup a mistake, we need a criterion: “The cup should have remained intact.” To call a decision a mistake, we need some way to evaluate it. But by what rule is **the whole phenomenon** supposed to unfold? What could we compare it with in its entirety and then declare, “Here is where existence happened incorrectly”?
 
-We can imagine an ideal world where cups never break, loved ones never die, and people never hurt each other. We can long for such a world, make plans, and work to reduce suffering. But the picture of how things “should have been” also appears in experiencing-as a thought, a wish, a comparison, a project. It does not thereby become an independent blueprint lying somewhere outside the phenomenon, entitled to demand an accounting from it.
+We can imagine an ideal world where cups never break, loved ones never die, and people never hurt each other. We can long for such a world, make plans, and work to reduce suffering. But the picture of how things “should have been” also appears in experiencing - as a thought, a wish, a comparison, a project. It does not thereby become an independent blueprint lying somewhere outside the phenomenon, entitled to demand an accounting from it.
 
-In *Model of the Phenomenon*, everything is one phenomenon, and a distinction within sensory experiencing is a concept. Concepts structure the phenomenon into experience. Mistake, rule, correspondence, violation, cause, effect, “it could have been otherwise”-these, too, are distinctions within experience. We cannot carve out a special exemption for the concept of a mistake and place it outside everything it is meant to judge.
+In *Model of the Phenomenon*, everything is one phenomenon, and a distinction within sensory experiencing is a concept. Concepts structure the phenomenon into experience. Mistake, rule, correspondence, violation, cause, effect, “it could have been otherwise” - these, too, are distinctions within experience. We cannot carve out a special exemption for the concept of a mistake and place it outside everything it is meant to judge.
 
 A criterion can be distinguished within experience while applying to the world as a whole. We can condemn an entire known social order, assess human history, or imagine a differently organized world. But the possibility of such a judgment does not establish an unconditional law that existence itself must satisfy to earn the right to be.
 
@@ -43,13 +43,13 @@ Mistakes are distinguished *within the phenomenon*. But **the phenomenon itself 
 
 This conclusion belongs to the philosophical position being proposed; it is not a proof of that position from universally accepted facts. The position is open to disagreement. Yet if everything is considered as one phenomenon, the idea of an absolute mistake is no longer something we can meaningfully identify.
 
-## “I should have done it differently”-where is that “differently”?
+## “I should have done it differently” - where is that “differently”?
 
 One of the heaviest thoughts a person can carry is also one of the simplest: “If only I'd acted differently back then.”
 
 If only I hadn't said it. If only I had. If only I'd left sooner. If only I'd stayed. If only I'd understood in time. In that thought, the present meets an imagined fork in the road, and we begin to judge the life that happened by the life that did not.
 
-But the “other life” is not given to us as a second reality that actually took place. It is here now-as a memory, a supposition, a fantasy, a calculation. In the imagined version, we can alter one decision while leaving everything else conveniently familiar. In actual experiencing, we have no access to a completed duplicate of the world against which to run a fair comparison.
+But the “other life” is not given to us as a second reality that actually took place. It is here now - as a memory, a supposition, a fantasy, a calculation. In the imagined version, we can alter one decision while leaving everything else conveniently familiar. In actual experiencing, we have no access to a completed duplicate of the world against which to run a fair comparison.
 
 This does not forbid us to consider alternatives. If a bridge collapsed because of an error in calculation, investigating the failure matters if we want the next bridge to stand. If we hurt someone, we can try to understand which words caused pain. Counterfactual scenarios are useful, sometimes indispensable.
 
@@ -75,7 +75,7 @@ But consider what we call a *consequence*. We distinguish one event from another
 
 Yet in *Model of the Phenomenon*, time and causality are not introduced as an independent framework behind experiencing. **Outside concepts, there are no “consequences” as special things waiting for us beyond the phenomenon.** There is the phenomenon, within which we distinguish an action, pain, loss, the following day, a causal connection, an attempt to make things right. These are real distinctions in experience, not illusions. But none of it falls outside the phenomenon to become an independent verdict upon it.
 
-Saying “there are no consequences outside concepts” does not mean “you can jump off a roof and nothing will happen.” Jumping, falling, injury, the fear of loved ones, medical treatment-these are precisely the distinctions we take seriously in experience. What makes them “consequences of a mistake,” however, is a particular set of conceptual connections. That label is not inscribed on the phenomenon from outside.
+Saying “there are no consequences outside concepts” does not mean “you can jump off a roof and nothing will happen.” Jumping, falling, injury, the fear of loved ones, medical treatment - these are precisely the distinctions we take seriously in experience. What makes them “consequences of a mistake,” however, is a particular set of conceptual connections. That label is not inscribed on the phenomenon from outside.
 
 A consequence therefore does not prove that existence made a mistake. It can be excruciating, irreversible, terrifying. **This argument does nothing to diminish pain. But pain is not thereby evidence that existence itself is fundamentally wrong.**
 
@@ -87,7 +87,7 @@ Between an action and its evaluation, an entire courtroom grows. There is a defe
 
 But everyone in this courtroom is a distinction within experiencing. There is no observation post outside the phenomenon from which someone compares your life against a final, authoritative version of how it was supposed to go.
 
-In this sense, **there is no reason to fear a mistake as an absolute event: there is nowhere for such a mistake to occur**. You may fear pain, rejection, loss, punishment, death. Fear may arise, and that is not itself a mistake. You can take precautions, learn, and ask for help. But there is no additional danger hovering over all of this-the danger that your very existence might turn out to have been lived incorrectly.
+In this sense, **there is no reason to fear a mistake as an absolute event: there is nowhere for such a mistake to occur**. You may fear pain, rejection, loss, punishment, death. Fear may arise, and that is not itself a mistake. You can take precautions, learn, and ask for help. But there is no additional danger hovering over all of this - the danger that your very existence might turn out to have been lived incorrectly.
 
 Even the demand “stop being afraid, because there are no mistakes” would introduce a new standard of correctness and produce a new “mistake”: being afraid when you were supposed to be free. There is no need for that. Fear, too, is not a failure of the phenomenon.
 
@@ -117,7 +117,7 @@ The cup is still broken. The coffee needs wiping up. If it belonged to someone e
 
 **You can correct an action without declaring your whole self a mistake.** Apologies, care, learning, and a new decision can follow failure without a lifelong indictment of who you are.
 
-Nor must you turn this understanding into an achievement. Tomorrow you may say “I made a mistake” again, feel upset, reconsider a decision. None of that will refute the point. It will be life, within which goals, results, regrets, and repairs are distinguished-and within which there is no extra examination that life itself must pass.
+Nor must you turn this understanding into an achievement. Tomorrow you may say “I made a mistake” again, feel upset, reconsider a decision. None of that will refute the point. It will be life, within which goals, results, regrets, and repairs are distinguished - and within which there is no extra examination that life itself must pass.
 
 **Mistakes exist wherever conditions are distinguished by which something counts as a mistake. Within the phenomenon there are those conditions, their violations, experiences, and consequences. The world as a whole can also be judged. But no such judgment, by itself, establishes that existence must first earn the right to be.**
 

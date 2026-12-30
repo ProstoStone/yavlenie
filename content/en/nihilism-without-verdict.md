@@ -35,7 +35,7 @@ Life is meaningless.
 
 But before accepting it, we should ask:
 
-**What exactly has been discovered-the absence of meaning, or the world's failure to meet our demand that it have meaning?**
+**What exactly has been discovered - the absence of meaning, or the world's failure to meet our demand that it have meaning?**
 
 These are not the same question.
 
@@ -738,4 +738,4 @@ And if there is no need to hold on, perhaps there is no need to fall.
 
 The proposed response draws on *Monophenomenalism* and *Model of the Phenomenon*, especially their discussions of death, freedom, causality, meaning, value, the subject, and error. Direct links to the original works appear below the article.
 
-The transition proposed here-from a critique of negative nihilism to freedom from mandatory meaning-is a philosophical interpretation, not a formally proven consequence of the starting thesis. Not every form of nihilism presupposes the end of existence or a negative evaluation of life.
+The transition proposed here - from a critique of negative nihilism to freedom from mandatory meaning - is a philosophical interpretation, not a formally proven consequence of the starting thesis. Not every form of nihilism presupposes the end of existence or a negative evaluation of life.

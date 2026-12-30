@@ -19,7 +19,7 @@ The purpose is to establish which claims each tradition accepts, why they are co
 
 ### 1. The central question: what sustains dukkha?
 
-Early Buddhist teachings give priority to a question: why is life in samsara accompanied by dukkha-suffering and unsatisfactoriness-what conditions give rise to it, and can those conditions cease?
+Early Buddhist teachings give priority to a question: why is life in samsara accompanied by dukkha - suffering and unsatisfactoriness - what conditions give rise to it, and can those conditions cease?
 
 Samsara is understood as more than the psychological repetition of habits within a single lifetime. In traditional Buddhism it is the cycle of birth, death, and subsequent birth, connected with karma and ignorance. At the same time, Buddhist inquiry addresses very concrete experience: the body, feeling, intentions, attachments, change, and loss.
 
@@ -35,7 +35,7 @@ The Dhammacakkappavattana Sutta (SN 56.11) presents the path through the Four No
 
 The first is dukkha. The susceptibility of conditioned existence to suffering and unsatisfactoriness is to be fully understood.
 
-The second is the origin of dukkha. Tanha-craving-has particular importance. SN 56.11 names three forms: craving for sensual pleasure (kama-tanha), craving for existence or becoming (bhava-tanha), and craving for nonexistence or the ending of becoming (vibhava-tanha). Craving should not be identified with every intention, every wish to end pain, or every reasonable action to remove a danger.
+The second is the origin of dukkha. Tanha - craving - has particular importance. SN 56.11 names three forms: craving for sensual pleasure (kama-tanha), craving for existence or becoming (bhava-tanha), and craving for nonexistence or the ending of becoming (vibhava-tanha). Craving should not be identified with every intention, every wish to end pain, or every reasonable action to remove a danger.
 
 The third is the cessation of dukkha. The cessation of craving and the clinging it conditions opens the possibility of liberation.
 
@@ -97,7 +97,7 @@ The movement from contact to feeling, and then to craving and clinging, is parti
 
 This does not mean that every effort to reduce pain counts as Buddhist craving. Concern for health and reasonable action can remain. What is examined is a particular form of clinging, not a requirement to stop caring about life.
 
-Dependent origination explains more than connectedness. Because dukkha arises under conditions, the conditions sustaining it can cease. This connection makes conditionality essential to the Buddhist account of liberation.
+Dependent origination explains more than bondage. Because dukkha arises under conditions, the conditions sustaining it can cease. This connection makes conditionality essential to the Buddhist account of liberation.
 
 ### 7. Consciousness: conditionality rather than an eternal observer
 
@@ -119,7 +119,7 @@ Ignorance is therefore not equivalent to conceptuality in general. It names a pa
 
 ### 9. Karma, samsara, and continuity without an unchanging soul
 
-In traditional Buddhism, karma is primarily connected with intentional actions and their consequences. It encompasses not only the psychological habits of this life, but also continuity through births within samsara.
+In traditional Buddhism, karma refers primarily to intentional action. Its consequences are considered not only within the present life but also in relation to continuity through births in samsara.
 
 This creates a familiar philosophical difficulty: if there is no permanent self, what exactly is reborn, and to whom do the consequences of earlier actions belong?
 
@@ -133,7 +133,7 @@ Abhidharma systematises early Buddhist analysis by classifying dharmas: factors 
 
 The aim is to explain meaningful processes without presupposing an eternal subject who owns them. Yet analytical decomposition itself raises a new question: if the person is conventional, are the dharmas ultimately real, independent elements?
 
-Answers differ. Theravada Abhidhamma, Sarvastivada, Sautrantika, and other traditions develop their own classifications and explanations. Sarvastivada is known for the doctrine that dharmas exist in all three times. Sautrantika criticises a number of Abhidharma doctrines, especially Sarvastivadin ones, including this account of the three times. The term svabhava-“own-nature”-does not carry exactly the same force in every source either: it can indicate a dharma’s distinctive characteristic or a stronger ontological commitment.
+Answers differ. Theravada Abhidhamma, Sarvastivada, Sautrantika, and other traditions develop their own classifications and explanations. Sarvastivada is known for the doctrine that dharmas exist in all three times. Sautrantika criticises a number of Abhidharma doctrines, especially Sarvastivadin ones, including this account of the three times. The term svabhava - “own-nature” - does not carry exactly the same force in every source either: it can indicate a dharma’s distinctive characteristic or a stronger ontological commitment.
 
 It is therefore incorrect to describe all Abhidharma as a theory of eternal, indivisible substances. But the question of the ultimate existence of the factors under analysis becomes decisive for Madhyamaka.
 
@@ -141,7 +141,7 @@ It is therefore incorrect to describe all Abhidharma as a theory of eternal, ind
 
 One of Mahayana’s most important thinkers is Nagarjuna, associated with the formation of the Madhyamaka school. His principal work is the Mulamadhyamakakarika, the “Root verses on the middle way.”
 
-Madhyamaka develops the teaching of shunyata-emptiness. Emptiness does not mean a complete absence of existence. It indicates the absence of svabhava understood as an independent intrinsic nature.
+Madhyamaka develops the teaching of shunyata - emptiness. Emptiness does not mean a complete absence of existence. It indicates the absence of svabhava understood as an independent intrinsic nature.
 
 #### Conditionality and intrinsic nature
 
@@ -175,7 +175,7 @@ In verses 24.8–10, Nagarjuna emphasises the necessity of the two truths: the u
 
 #### The emptiness of emptiness
 
-If emptiness is declared the one independently existing absolute thing, philosophy once again acquires an independent principle-precisely what it sought to abandon. Emptiness itself is therefore also empty of independent intrinsic existence.
+If emptiness is declared the one independently existing absolute thing, philosophy once again acquires an independent principle - precisely what it sought to abandon. Emptiness itself is therefore also empty of independent intrinsic existence.
 
 This does not make it meaningless. It identifies a particular mistake: attributing intrinsic existence to things and relationships. But it must not become a new object of clinging. In 13.8, Nagarjuna warns against turning emptiness into a fixed view.
 
@@ -199,7 +199,7 @@ But “everything exists in my head” is far too crude a translation. Yogacara 
 
 #### Store consciousness and karmic seeds
 
-To explain continuity without an unchanging self, some Yogacara systems develop a theory of eight consciousnesses. Alongside the six kinds of consciousness, they introduce klishta-manas-the afflicted mind inclined towards appropriation-and alaya-vijnana, store consciousness.
+To explain continuity without an unchanging self, some Yogacara systems develop a theory of eight consciousnesses. Alongside the six kinds of consciousness, they introduce klishta-manas - the afflicted mind inclined towards appropriation - and alaya-vijnana, store consciousness.
 
 Associated with the latter are “seeds” (bija): karmic dispositions that mature under appropriate conditions. This is an attempt to explain the continuity of processes even though individual states of consciousness arise and disappear.
 
@@ -265,7 +265,7 @@ Two claims must be distinguished: “Every being can awaken” and “Every bein
 
 Some recensions and portions of the Mahayana Mahaparinirvana Sutra do use the language of a true self, atman, in relation to Buddha-nature. This historical fact cannot be dismissed in advance by claiming that all positive language in Buddhism must be a mere metaphor.
 
-But the reverse conclusion-“Buddha-nature must therefore be identical to Advaita’s Atman–Brahman”-also requires a separate argument. Similar words can belong to different philosophical constructions.
+But the reverse conclusion - “Buddha-nature must therefore be identical to Advaita’s Atman–Brahman” - also requires a separate argument. Similar words can belong to different philosophical constructions.
 
 The Lankavatara Sutra explicitly asks whether tathagatagarbha is the self of non-Buddhist philosophers; its explanation connects the teaching with emptiness, not-self, and a pedagogical way of giving instruction. Yet not all Buddha-nature texts explain positive language in the same way.
 
@@ -443,7 +443,7 @@ The Model of the Phenomenon is one possible tool of inquiry within monophenomena
 4. Concepts structure the phenomenon into experience.
 5. Experience is the phenomenon structured through concepts.
 
-In the model, sensory experiencing includes sensations, emotions, thoughts, and states-everything that is experienced.
+In the model, sensory experiencing includes sensations, emotions, thoughts, and states - everything that is experienced.
 
 Distinction is the way sensory experiencing is. A concept is a system of distinctions.
 
@@ -461,7 +461,7 @@ We can now consider how questions raised by Buddhism appear within this position
 
 ### 3. Anatta: what does the absence of self mean?
 
-Early Buddhism examines the body, feelings, recognition, formations, and consciousness-the five aggregates of human existence.
+Early Buddhism examines the body, feelings, recognition, formations, and consciousness - the five aggregates of human existence.
 
 None is accepted as an independent, unchanging self.
 
@@ -547,7 +547,7 @@ To distinguish a causal relationship is neither to refute it nor to prove every 
 
 Nagarjuna’s Madhyamaka provides a particularly interesting point of comparison.
 
-It investigates the emptiness of phenomena with respect to svabhava-independent intrinsic existence.
+It investigates the emptiness of phenomena with respect to svabhava - independent intrinsic existence.
 
 Nagarjuna shows that dependent origination is incompatible with regarding things as entirely self-established entities.
 

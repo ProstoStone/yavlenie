@@ -27,11 +27,11 @@ One person differs from another; pain from joy; a thought about a tree from the 
 
 Difference does not establish that kind of independence. An additional argument is required. The fact that two contents are distinguishable does not supply one.
 
-For example, a person, a tree, and the perception of that tree can be distinguished in experience. This does not yet imply that two utterly isolated worlds-inner and outer-exist from the outset, and that we must subsequently discover how to connect them. Such a formulation has already assumed the ontological rupture that remains to be justified.
+For example, a person, a tree, and the perception of that tree can be distinguished in experience. This does not yet imply that two utterly isolated worlds - inner and outer - exist from the outset, and that we must subsequently discover how to connect them. Such a formulation has already assumed the ontological rupture that remains to be justified.
 
 The phrase “there is nothing to connect” does not mean that distances, communication, the need to understand others, or differences between people have disappeared. It means that building a bridge between independently established first principles is not declared an obligatory task before the existence of those first principles has itself been established.
 
-Yet refusing to begin with a rupture does not in itself prove unity. The unity of the phenomenon is an explicitly adopted starting position. Both the methodological refusal to introduce a second independent foundation and the positive assertion of one phenomenon matter, but they are not identical. Conflating these two levels would be the first substitution-before any other philosophy had even entered the discussion.
+Yet refusing to begin with a rupture does not in itself prove unity. The unity of the phenomenon is an explicitly adopted starting position. Both the methodological refusal to introduce a second independent foundation and the positive assertion of one phenomenon matter, but they are not identical. Conflating these two levels would be the first substitution - before any other philosophy had even entered the discussion.
 
 ## 2. Why this is not merely replacing the word “world”
 
@@ -130,7 +130,7 @@ Likewise, “concepts structure the phenomenon into experience” does not mean 
 
 ## 9. Phenomenology, Kant, and philosophy of language: a shared subject does not imply a shared method
 
-Examining experiencing does not in itself amount to adopting the phenomenological method. Phenomenology studies modes of givenness and the structure of experience; in some of its branches, a significant place is assigned to intentionality-the directedness of experiencing toward something. These questions may overlap with questions explored through the *Model of the Phenomenon*, but such overlap does not establish the identity of their starting positions.
+Examining experiencing does not in itself amount to adopting the phenomenological method. Phenomenology studies modes of givenness and the structure of experience; in some of its branches, a significant place is assigned to intentionality - the directedness of experiencing toward something. These questions may overlap with questions explored through the *Model of the Phenomenon*, but such overlap does not establish the identity of their starting positions.
 
 The unity of the phenomenon is not derived from phenomenological reduction. Equally, it would be a mistake to portray all phenomenology as a doctrine of two independent substances and then refute this caricature by pointing to the absence of a separate observer. Intentionality as a subject of inquiry does not itself establish that kind of substantial division.
 
@@ -190,7 +190,7 @@ The original unity entails neither personal immortality, nor the necessary conti
 
 It is especially dangerous to turn the non-introduction of a premise into a new property of the phenomenon. Not introducing time as a fundamental external foundation does not establish eternity. Not requiring an independent controller does not establish chaos or universal predetermination. Not assigning an owner to the phenomenon does not disclose a hidden metaphysical nature of “subjectlessness.”
 
-Such claims can only be examined as new propositions requiring grounds of their own. The position must not be expanded by multiplying promises or by replacing one set of unjustified first principles with another-now constructed from negations.
+Such claims can only be examined as new propositions requiring grounds of their own. The position must not be expanded by multiplying promises or by replacing one set of unjustified first principles with another - now constructed from negations.
 
 ## 15. How to compare without substituting
 
@@ -199,7 +199,7 @@ A rigorous comparison can proceed through six questions.
 1. What exactly does monophenomenalism assert, in its original formulation?
 2. Does the claim belong to the position itself, to the model's specialized definitions, or to a later interpretation?
 3. What specific claim is made by the theory under comparison, and in what context?
-4. Do the meanings of the terms, the premises, and the consequences coincide-or only certain words?
+4. Do the meanings of the terms, the premises, and the consequences coincide - or only certain words?
 5. What additional assertions had to be introduced to obtain resemblance or identity?
 6. What is the actual outcome: agreement on a particular proposition, partial resemblance, compatibility, difference, or contradiction?
 

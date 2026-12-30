@@ -9,7 +9,7 @@ Here this means you do not need permission simply to exist. Not because you poss
 
 Perhaps that's one of the most suspicious things you can say to anyone. They immediately think of everything they're not free from: a body that gets tired; money they don't have; promises they must keep; laws they can't break without consequences; a fear they can't shake off. All they have to do is look at their life to object: “How can you possibly call this absolute freedom?”
 
-And they'd be right-if we were talking about freedom in the sense of available options. But the freedom at issue here can't be measured by options. It doesn't promise unlocked doors, immunity from consequences, or control over events. You don't have to stop being afraid, learn to accept life, or become someone else.
+And they'd be right - if we were talking about freedom in the sense of available options. But the freedom at issue here can't be measured by options. It doesn't promise unlocked doors, immunity from consequences, or control over events. You don't have to stop being afraid, learn to accept life, or become someone else.
 
 More than that, **you don't even have to choose it**.
 
@@ -19,7 +19,7 @@ But what if there was never any need to assume a separate prisoner in the first 
 
 ## Freedom that has an opposite
 
-Ordinary freedom is always distinguished in relation to something. Freedom to leave a room makes sense against the possibility of being locked inside. Freedom of speech makes sense against a prohibition on speaking. A free evening makes sense against work and obligations. People may have rights, opportunities, and room for decisions-or they may face restrictions. These differences matter. People fight for such freedoms, protect them, and negotiate their limits.
+Ordinary freedom is always distinguished in relation to something. Freedom to leave a room makes sense against the possibility of being locked inside. Freedom of speech makes sense against a prohibition on speaking. A free evening makes sense against work and obligations. People may have rights, opportunities, and room for decisions - or they may face restrictions. These differences matter. People fight for such freedoms, protect them, and negotiate their limits.
 
 But try removing everything against which freedom is contrasted. What, exactly, would remain of the word “freedom”?
 
@@ -47,13 +47,13 @@ Within monophenomenalism, everything is considered as one phenomenon. “I,” w
 
 You can choose between coffee and tea. But **there need not be another, fundamental choice: whether to be the one to whom that choice belongs at all**.
 
-## Why determinism comes so close-and then stops
+## Why determinism comes so close - and then stops
 
 There is a remarkable honesty in determinism. If an action is connected with preceding circumstances, we cannot identify a moment when an independent director appears out of nowhere, breaks the entire chain, and announces, “From now on, this decision belongs to me alone.”
 
 The desire to change our desires is itself distinguishable in relation to conditions. The decision to become more decisive has conditions. Even rebellion against predetermination doesn't arise in a separate room sealed off from everything else.
 
-Gradually the image of a little sovereign inside the person begins to disappear-the ruler to whom the body, thoughts, and events were supposedly meant to answer. Scientific determinism, however, is not merely a feeling of imprisonment: it is a substantive position about causal relations that can be examined on its own merits. The further question arises when someone experiences those relations as a verdict: “It couldn't have been otherwise, so I am forever a prisoner of causes.” That additional judgment is not established by causal explanation itself.
+Gradually the image of a little sovereign inside the person begins to disappear - the ruler to whom the body, thoughts, and events were supposedly meant to answer. Scientific determinism, however, is not merely a feeling of imprisonment: it is a substantive position about causal relations that can be examined on its own merits. The further question arises when someone experiences those relations as a verdict: “It couldn't have been otherwise, so I am forever a prisoner of causes.” That additional judgment is not established by causal explanation itself.
 
 And with that comes a new form of unfreedom: if I'm not an independent ruler, I must be a prisoner of causes.
 
@@ -159,7 +159,7 @@ Everything can continue just as it did. Not because it *must* continue that way,
 
 At this point it's tempting to pronounce the final formula: “So everything has always been free.” Almost immediately, though, we see that “everything,” “free,” and “always” are also distinctions. “Always” doesn't establish eternal duration. “Free” doesn't designate an invisible property of things. And “everything” doesn't turn the phenomenon into a gigantic object containing all the others.
 
-We can use these words-just as we use “I decided,” “yesterday,” “cause,” and “responsibility.” We simply needn't turn a way of speaking into a separate foundation for what happens.
+We can use these words - just as we use “I decided,” “yesterday,” “cause,” and “responsibility.” We simply needn't turn a way of speaking into a separate foundation for what happens.
 
 At the limit, even the phrase “absolute freedom” need not become the final name for the phenomenon. There is no need to defend that name against disagreement, defeat determinism, fear, choice, law, or concepts, or experience any special state to validate it.
 
@@ -167,8 +167,8 @@ In this sense, “you are absolutely free” is not news that you have acquired 
 
 Nothing to acquire. No one to grant it. No other side of the phenomenon to escape to. But this is not emptiness in place of the world: the bus arrives or runs late, people choose and hesitate, love and loss occur, mistakes are made and corrected, causes operate, consequences unfold. None of that needs to be abolished.
 
-We can still call this absolute liberation-not an acquired superpower, but freedom from the demand to pass judgment on ourselves before life may begin. We can act, learn, make mistakes, love, and change without treating who we are today as defective and in need of repair before we are allowed to live.
+We can still call this absolute liberation - not an acquired superpower, but freedom from the demand to pass judgment on ourselves before life may begin. We can act, learn, make mistakes, love, and change without treating who we are today as defective and in need of repair before we are allowed to live.
 
-**You don't have to become someone else before you can begin to live. You can change without first condemning yourself-even if you don't believe a word of this essay.**
+**You don't have to become someone else before you can begin to live. You can change without first condemning yourself - even if you don't believe a word of this essay.**
 
 And even that is not a rule you have to live up to.

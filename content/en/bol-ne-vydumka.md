@@ -1,11 +1,11 @@
 Pain doesn't become imaginary
-Why calling pain a “concept” doesn't make the pain disappear-and why making distinctions doesn't turn the world into an illusion.
+Why calling pain a “concept” doesn't make the pain disappear - and why making distinctions doesn't turn the world into an illusion.
 Essay
 2026-11-03
 
 You accidentally touch a hot mug. Your hand jerks back; you've burned your finger. A minute later, you can explain what happened: “I burned myself. It hurts.” An hour later, you might complain about it to a friend. By tomorrow, you may have almost forgotten it.
 
-Each of these moments involves something different: heat, pain, the movement of your hand, a memory, a story. It's tempting to assume that a philosophy that calls these things concepts must regard them as unreal-as though pain exists only because you know the word “pain.”
+Each of these moments involves something different: heat, pain, the movement of your hand, a memory, a story. It's tempting to assume that a philosophy that calls these things concepts must regard them as unreal - as though pain exists only because you know the word “pain.”
 
 But that doesn't follow. In *Model of the Phenomenon*, the word “concept” has an unusual meaning. And misunderstanding that meaning can lead you astray before you've even begun exploring the position.
 
