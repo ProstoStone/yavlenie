@@ -334,7 +334,7 @@ for lang in ("ru","en"):
 
 
 # Keep the reading layer self-contained while preserving official references.
-from build import project_catalogue, PROJECT_INDEX, local_editions, sources
+from build import project_catalogue, PROJECT_INDEX, local_editions, sources, SOURCE, SOURCE_BASE, href
 for lang in ('ru','en'):
  directory=OUT/('en' if lang=='en' else '')
  home=(directory/'index.html').read_text()
@@ -364,9 +364,24 @@ for lang in ('ru','en'):
   if lang=='ru' and 'en' in p.relative_to(directory).parts:continue
   html=p.read_text()
   header=html.split('<header',1)[1].split('</header>',1)[0]
-  footer=html.split('<footer>',1)[1]
+  footer=html.split('<footer class="ecosystem-footer">',1)[1].split('</footer>',1)[0]
   project_link='<a href="'+project_catalogue(lang)+'">'+('All projects' if lang=='en' else 'Все проекты')+'</a>'
-  assert header.count(project_link)==1 and footer.count(project_link)==0,(lang,p,'project portal must appear once in the header')
+  assert header.count(project_link)==1 and footer.count(project_link)==1,(lang,p,'project portal must appear once in the header and once in the shared footer')
   assert 'https://prostostone.github.io/map/' not in header,(lang,p,'former semantic-map header link retained')
-  assert 'href="https://prostostone.github.io/map/'+('en.html' if lang=='en' else '')+'"' in footer,(lang,p,'semantic map footer reference lost')
+  assert footer.count('class="es-footer-local"')==1 and footer.count('class="es-footer-common"')==1
+  assert footer.count('class="es-footer-group"')==3
+  assert html.count('href="https://prostostone.github.io/assets/ecosystem-footer.css"')==1
+  assert html.count('id="top"')==1 and footer.count('href="#top"')==1
+  common_links=[
+   project_catalogue(lang),SOURCE,'https://prostostone.github.io/map/'+('en.html' if lang=='en' else ''),
+   'https://prostostone.github.io/search/',SOURCE_BASE+'texts.html',SOURCE_BASE+'preprints.html',
+   SOURCE_BASE+'zenodo.html',SOURCE_BASE+'philarchive.html','https://orcid.org/0009-0003-2894-7386',
+   'https://philpeople.org/profiles/roman-dudnikov','https://prostostone.github.io/ai_guide_ru.txt',
+   'https://prostostone.github.io/ai_guide_en.txt',PROJECT_INDEX,'https://prostostone.github.io/projects/catalog.json',
+   'https://prostostone.github.io/workspace/#lang='+lang+'&amp;section=start',
+  ]
+  assert all(footer.count('href="'+link+'"')==1 for link in common_links),(lang,p,'shared footer link missing or duplicated')
+  assert footer.count('target="_blank" rel="noopener noreferrer"')==2
+  local_links=[href(lang,'glossary/'),href(lang,'catalog/'),url(lang,'feed.xml'),href(lang,'about/')]
+  assert all(footer.count('href="'+link+'"')==1 for link in local_links),(lang,p,'site-specific footer link lost')
 print('OK: local-first work navigation, formal citations, separate project catalogue and AI indexes')

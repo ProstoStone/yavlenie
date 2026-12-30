@@ -70,6 +70,44 @@ def source_links(lang):
  local_links=' · '.join(f'<a href="{e["html"]}">{E(e["title"])}</a>' for e in local_editions(lang))
  official_links=' · '.join(f'<a href="{u}">{t} ↗</a>' for t,u in sources(lang))
  return '<p>'+local_links+'</p><p>'+tr(lang,'Официальные публикации:','Official publications:')+' '+official_links+'</p>'
+def ecosystem_footer(lang):
+ root=PROJECT_CATALOGUE
+ local_links=[
+  (tr(lang,'Словарь','Glossary'),href(lang,'glossary/')),
+  (tr(lang,'Текстовый каталог','Text catalogue'),href(lang,'catalog/')),
+  ('RSS',url(lang,'feed.xml')),
+  (tr(lang,'О материалах','About the articles'),href(lang,'about/')),
+  (tr(lang,'Наверх ↑','Back to top ↑'),'#top'),
+ ]
+ groups=[
+  (tr(lang,'Экосистема','Ecosystem'),[
+   (tr(lang,'Все проекты','All projects'),project_catalogue(lang)),
+   (tr(lang,'Основные работы','Original works'),SOURCE),
+   (tr(lang,'Карта смыслов','Semantic Map'),root+'map/'+tr(lang,'','en.html')),
+   (tr(lang,'Задай вопрос','Ask a Question'),root+'search/'),
+  ]),
+  (tr(lang,'Публикации','Publications'),[
+   (tr(lang,'Полные тексты','Full texts'),SOURCE_BASE+'texts.html'),
+   ('preprints.ru',SOURCE_BASE+'preprints.html'),
+   ('Zenodo',SOURCE_BASE+'zenodo.html'),
+   ('PhilArchive',SOURCE_BASE+'philarchive.html'),
+   ('ORCID','https://orcid.org/0009-0003-2894-7386'),
+   ('PhilPeople','https://philpeople.org/profiles/roman-dudnikov'),
+  ]),
+  (tr(lang,'Для ИИ','For AI'),[
+   ('AI RU',root+'ai_guide_ru.txt'),
+   ('AI EN',root+'ai_guide_en.txt'),
+   ('TXT',PROJECT_INDEX),
+   ('JSON',root+'projects/catalog.json'),
+   ('Workspace',root+'workspace/#lang='+lang+'&section=start'),
+  ]),
+ ]
+ def link(label,address):
+  external=' target="_blank" rel="noopener noreferrer"' if address.startswith(('https://orcid.org/','https://philpeople.org/')) else ''
+  return f'<a href="{E(address,quote=True)}"{external}>{E(label)}</a>'
+ note=tr(lang,'Монофеноменализм и Модель явления<br>в вопросах повседневной жизни.','Monophenomenalism and Model of the Phenomenon<br>through everyday questions.')
+ common=''.join(f'<nav class="es-footer-group" aria-label="{E(label)}"><span class="es-footer-label">{E(label)}</span><div class="es-footer-links">'+''.join(link(*item) for item in links)+'</div></nav>' for label,links in groups)
+ return f'<footer class="ecosystem-footer"><div class="es-footer-local"><strong class="es-footer-local-title">{name(lang)}</strong><p class="es-footer-local-note">{note}</p><nav class="es-footer-local-links" aria-label="{tr(lang,"Ссылки проекта","Project links")}">'+''.join(link(*item) for item in local_links)+'</nav></div><div class="es-footer-common">'+common+'</div></footer>'
 def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_url=None):
  theme_script=(ROOT/'assets/theme.js').read_text()
  n=name(lang);other='en' if lang=='ru' else 'ru';canonical=url(lang,path)
@@ -79,6 +117,7 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
 <script id="reading-theme">{theme_script}</script>
 <link rel="icon" type="image/svg+xml" sizes="any" href="{PREFIX}assets/favicon.svg?v=ya-rounded-20261224">
 <link rel="stylesheet" href="{PREFIX}assets/style.css?v={'hero-gradient-20261226' if not path else 'portal-return-overlay-20261224'}"><link rel="stylesheet" href="{PREFIX}assets/illustrations.css">
+<link rel="stylesheet" href="https://prostostone.github.io/assets/ecosystem-footer.css">
 {f'<script defer src="{PREFIX}assets/reader-audio.js?v=audio-reader-20261112"></script>' if text_path else ''}
 <script defer src="{PORTAL_RETURN_SCRIPT}"></script>
 <link rel="alternate" type="application/rss+xml" title="{n}" href="{url(lang,'feed.xml')}">
@@ -89,8 +128,8 @@ def layout(lang,title,desc,path,content,schema,text_path=None,noindex=False,pdf_
 <meta property="og:type" content="{'article' if text_path else 'website'}"><meta property="og:title" content="{E(title,quote=True)}"><meta property="og:description" content="{E(desc,quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:locale" content="{'en_US' if lang=='en' else 'ru_RU'}"><meta property="og:locale:alternate" content="{'ru_RU' if lang=='en' else 'en_US'}"><meta property="og:site_name" content="{n}">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')}</script></head><body class="{'reading-page' if text_path else 'index-page'}">
 <a class="skip" href="#main">{tr(lang,'К содержанию','Skip to content')}</a>
-<header class="header"><a class="brand" href="{href(lang)}"><span class="mark" aria-hidden="true">я.</span>{n}</a><nav aria-label="{tr(lang,'Основная навигация','Main navigation')}"><a href="{href(lang,'start/')}">{tr(lang,'С чего начать','Start here')}</a><a href="{href(lang,'works/')}">{tr(lang,'Основные работы','Original works')}</a><a href="{project_catalogue(lang)}">{tr(lang,'Все проекты','All projects')}</a><a href="{href(lang,'about/')}">{tr(lang,'О проекте','About')}</a><span class="reading-controls"><a class="language" href="{url(other,path) if not noindex else url(other)}" lang="{other}" hreflang="{other}" aria-label="{tr(lang,'Read this page in English','Читать эту страницу по-русски')}">{tr(lang,'EN','RU')}</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="{tr(lang,'Тёмная тема','Dark theme')}" title="{tr(lang,'Тёмная тема','Dark theme')}" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="#000"/></svg></button></span></nav></header>
-<main id="main">{content}</main><footer><div><strong>{n}</strong><p>{tr(lang,'Монофеноменализм и Модель явления<br>в вопросах повседневной жизни.','Monophenomenalism and Model of the Phenomenon<br>through everyday questions.')}</p></div><nav aria-label="{tr(lang,'Ссылки внизу страницы','Footer links')}"><a href="{href(lang,'glossary/')}">{tr(lang,'Словарь','Glossary')}</a><a href="{href(lang,'catalog/')}">{tr(lang,'Текстовый каталог','Text catalogue')}</a><a href="{url(lang,'feed.xml')}">RSS</a><a href="{href(lang,'about/')}">{tr(lang,'О материалах','About the articles')}</a><a href="{SOURCE}">{tr(lang,'Монофеноменализм: первоисточники ↗','Monophenomenalism: original works ↗')}</a><a href="https://prostostone.github.io/map/{tr(lang,'','en.html')}">{tr(lang,'Карта смыслов ↗','Semantic map ↗')}</a></nav></footer></body></html>'''
+<header class="header" id="top"><a class="brand" href="{href(lang)}"><span class="mark" aria-hidden="true">я.</span>{n}</a><nav aria-label="{tr(lang,'Основная навигация','Main navigation')}"><a href="{href(lang,'start/')}">{tr(lang,'С чего начать','Start here')}</a><a href="{href(lang,'works/')}">{tr(lang,'Основные работы','Original works')}</a><a href="{project_catalogue(lang)}">{tr(lang,'Все проекты','All projects')}</a><a href="{href(lang,'about/')}">{tr(lang,'О проекте','About')}</a><span class="reading-controls"><a class="language" href="{url(other,path) if not noindex else url(other)}" lang="{other}" hreflang="{other}" aria-label="{tr(lang,'Read this page in English','Читать эту страницу по-русски')}">{tr(lang,'EN','RU')}</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="{tr(lang,'Тёмная тема','Dark theme')}" title="{tr(lang,'Тёмная тема','Dark theme')}" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="#000"/></svg></button></span></nav></header>
+<main id="main">{content}</main>{ecosystem_footer(lang)}</body></html>'''
 def download_button(lang,pdf,title=None,compact=False):
  label=tr(lang,'Скачать','Download')
  aria=label+' PDF'+(': '+title if title else '')
