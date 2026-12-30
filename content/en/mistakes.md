@@ -7,7 +7,7 @@ A cup lies shattered on the floor. A minute ago it was standing on the table. No
 
 It seems obvious that a mistake has occurred. But where, exactly, is it?
 
-In the shards? In the movement of a hand? In the sound of breaking glass? In the regret? If the person had wanted to get rid of an old cup and deliberately smashed it, the very same outcome might be called a success. If the cup was a favorite, a loss. If it was part of a performance, a spectacular finale.
+In the shards? In the movement of a hand? In the sound of the impact? In the regret? If the person had wanted to get rid of an old cup and deliberately smashed it, the very same outcome might be called a success. If the cup was a favorite, a loss. If it was part of a performance, a spectacular finale.
 
 The shards are still shards. What has changed is **what we compare the event against**.
 
@@ -73,7 +73,7 @@ Yes. The cup broke. A shard can cut your finger. Someone else may be angry. A po
 
 But consider what we call a *consequence*. We distinguish one event from another, arrange them in time, and establish a connection: “This happened because of that.” That is how we describe, investigate, predict, and act. Such descriptions can be more or less accurate. They can save lives.
 
-Yet in *Model of the Phenomenon*, time and causality are not introduced as an independent framework behind experiencing. **Outside concepts, there are no “consequences” as special things waiting for us beyond the phenomenon.** There is the phenomenon, within which we distinguish an action, pain, loss, the following day, a causal connection, an attempt to make things right. None of this is an illusion or a nothing. But none of it falls outside the phenomenon to become an independent verdict upon it.
+Yet in *Model of the Phenomenon*, time and causality are not introduced as an independent framework behind experiencing. **Outside concepts, there are no “consequences” as special things waiting for us beyond the phenomenon.** There is the phenomenon, within which we distinguish an action, pain, loss, the following day, a causal connection, an attempt to make things right. These are real distinctions in experience, not illusions. But none of it falls outside the phenomenon to become an independent verdict upon it.
 
 Saying “there are no consequences outside concepts” does not mean “you can jump off a roof and nothing will happen.” Jumping, falling, injury, the fear of loved ones, medical treatment—these are precisely the distinctions we take seriously in experience. What makes them “consequences of a mistake,” however, is a particular set of conceptual connections. That label is not inscribed on the phenomenon from outside.
 
@@ -81,7 +81,7 @@ A consequence therefore does not prove that existence made a mistake. It can be 
 
 ## So why are we afraid of making mistakes?
 
-We are rarely afraid of nothing more than a wrong number or an unfortunate remark. We fear what they supposedly establish about us once and for all. “I'll ruin everything.” “I can't be trusted.” “I'll miss my only chance.” “My life will turn out to have been wrong.”
+We are rarely afraid merely of a wrong number or an unfortunate remark. We fear what they supposedly establish about us once and for all. “I'll ruin everything.” “I can't be trusted.” “I'll miss my only chance.” “My life will turn out to have been wrong.”
 
 Between an action and its evaluation, an entire courtroom grows. There is a defendant, an ideal image of oneself, a verdict, and an imagined correct biography one must spend a lifetime trying to catch up with.
 
