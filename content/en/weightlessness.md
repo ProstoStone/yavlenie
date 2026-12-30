@@ -225,7 +225,7 @@ One may experience anxiety.
 
 One may start making plans again.
 
-One may want recognition or fear losing someone.
+One may want recognition or fear loss.
 
 This does not prove that freedom, conceived as a possession, has been lost.
 
@@ -317,7 +317,7 @@ But they do not have to focus on their breath.
 
 They do not have to experience unity with the world.
 
-They do not have to understand that the tree does not exist as an independent object.
+They do not have to consider the tree in terms of the question of its independent existence.
 
 They do not have to feel gratitude, joy, beauty, or peace.
 
