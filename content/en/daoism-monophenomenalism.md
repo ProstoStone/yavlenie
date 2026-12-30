@@ -43,7 +43,7 @@ The opening of the *Daodejing* draws attention to the difference between Dao and
 
 Different philosophical readings of Dao remain possible. It can appear as the source of the cosmos, an unnamed order of emergence, the manner in which processes unfold, or the horizon of possible ways. Religious Daoist interpretations often emphasize its absolute and generative standing; modern scholarship also offers naturalistic and normative readings in which Dao concerns the structure of possible paths and ways of living. [1; 2; 3]
 
-For that very reason, it is not enough to declare Dao “not a substance” and regard the matter as settled. Some passages are unmistakably cosmogonic; others resist any object-like description. Nor should Dao automatically be turned into an enormous thing hidden behind other things. The reader encounters a philosophical tension: how can a source or order of emergence be thought without making it one more object of the order it is supposed to explain?
+For that very reason, it is not enough to declare Dao “not a substance” and regard the matter as settled. Some passages are unmistakably cosmogonic; others resist any object-like description. Nor should Dao automatically be turned into an enormous thing hidden behind other things. How can a source or order of emergence be thought without making it one more object of the order it is supposed to explain?
 
 ### 4. Dao, de, and the “ten thousand things”
 
@@ -81,7 +81,7 @@ The question “How should one be natural?” therefore has no ready answer in �
 
 In the traditionally transmitted version of chapter 37, Dao is associated with not-acting while nothing remains undone; chapter 48 contrasts daily addition in learning with daily reduction in following Dao. Taking this reduction as a reduction in excessive intervention is one interpretation, rather than the text's literal definition. These images are not about laziness: complicated action may succeed precisely when excessive control ceases to undermine it.
 
-Consider a gardener. A plant needs water, soil, and protection: these are real actions. But it cannot be made to grow by repeatedly pulling its stem upward. Genuine assistance requires an understanding of the processes being supported and the limits of intervention. This is a contemporary illustration, not a disguised translation of a Daoist passage.
+A gardener waters a plant, loosens the soil and protects young shoots from frost. Pulling the stem upwards will not make the plant grow faster. In this contemporary example, the process of growth itself sets limits on intervention. Some actions foster growth, while others can damage the plant.
 
 *Wuwei* remains a normative ideal: it distinguishes fitting from unfitting ways of acting. The slogan “everything is already wuwei” would destroy the point of Daoist recommendations. Daoist wisdom is not identical with the bare fact that something happened.
 
@@ -91,7 +91,7 @@ The *Daodejing* repeatedly associates social unrest with insatiability, rivalry 
 
 The radical force of this idea lies in recognizing that some needs arise because a system of evaluations has already been adopted that makes permanent deficiency unavoidable. If the highest good always lies one step further up the ladder of recognition, every achievement simultaneously becomes another reason to feel inadequate.
 
-Simplicity, however, is not a neutral psychological technique. In the *Daodejing* it is often tied to political and social organization and may entail restricting other people's aspirations. A modern reader should distinguish the possibility of giving up unnecessary rivalry from external regulation of other people's desires. The criticism of excess can itself become excessive when it becomes coercion in the name of “proper naturalness.”
+In the *Daodejing*, simplicity is often tied to political and social organization and may involve restrictions on human aspirations. Giving up unnecessary rivalry of one's own accord differs from trying to regulate other people's desires. The criticism of excess can itself become excessive when it leads to coercion in the name of “proper naturalness.”
 
 ### 9. Softness and weakness: water, yielding, and resilience
 
@@ -116,7 +116,7 @@ A serious inquiry must hold together both the attraction of restraining violence
 
 The *Zhuangzi* is conventionally associated with Zhuang Zhou, a thinker of the fourth century BCE. The surviving text consists of 33 chapters, divided into the Inner Chapters (1–7), Outer Chapters (8–22), and Miscellaneous Chapters (23–33). The received 33-chapter recension is associated with Guo Xiang (third to early fourth century CE) and his commentary; ancient sources knew a longer text. The exact extent of his editorial intervention remains debated. Attribution of all the chapters to a single historical author is untenable. Even the authorship of the Inner Chapters is not demonstrable on a passage-by-passage basis, although they are generally regarded as closest to Zhuang Zhou's original circle of thought. [1; 4; 6]
 
-Genre is crucial here. Fictional and historical figures, animals, artisans, Confucius, and his disciples all speak in this book; stories may even mock their own assumptions. Not every statement made by a character is automatically the author's final doctrine. Sometimes the meaning lies in the way a story shifts the reader's standpoint.
+Genre is crucial here. Fictional and historical figures, animals, artisans, Confucius, and his disciples all speak in this book; stories may even mock their own assumptions. Not every statement made by a character is automatically the author's final doctrine. Sometimes the meaning emerges from a shift of perspective within the story itself.
 
 Where the *Daodejing* often speaks in aphorisms, the *Zhuangzi* shows thinking in motion. Its humor and paradox perform philosophical work by exposing how what seems obvious depends on a standpoint, vocabulary, role, or interest. This does not yet imply that nothing can be known.
 
@@ -162,11 +162,11 @@ The positive content should not be lost: this is not a demand to become stupid, 
 
 ### 16. The debate over the happiness of fish: knowing another
 
-Chapter 17, part of the Outer rather than the Inner Chapters, contains the celebrated exchange between Zhuangzi and Huizi on a bridge over the Hao River. One observes that the fish are happy; the other asks how a human could know a fish's happiness when he is not a fish. One line of interpretation takes the reply to redirect the dispute from a general prohibition on knowing another creature toward the grounds for such knowledge and the meaning of “whence” or “how.” This is an influential approach, not the only possible reading. [4; 9]
+Chapter 17, one of the Outer Chapters of the *Zhuangzi*, describes a debate on a bridge over the Hao River. Zhuangzi observes that the fish are happy. Huizi asks how Zhuangzi knows this, since he is not a fish. At the end of the exchange Zhuangzi returns to the wording of the question and identifies the place from which he knows this, the bridge over the Hao. [4; 9]
 
-The story is especially valuable because the formula “all beings are one” does not settle it. The dispute involves real differences between humans and fish, access to states, the meaning of “from where” and “how,” reasons for ascribing happiness, and the right to reject that ascription. Philosophical interpretations range from criticism of a faulty argument to inquiry into perspectival knowledge and participation in the world. [9]
+One reading of the exchange turns on the difference between asking how knowledge was gained and asking where it was gained. The reply admits of other interpretations. Discussions of the happiness of fish have explored the grounds for knowledge of another creature, the role of perspective and participation in what is happening. [9]
 
-Zhuangzi need not prove that he infallibly knows the fish's internal state. But Huizi's position - “because you are not a fish, you cannot know” - also involves a substantial additional assumption. The issue concerns the limits of knowledge, the possibility of indirect understanding, and how disputants tacitly establish standards for an acceptable answer.
+Huizi argues that Zhuangzi cannot know that the fish are happy because he is not a fish. For that argument to suffice, it would have to rule out the possibility of learning about the happiness of fish from the way they move in the water. This raises a question about the criterion of knowledge. It is possible to doubt the accuracy of an observation while allowing that it can provide grounds for a judgment about another creature's state.
 
 Even within the Daoist tradition, “another's experience” is not resolved merely by invoking Dao. It remains a distinct question about perspectives, signs, communication, and what counts as knowledge.
 
@@ -326,7 +326,7 @@ Nor does the model make differences between dreams and waking irrelevant to ordi
 
 ### 11. The happiness of fish and other experiencing
 
-On the Hao River bridge, the question of knowing the fish's happiness begins with a distinction: a human is not a fish. Huizi turns this difference into an argument against knowledge of another creature; Zhuangzi asks whether this is sufficient, and what “how do you know?” means.
+In the debate on the bridge over the Hao, Huizi appeals to the difference between a human being and a fish. Is that difference sufficient to dismiss Zhuangzi's judgment that the fish are happy? The question concerns the grounds for this particular judgment.
 
 Monophenomenalism makes it possible to pose a different question: why should the practical distinction between a human and a fish immediately count as proof of two independent ontological first principles that require a special metaphysical bridge? Within the adopted position, people, fish, joy, reports, and objections are distinguished in one phenomenon; their distinctness does not oblige us to introduce independent foundations of existence.
 
@@ -336,7 +336,7 @@ Two legitimate results meet here. There is no requirement to accept independent 
 
 ### 12. “Nothing to connect” and a possible resemblance in how questions are posed
 
-An important insight developed in the study of monophenomenalism is that the task of connecting supposedly independent beginnings may arise from the scheme in which the problem was first posed. Start with independent owners and independent worlds, and then a bridge must be sought. First it is worth asking why independence was accepted as a mandatory foundation.
+The problem of connecting independent starting points may arise from the very way the inquiry is framed. If the starting point is a set of independent owners and worlds, a bridge between them must then be found. On what grounds was their independence assumed?
 
 In the *Zhuangzi* one can find a similar attentiveness to the way a question already shapes what can count as its answer. This is especially visible in the stories about right and wrong, dreaming and waking, humans and fish. Yet similarity in a methodological gesture does not make the texts identical. Zhuangzi need not be starting from a problem of connecting independently existing consciousnesses; his concerns involve Dao, transformation, knowledge, and ways of living.
 
@@ -358,9 +358,9 @@ This distinction matters particularly in comparison with Daoism. Calls for simpl
 
 Someone's need for help does not vanish because the situation is considered philosophically. When action is required, practical action remains meaningful. Absolute freedom as an important human implication of monophenomenalism does not abolish responsibility for consequences.
 
-### 15. Objections the comparison must withstand
+### 15. Seven objections to the proposed comparison
 
-The first objection comes from a Daoist interlocutor: does monophenomenalism turn its claim about one phenomenon into the final truth about what, from a Daoist standpoint, cannot be exhausted by naming? The answer lies in distinguishing statuses. Monophenomenalism openly adopts a positive starting position, but does not present it as an incontrovertible logical refutation of every other ontology. Such an answer may still be unsatisfactory to the Daoist interlocutor. Clarifying a starting position marks the boundary of disagreement; it does not automatically settle the disagreement.
+First objection. Does monophenomenalism turn its claim about one phenomenon into the final truth about what, from a Daoist standpoint, cannot be exhausted by naming? The answer lies in distinguishing statuses. Monophenomenalism openly adopts a positive starting position, but does not present it as an incontrovertible logical refutation of every other ontology. Clarifying the status of a starting point identifies the disagreement. It leaves the question of whether naming can exhaust its object unresolved.
 
 Second: why “one,” when the *Zhuangzi* reminds us of the many ways in which what happens may be described and assessed? Unity does not follow automatically from the context-dependence of evaluations, nor does it have to be regarded as their culmination. It is independently adopted. Another thinker remains entitled to reject it and examine the reasons offered for it.
 

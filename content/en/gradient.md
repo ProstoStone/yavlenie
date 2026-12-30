@@ -3,7 +3,7 @@ A field of color, contrast, and one picture: a visual introduction to distinctio
 Illustration
 2026-11-03
 
-Imagine a large sheet with no stripes or drawn objects. Color covers its whole surface: blue emerges in one corner, red and pink in another, while green, yellow, and violet patches spread below. They don't radiate from a single point or stand apart behind lines. One shades gently into another. This isn't a rainbow with predefined bands, but a whole field of shades containing many gradual transitions.
+The large sheet has no stripes or drawings on it. Color covers its whole surface: blue emerges in one corner, red and pink in another, while green, yellow, and violet patches spread below. They don't radiate from a single point or stand apart behind lines. One shades gently into another. This isn't a rainbow with predefined bands, but a whole field of shades containing many gradual transitions.
 
 {{figure:1}}
 
@@ -11,7 +11,7 @@ It's easy to notice a greener area and a yellower one. There's a difference, but
 
 ## Neighbors and contrast
 
-Now imagine several fragments taken from different places on the same sheet. One is deep blue, another green, a third yellow, a fourth reddish. Broad areas of gradual transition may have stood between them on the large sheet. When the fragments sit next to each other, those transitions no longer lie between them. Clear edges, noticeable combinations, and contrast appear.
+The second illustration places fragments from different parts of the same sheet side by side. One is deep blue, another green, a third yellow, a fourth reddish. Broad areas of gradual transition may have stood between them on the large sheet. When the fragments sit next to each other, those transitions no longer lie between them. Clear edges, noticeable combinations, and contrast appear.
 
 {{figure:2}}
 
@@ -45,6 +45,6 @@ Strong color contrast often makes an image more expressive. This is a useful pro
 
 Images of white light or silence may bring distinguishability and indistinguishability to mind. Yet white light doesn't prove a hidden colorless foundation, and silence isn't necessarily the result of all sounds canceling each other out. These too are distinguishable when discussed or experienced. The illustration has no stage at which every distinction has literally been removed, leaving “pure experiencing.”
 
-The gradient and the picture composed of its imagined sections help us consider a simple but easily overlooked thought: **the definiteness of what is experienced doesn't require independent cuts in the phenomenon, and the mutual determination of distinctions doesn't empty them of content**. The world doesn't become empty because it can be considered through distinctions, just as an image doesn't disappear when we understand its color relationships.
+Here is the point of the analogy with the gradient. **The definiteness of what is experienced doesn't require independent cuts in the phenomenon, and the mutual determination of distinctions doesn't empty them of content**. The world doesn't become empty because it can be considered through distinctions, just as an image doesn't disappear when we understand its color relationships.
 
-> To see a picture as one, you don't have to erase the image. To distinguish its colors, you don't have to treat them as separate worlds.
+> Seeing the picture as a whole requires no erasure of the image. Distinguishing its colors requires no assumption that they are separate worlds.

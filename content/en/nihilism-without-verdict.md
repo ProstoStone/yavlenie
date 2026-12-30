@@ -3,7 +3,7 @@ Why the absence of ultimate meaning does not mean that existence lacks something
 Essay
 2026-11-04
 
-Imagine someone who suddenly no longer understands what they are living for.
+Someone suddenly loses all sense of what they are living for.
 
 Only yesterday, things seemed reasonably clear. They needed to finish a project, earn recognition, secure their future, become a better person, find love, or leave something significant behind.
 
@@ -63,7 +63,7 @@ Within that transition may lie an assumption that makes the negative conclusion 
 
 ## An absence is not yet a deficiency
 
-Imagine a room without a chair.
+There is no chair in the room.
 
 By itself, this does not mean that something is missing from the room.
 
@@ -76,8 +76,6 @@ But a deficiency arises only in a particular relation to an expectation, need, o
 We may say, “There is no chair here.”
 
 To say, “There ought to be a chair here, and there isn't,” we must add a criterion.
-
-Now return to existence.
 
 The proposition “No mandatory ultimate purpose of life has been discovered” does not yet contain the proposition “Life is deficient because it lacks a mandatory ultimate purpose.”
 
@@ -105,11 +103,11 @@ There is no need to rush to invent a new meaning to fill the supposed void.
 
 ## The logic of the negative conclusion
 
-To see the problem more clearly, let us separate the argument into propositions.
+The argument that life lacks meaning has three parts.
 
 First: a human life has meaning only if there is an objective ultimate purpose it ought to fulfill.
 
-Second: suppose no such purpose exists.
+The second premise is that no such purpose exists.
 
 Third: life then lacks meaning **only in this deliberately narrow sense of the word**.
 
@@ -235,9 +233,7 @@ And the absence of such a purpose does not erase the significance already distin
 
 A more difficult objection now emerges.
 
-Suppose that no ultimate purpose is mandatory.
-
-Human beings still die.
+Even if no ultimate purpose is mandatory, human beings are still mortal.
 
 They grow older, lose loved ones, and encounter illness. One day an individual's life comes to an end. Some plans remain unfinished; some opportunities are never taken.
 
@@ -287,7 +283,7 @@ But it shows how finitude, purposelessness, and negative evaluation can reinforc
 
 We can go further and refuse to make the distinction between a person's end and the limit of the phenomenon our only argument against nihilism.
 
-For the sake of argument, suppose that individual life does end once and for all and never returns.
+For the purposes of the argument, an individual life ends once and for all and never recurs.
 
 Why should futility follow from that fact?
 
@@ -329,25 +325,11 @@ Confusion begins when the boundary is mistaken for a negative evaluation, as tho
 
 ## Why freedom from meaning goes beyond the right to invent meaning
 
-When someone loses faith in a ready-made destiny, they are often offered a new answer.
-
-No one has determined the meaning of your life?
-
-Determine it yourself.
-
-There is no higher purpose?
-
-Invent your own.
-
-The universe demands nothing of you?
-
-Create something for which you yourself will want to live.
-
-There is genuine freedom in this response.
+Someone who loses faith in a predetermined purpose may be advised to decide what their life means, choose a goal of their own and create something worth living for. What difference does this advice make?
 
 One can choose directions, create values, and discover new forms of activity without waiting for instructions from elsewhere.
 
-Yet it has a limit.
+This solution has a limit.
 
 **If a person must create their own meaning, the necessity of meaning has not disappeared.**
 
@@ -400,8 +382,6 @@ When someone says, “My life must have meaning,” this is a perfectly understa
 It distinguishes a person, their life, expectations, goals, a feeling of dissatisfaction, and an idea of an adequate foundation.
 
 There is no need to deny the person or their experience.
-
-But consider the construction itself.
 
 Here is a life with all its events.
 
@@ -531,33 +511,23 @@ One does not cancel the other.
 
 ## Is this merely a change in the meaning of “meaning”?
 
-Imagine a critic saying:
+The objection is that changing the meaning of a word leaves the nihilist's argument intact. If the question concerned an objective ultimate purpose of human life, pointing to work one loves or to a loved one does nothing to establish that such a purpose exists.
 
-“You have refuted nothing. You have simply changed what the word ‘meaning’ means. The nihilist claims there is no objective ultimate meaning. You agree, and then suggest we should not regard that as a problem.”
+On this point the objection succeeds. The conclusion can even be tested by granting the strongest premise.
 
-This is a strong objection.
+**The stronger premise is that human life has no objective ultimate purpose.** If we grant that premise, life lacks meaning in the precise sense that identifies meaning with such a purpose.
 
-In one respect, it is fair.
+To conclude that life is therefore worthless requires a further premise. **Life has value only if it serves an objective ultimate purpose.** What grounds are there for this condition?
 
-Monophenomenalism need not refute the narrow nihilistic assertion “There is no established objective purpose for human life.”
+The definition specifies what counts as meaning in this argument. It does not explain why serving such a purpose would be the only possible source of value. Thus even if the absence of such a purpose is granted, a negative judgment about life does not follow, much less one about the phenomenon as a whole.
 
-If no such purpose has been discovered, we can acknowledge that we have no grounds for relying on it. That does not prove its impossibility.
+On the weaker premise, no objective ultimate purpose has been established. There is then no basis for relying on one. That fact alone gives no reason to conclude that no such purpose exists.
 
-The disagreement concerns the next step.
+For an individual, a loss of meaning can be devastating. The question of what this person needs remains even after the argument has been examined.
 
-The absence of a goal does not entail a requirement to evaluate the phenomenon negatively.
+**A person may have no idea why the universe exists and still know whom they want to embrace, whom to help and what to devote the day to.** A personal need for meaning and a demand that all existence have an ultimate purpose differ in scope.
 
-To make that conclusion binding, one needs an argument showing that the phenomenon ought to have an ultimate purpose.
-
-That is the argument we are asking for.
-
-If the critic replies, “Personally, I need my life to have meaning,” this describes a real human experience that should not be dismissed.
-
-But a person's need for meaning and the objective necessity of meaning for all existence are different claims. **You don't need to know why the universe exists to know whom you want to embrace, whom you want to help, or what you want to do today.**
-
-If the critic instead says, “I call any life without an ultimate purpose meaningless, but I do not consider such a life bad,” the central disagreement largely disappears.
-
-We may accept the terminology without accepting a negative verdict.
+If “meaningless” describes any life without an ultimate purpose and the value of that life remains a separate question, the dispute over the negative verdict disappears.
 
 The problem arises when a definition quietly becomes an accusation.
 
@@ -625,7 +595,7 @@ We can simply stop demanding that the entire world be an answer to a question wh
 
 ## A world that owes no justification
 
-Imagine an evening.
+Evening falls.
 
 Someone leaves their home and walks along a street. The air is cold. Lights shine in the windows. A bus passes, voices can be heard, and leaves move in the wind.
 

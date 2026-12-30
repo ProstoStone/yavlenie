@@ -21,7 +21,7 @@ Differences don't disappear. Without them, there would be nothing to describe.
 
 ## Different things remain different
 
-One person hears laughter; another reads an upsetting message. Hearing laughter is not the same as reading a message. Tiredness doesn't turn into joy. A hot cup doesn't become cold. And calling everything one phenomenon doesn't make someone else's pain your own.
+One person hears laughter; another reads an upsetting message. Hearing laughter is not the same as reading a message. Tiredness doesn't turn into joy. A hot cup doesn't become cold. And calling everything one phenomenon doesn't make one person's pain another's.
 
 We can still distinguish people, their histories, relationships, memories, possibilities, and actions. There's no need to claim that everyone experiences the same thing, that anyone can read everyone else's thoughts, or that helping someone is no different from hurting them.
 
@@ -35,7 +35,7 @@ In everyday life, that may sound like a tiny adjustment. In philosophy, it chang
 
 It's tempting to picture a colorless material existing first, a mind cutting it into pieces, and a world assembled afterward. But that picture brings in a separate maker, separate tools, and a sequence of construction. The model requires none of these.
 
-The red you see isn't produced by saying the word “red.” Pain doesn't wait for someone to explain it before it hurts. A distinction isn't a knife, and a concept isn't a worker turning raw material into experience.
+The sight of red isn't produced by saying the word “red.” Pain doesn't wait for someone to explain it before it hurts. A distinction isn't a knife, and a concept isn't a worker turning raw material into experience.
 
 Even when we speak of “parts,” “wholes,” and “boundaries,” those words need not refer to independent cuts in the phenomenon itself. We can use them without turning a way of describing things into the workings of a hidden machine.
 

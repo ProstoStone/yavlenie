@@ -183,7 +183,7 @@ In Advaita, liberating knowledge is essential to the path. The model allows us t
 
 But these shared directions do not establish identity between their philosophical claims.
 
-The most important boundaries are worth making explicit.
+We now examine the limits of this resemblance.
 
 ## Brahman and the phenomenon
 
@@ -247,7 +247,7 @@ Monophenomenalism begins with a different positive claim: everything that exists
 
 This is why questions familiar from Advaita may take a different shape within our position. Not because we have found a more convenient name for Brahman, but because we did not begin by requiring the identity of Ātman and Brahman as our foundation.
 
-We can examine people, consciousness, distinctions, and freedom in depth without having to resolve every question of another tradition on that tradition's own terms.
+In *Model of the Phenomenon*, for instance, we can examine which distinctions allow us to speak of consciousness and of the person to whom it belongs.
 
 **We can see where Advaita and monophenomenalism resonate - and at the same time understand why they are distinct philosophies.**
 

@@ -205,11 +205,11 @@ A person stops believing they must become someone great. They no longer search f
 
 But almost immediately another danger appears.
 
-They want to preserve this feeling.
+They want to hold on to the feeling.
 
-Remember it.
+They want to remember it.
 
-Make sure it never disappears.
+They want to be sure it will never go away.
 
 If I was free yesterday but feel anxious again today, have I lost my freedom?
 
@@ -235,13 +235,13 @@ And we need not hold on to that thought either.
 
 ## There is no need even to stop searching
 
-It may seem that a command now follows: stop searching.
+It is easy to turn this thought into a prescription and extend it to every aspiration.
 
-Stop wanting.
+“Stop searching. Stop wanting.”
 
-Stop hoping.
+“Stop hoping.”
 
-Give up your goals, and you will see how simple everything is.
+“Give up your goals, and you will see how simple everything is.”
 
 But such a command immediately restores the structure it promises to destroy.
 
@@ -275,7 +275,7 @@ One need not hold on to the idea that without it existence itself loses its righ
 
 This is a powerful objection to all talk of freedom.
 
-Suppose someone reads a philosophical essay and experiences extraordinary lightness, then encounters bereavement, illness, humiliation, or fear the next day.
+Someone reads a philosophical essay, feels an extraordinary lightness and the next day faces loss, illness, humiliation or fear.
 
 Where has their weightlessness gone?
 
@@ -301,7 +301,7 @@ One may once again feel that one is falling, and that feeling will be what is ac
 
 ## The tree beneath which nothing has to be done
 
-Imagine someone who comes to a tree.
+A person approaches a tree.
 
 They may sit beneath it because they are tired.
 
@@ -311,7 +311,7 @@ Because they feel like sitting.
 
 Or without any particular reason they would care to name.
 
-They hear leaves moving. See light between the branches. Remember unfinished tasks.
+They hear the leaves rustling, see light between the branches and remember unfinished tasks.
 
 But they do not have to focus on their breath.
 
@@ -353,13 +353,13 @@ Any philosophy can be used to excuse inaction. Monophenomenalism has no immunity
 
 But the possibility of living without a mandatory ultimate purpose is not equivalent to refusing particular actions.
 
-If someone matters to you, caring for them does not need cosmic justification.
+Caring for a loved one needs no cosmic justification.
 
-If work matters, you can work.
+The fact that a piece of work matters to someone already gives them a reason to pursue it.
 
-If you need to protect yourself, protecting yourself may be the sensible thing to do.
+A threat can be grounds enough for self-defense.
 
-If you do not want to act, that desire can also be examined - without a duty to turn it immediately into a virtue.
+A reluctance to act can itself be examined without any obligation to turn it into a virtue.
 
 Weightlessness does not say that actions have no consequences.
 

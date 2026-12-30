@@ -3,7 +3,7 @@ One phenomenon, many differences: how Model of the Phenomenon works and why it c
 Introduction
 2026-11-04
 
-Some things seem close and others far away. There are sounds, colors, and touches. A memory of yesterday is not like the cup on the table. Another person is not the same as your thought about them. Pain is not the same as the word “pain.”
+Some things seem close and others far away. There are sounds, colors, and touches. A memory of yesterday is not like the cup on the table. Another person is not the same as a thought about that person. Pain is not the same as the word “pain.”
 
 Differences are everywhere. Sometimes everything we call life seems to depend on them.
 
@@ -11,15 +11,13 @@ And then comes an unusual philosophical statement:
 
 **Everything is one phenomenon.**
 
-The immediate objection is obvious: how can there be one when there are so many?
+How can the phenomenon be one when there are so many distinctions?
 
-But monophenomenalism is not asking us to close our eyes to differences. Its question is different: **why must differences imply several independently existing foundations?**
+Monophenomenalism raises a question about the grounds of these distinctions. **Why should the fact that we distinguish things imply that they have several independent foundations?**
 
 Perhaps describing a multitude of things does not require adding a second world behind what is already there.
 
 This thought, by itself, does not free anyone from fear or prove the structure of the universe. But it changes how we ask familiar questions - about the self, consciousness, reality, choice, and meaning.
-
-Let us explore this without mysticism, compulsory belief, or special states one is supposedly required to attain.
 
 ## What does “everything is one phenomenon” mean?
 
@@ -35,7 +33,7 @@ It does not mean that one person is another person.
 
 And it does not mean that every object is part of some gigantic invisible object called “the phenomenon.”
 
-“One” here does not count identical objects. It expresses a refusal to begin inquiry by assuming two independently given realms: the phenomenon, and then some ultimate reality behind it, already taken to be its source or owner.
+“One” expresses the unity of the phenomenon. It does not count objects. A table and a tree, a person and their thought of the tree are distinguished within one phenomenon. In examining these distinctions we do not assume at the outset that some further reality behind the phenomenon is its source or owner.
 
 Differences do not disappear. They are precisely what remains to be investigated.
 
@@ -47,8 +45,6 @@ And this is a philosophical position, not a newly discovered law of physics.
 
 ## Why this is not proof that the external world is absent
 
-There is an obvious objection.
-
 We perceive things. Does that mean only perception exists, while things beyond perception do not?
 
 No. That conclusion would be far too quick.
@@ -58,8 +54,6 @@ Our assertions about reality, and the ways we test them, are available to us wit
 But the fact that an assertion about an object is given in experience **does not logically entail** that the object cannot exist independently of a particular instance of experiencing.
 
 Monophenomenalism does not prove the absence of the external world. It proposes that we not treat an independently existing external source as a compulsory starting assumption unless the need for that assumption has been argued for.
-
-This is an important difference.
 
 “Not required to assume” is not the same as “proved not to exist.”
 
@@ -119,11 +113,11 @@ It may sound as though only the five senses are meant: sight, hearing, taste, sm
 
 But in *Model of the Phenomenon*, sensory experiencing includes more than sensations. It also encompasses emotions, thoughts, memories, and states.
 
-Imagine hearing the sound of rain and remembering a walk.
+There is the sound of rain. A memory of a walk comes to mind.
 
 The sound and the memory are distinct. One may seem external and the other internal. Yet in the experience available to us there are the sound, the memory, and the difference between them.
 
-This is not a claim that your thoughts create the rain.
+This does not imply that a thought or a memory creates the rain.
 
 Nor is it a claim that a memory is physically made of the same material as a sound wave.
 
@@ -133,15 +127,13 @@ The ordinary explanation of rain in terms of atmospheric processes remains usefu
 
 ## A concept is not just a thought or a word
 
-This is one of the most important points.
-
 In everyday language, a concept is an idea, a theory, or a plan. Concepts may seem to exist only in the mind and to require words.
 
 In *Model of the Phenomenon*, the term is broader.
 
 **A concept is a distinction, understood as a system of distinctions.**
 
-Imagine a white cup on a dark table.
+A white cup stands on a dark table.
 
 The cup differs from the table in color, form, boundary, and presumed use. We can distinguish near from far, smooth from rough, cup from non-cup.
 
@@ -175,7 +167,7 @@ The model does not introduce such a scene.
 
 “Structuring” does not name a manufacturing sequence. It describes how distinctions are present as experience.
 
-Consider a melody.
+A melody is playing.
 
 We can distinguish separate notes, pitch, duration, rhythm, and the beginning and end of a phrase. That does not mean that a separate hidden melody exists somewhere, with notes subsequently glued onto it.
 
@@ -190,8 +182,6 @@ We need not imagine a phenomenon without differences, then conceptual processing
 These are three ways of describing, not three worlds.
 
 ## What happens to the familiar “I”?
-
-Now we approach a question that often makes philosophy intensely personal.
 
 Who experiences all this?
 
@@ -249,7 +239,7 @@ Changing the way a problem is posed must not be presented as solving every detai
 
 ## Freedom without a second chooser
 
-Imagine an ordinary choice: to go for a walk or stay at home.
+Someone is deciding whether to go for a walk or stay at home.
 
 There is the weather, tiredness, plans, desires, and memories. There is hesitation. Sometimes there is a distinct feeling: “I am the one making this decision.”
 
@@ -265,7 +255,7 @@ But “absolute freedom” cannot simply be an unlimited version of freedom of c
 
 In the strict vocabulary of the model, it too remains a concept, not a new property that the phenomenon must acquire.
 
-Showing that there is no need to posit an independent fundamental prisoner is not promising a life without limitations.
+Describing this choice requires no separate “prisoner” outside what is happening. The limits on a person's life remain.
 
 Nor is it a demand that a person rid themselves of every desire.
 
@@ -339,8 +329,6 @@ One may consider the arguments, test their consistency, and disagree.
 
 ## How to test whether this way of asking questions is useful
 
-Instead of solving every problem with one sentence, let us work through a particular example.
-
 Someone loses their job and thinks, “I'm worthless.”
 
 We can distinguish at least an event, memories of it, anxiety about the future, an evaluation of oneself, and an assumed standard the person believes they must meet.
@@ -362,8 +350,6 @@ A similar form of inquiry can be applied to fear, freedom, responsibility, meani
 It does not prescribe a ready-made outcome. It makes certain usually unnoticed assumptions visible.
 
 ## The model also applies to itself
-
-One final point is particularly important.
 
 The sentence “Everything is one phenomenon” is itself given as a distinction.
 
@@ -405,16 +391,16 @@ When I say “the meaning of life,” why am I assuming that existence as a whol
 
 These questions do not forbid familiar answers. They help us see what the answers rest on.
 
-You may read about [freedom](/yavlenie/en/freedom/), then the [Übermensch](/yavlenie/en/after-ubermensch/) and [nihilism](/yavlenie/en/nihilism-without-verdict/). You can begin with the [glossary](/yavlenie/en/glossary/) or go directly to the original works.
+A separate essay examines [freedom](/yavlenie/en/freedom/). Two others discuss the [Übermensch](/yavlenie/en/after-ubermensch/) and [nihilism](/yavlenie/en/nihilism-without-verdict/). Definitions appear in the [glossary](/yavlenie/en/glossary/) and in the original works.
 
 In monophenomenalism, there is no need to become someone else first in order to gain the right to investigate what happens.
 
-You need neither a special state nor a new world hidden behind this one.
+Such inquiry requires neither a special state nor another world behind this one.
 
 There is what happens. There are differences. There are questions that arise within it.
 
 **Differences don't require another world. And examining them doesn't require another observer.**
 
-You do not even have to agree with that sentence.
+Even this claim is open to disagreement.
 
 It, too, is part of what can be examined.

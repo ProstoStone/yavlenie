@@ -15,7 +15,7 @@ Each person has consciousness. Experiences arise in consciousness. Experiences b
 
 Nothing unusual seems to have been said.
 
-But let us look more closely.
+We can look more closely at what we have just said.
 
 So far, these are distinctions: person, world, consciousness, experiencing, other people. None of them yet requires an independent original foundation.
 
@@ -71,11 +71,11 @@ One accepted division gives rise to further questions, whose answers often call 
 
 But why must they denote independent original foundations instead of ways in which experiencing is distinguished?
 
-If no such foundation has been established, the philosophical abyss may belong to a description we adopted, rather than to what exists.
+If there is no such foundation, the philosophical gulf may be a feature of the description we have adopted rather than a necessary feature of what exists.
 
 Another beginning becomes possible.
 
-Do not seek to assemble the accepted separations like puzzle pieces. **Do not accept distinctions as original foundations. Do not cut a painting into pieces along the outlines of the figures depicted in it.**
+Instead of looking for a way to piece together what we have assumed to be separate, as if assembling a jigsaw puzzle, we can question the assumption itself. **We need not take distinctions for original foundations. We need not cut the picture into pieces along the outlines of the figures it depicts.**
 
 **The distinctions remain, but unexperienced independent existence is not introduced behind them.**
 
@@ -147,7 +147,7 @@ Experience is not a collection of objects in consciousness. It is the phenomenon
 
 **They are distinctions in the phenomenon.**
 
-Do not replace this with a different theory. The phenomenon is not a vast box filled with little consciousnesses, a cosmic subject possessing human experiences, a hidden substance producing people, or an empty space containing things.
+At this point it matters that we do not substitute a different theory for what we have said. The phenomenon is not a vast box filled with little consciousnesses, a cosmic subject possessing human experiences, a hidden substance producing people, or an empty space containing things.
 
 Each would add something the starting position does not require.
 
@@ -159,7 +159,7 @@ Even “one” is a concept through which the starting position is expressed.
 
 “I experience.”
 
-This ordinary statement already distinguishes “I” and “experiencing.” The further thought comes easily: experiencing belongs to the “I.”
+When we examine this ordinary statement, we find a distinction between “I” and “experiencing.” It is easy to go on to say that experiencing belongs to the “I.”
 
 But what is this owner?
 
@@ -229,7 +229,7 @@ There is no compulsory problem of how to join them.
 
 ## Why this is not just a game of words
 
-“You have called people distinctions. What does that explain?”
+One objection is that we have merely called people distinctions. What does the change of name itself explain?
 
 Renaming alone explains nothing. But a concept in the model is not an arbitrary label. It is a system of distinctions through which the relevant content of experience is determinate.
 
@@ -359,7 +359,7 @@ Its starting position contains no independently established second foundation be
 
 ## What if a foundation is discovered?
 
-Suppose new knowledge emerges: previously unknown life, new ways of studying consciousness, evidence of worlds no one had suspected.
+New knowledge may emerge. We may discover unfamiliar forms of life, develop new ways of studying consciousness or find evidence of worlds whose existence no one had suspected.
 
 Such discoveries may overturn familiar explanations and reveal wholly new relations.
 
@@ -439,7 +439,7 @@ Nor need it stand beyond the phenomenon to be a definite philosophical position.
 
 ## There is nothing to join
 
-Return to the beginning.
+We return to the beginning.
 
 A person. A world. Other people. Each with a consciousness of their own.
 
@@ -467,13 +467,13 @@ These distinctions need not be destroyed.
 
 Nor need they be accepted as independent foundations of existence.
 
-“How do I connect my consciousness to another's?” already presupposes mine and another's as separate origins.
+In the formulation we have examined, my consciousness and the consciousness of another person are taken from the outset as separate starting points. Hence the question of how to connect them.
 
-“How does an observer reach the world?” presupposes an observer and world as separate independent sides.
+Likewise, our question about how an observer gains access to the world already treats the observer and the world as independently established terms of the relation.
 
-“How does the phenomenon become one?” presupposes a division that must be overcome.
+And in the question “How does the phenomenon become one?” unity is already conceived as the result of joining what was previously separate.
 
-**None of these divisions had to be accepted to begin with everything as one phenomenon.**
+**We did not have to accept any of these divisions in order to begin by considering everything as one phenomenon.**
 
 We have not discovered a secret mechanism connecting independent existences, found a final observer, or produced a definitive theory of how consciousnesses receive experiences.
 

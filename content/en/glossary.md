@@ -31,7 +31,7 @@ The fifth thesis does not announce a new product: it returns us to the phenomeno
 
 **In the model:** that which is, and is as sensory experiencing.
 
-Imagine hearing rain, seeing light in a window, and thinking about tomorrow. We distinguish a sound, a color, a thought, and an idea of time. The model is not asking us to locate an additional hidden thing behind these, called “the phenomenon,” which somehow produces them all.
+Rain can be heard outside. A light shines in a window. A thought of tomorrow comes to mind. We distinguish a sound, a color, a thought, and an idea of time. The model is not asking us to locate an additional hidden thing behind these, called “the phenomenon,” which somehow produces them all.
 
 “Phenomenon” is not the name of a gigantic object. The term lets us consider what is already there without adding another independent entity at the beginning of the explanation.
 
@@ -43,7 +43,7 @@ Imagine hearing rain, seeing light in a window, and thinking about tomorrow. We 
 
 “One” does not mean all things have one shape, that all people are one person, or that many sensations merge into an indistinguishable mass. Hot differs from cold, yesterday from today, one's own action from another's.
 
-Imagine a conversation: two voices are heard as two voices even though the conversation is described as one happening. This is only an analogy, but it helps distinguish unity from sameness.
+Two voices can be heard in a single conversation. Describing the conversation as one event leaves the voices distinguishable. This analogy helps distinguish unity from sameness.
 
 **Important:** “one” is not a number assigned to an item on a list of objects, nor the name of a universal consciousness. Not needing to posit an independent second foundation does not prove that such a foundation is impossible.
 
@@ -53,7 +53,7 @@ Imagine a conversation: two voices are heard as two voices even though the conve
 
 The name can be misleading: it may sound as if only the five senses - sight, hearing, touch, taste, and smell - are meant. But remembering, worrying, imagining tomorrow, and thinking “I doubt” also count as experiencing in the model.
 
-When you feel cold and remember a previous winter, the cold and the memory are different. The model does not make them one physical process or erase the difference between them. It investigates them as distinguishable within experiencing.
+Feeling cold may bring back a memory of last winter. The sensation and the memory are distinct. The model considers them as distinguishable within experiencing, without requiring that they be treated as a single physical process.
 
 **Do not confuse:** experiencing does not necessarily mean consciously thinking *about* an experience. Nor does the term itself establish a separate owner standing behind everything experienced.
 
@@ -81,11 +81,11 @@ Green can be called green, but the word “green” does not produce its greenne
 
 Why define a concept as a system rather than a single simple label?
 
-Because a particular “this” is distinguished in relation to “not this,” alongside something else, through a boundary, a relation, or a direction. When you say “far,” “near” and “far,” place and distance are already distinguished. When you say “now,” “before,” “after,” and “now” are distinguished.
+A particular “this” is distinguishable in relation to “not this.” The word “far” presupposes a place relative to which distance is determined and a distinction between near and far. “Now” differs from what came before and what will come after.
 
 But this does not imply a rigid scheme in which there is one first, fundamental concept from which all the others grow like branches. The model establishes neither a compulsory tree nor a primary element nor a chronological order in which distinctions arise.
 
-**A useful check:** ask what a particular distinction is related to, and whether you are quietly introducing an independent object behind the relations you are already describing.
+**What is this distinction related to? Are there grounds for positing a separate object behind the relations already described?**
 
 ## Structuring
 
@@ -95,7 +95,7 @@ The word can sound like a manufacturing process: first comes the “raw material
 
 The model assumes no such factory.
 
-Imagine a melody: notes, rhythm, repetition, pauses, and the beginning and ending of a musical phrase can all be distinguished. We need not assume an additional hidden melody existing independently of these relations in order to describe what is heard as a melody.
+A melody has distinguishable notes, rhythm, repetitions, pauses and the beginning and end of a musical phrase. Describing what is heard as a melody requires no further hidden melody existing independently of these relations.
 
 This is only an illustration. The philosophical point is that **structuring does not name a causal operation, a stage in time, or the production of a new phenomenon out of an earlier one**.
 
@@ -107,7 +107,7 @@ In everyday speech, “experience” may refer to knowledge or skills acquired o
 
 Here the term is precisely defined by the fifth thesis.
 
-When you see a cup, distinguish its shape, remember who owns it, and wonder whether the tea inside is hot, all this can be considered as experience. But experience does not become a second object manufactured by someone out of a separate phenomenon.
+Someone sees a cup, makes out its shape, remembers who owns it and wonders whether the tea inside is hot. All of this is considered as experience. Experience does not thereby become a second object manufactured out of a separate phenomenon.
 
 **Do not confuse:** *experience* and *experiencing* are not two independent worlds in this model. The distinction between the English terms is particularly important: *experiencing* corresponds to «переживание», and *experience* to «опыт».
 
@@ -149,7 +149,7 @@ If everything we say about the world is accessible through experience, does that
 
 No.
 
-When you see a tree, you can scientifically investigate its growth, its cells, and its interactions with light. Such explanations remain useful, testable, and significant.
+The growth of a tree, the structure of its cells and the effects of light on the plant are open to scientific investigation. The resulting explanations can be tested and put to use.
 
 Monophenomenalism directs our attention elsewhere: every justification available to us - observation, experiment, logical inference - is formulated and assessed within experience. This **does not entail** that an object existing independently of a particular experience has been proved not to exist.
 
@@ -157,7 +157,7 @@ Monophenomenalism directs our attention elsewhere: every justification available
 
 ## Reality and illusion
 
-In a dream, you may see a street and, upon waking, realize it was a dream. In ordinary life, you can mistake a reflection for an object or misjudge a distance.
+A person may see a street in a dream and realize only on waking that it was a dream. In ordinary life, someone may mistake a reflection for an object or misjudge a distance.
 
 The distinction between real and illusory matters: it helps us test observations and correct errors.
 
@@ -193,7 +193,7 @@ In this vocabulary causality is considered within experience, not as a separatel
 
 ## Purpose, meaning, and value
 
-Imagine going to buy bread. The goal is clear: to obtain bread. If the shop is closed, the outcome does not match your intention. You can change your plan or go home.
+Someone goes to a shop to buy bread. The purpose is clear. If the shop is closed, the person will have to look elsewhere or go home without the bread.
 
 In the model, purpose is examined through direction toward a result, and meaning also through such direction. Value is distinguished in relation to preference: what matters, to whom, and compared with what.
 
@@ -247,11 +247,9 @@ But the converse matters equally: the fact that we cannot directly experience ou
 
 The model does not promise the survival of the familiar “I,” establish what happens after death, or replace knowledge of human mortality.
 
-**Distinguish:** the limit of a particular human life and a claim about an absolute limit of the entire phenomenon. Neither automatically establishes the other.
+**Where does an individual life end? Is there an absolute limit to the phenomenon as a whole?** An answer to either question leaves the other to be examined.
 
 ## A property and its negation
-
-This is one of the most important safeguards against misreading the model.
 
 It is easy to say, “The phenomenon need not exist in time,” and quietly turn this into “the phenomenon is eternal and timeless.”
 
@@ -291,13 +289,13 @@ The value of this glossary lies in keeping these levels separate and not mistaki
 
 ## How to use this glossary
 
-You do not have to read every entry in sequence or memorize every term. Begin with a question that genuinely interests you.
+A single question can connect several entries in the glossary.
 
-If you are wondering “Who am I?”, start with the “I,” subject, and distinction. If you are interested in freedom, read about choice, causality, and responsibility. If meaning interests you, read about purpose, value, and endings.
+“Who am I?” links the “I,” the subject and distinction. Questions about freedom bring together choice, causality and responsibility. Questions about meaning connect purpose, value and endings.
 
-As you read, keep three simple questions in mind: **what exactly is being distinguished? What additional foundation is being quietly assumed? Does the conclusion actually follow from the adopted definitions?**
+**What exactly is being distinguished? Is any additional foundation being assumed? Does the conclusion follow from the adopted definitions?**
 
-For a connected introduction, see [*Monophenomenalism in plain language*](/yavlenie/en/start/). For exact formulations and the limits of the arguments, consult the original works linked below this page.
+[*Monophenomenalism in plain language*](/yavlenie/en/start/) gives a connected account of the model. The precise formulations and the scope of the arguments can be checked against the original works linked below.
 
 A glossary should not replace a living question with a ready-made answer.
 

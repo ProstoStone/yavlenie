@@ -5,8 +5,6 @@ Essay
 
 ## The human being as a bridge
 
-One of the most radical images in European philosophy is that of a human being who is not the final goal of himself.
-
 For Friedrich Nietzsche, the human being is a bridge. Not a completed form, not a final destination, not a creature whose purpose is merely to preserve an established nature. Human greatness lies in the capacity to cross over, overcome, and become otherwise.
 
 The Übermensch is not simply a stronger or more successful representative of humanity. It represents the possibility of a life that no longer receives its values from an inherited higher authority. Once the unconditional foundation of the old morality has been lost, the problem cannot be solved merely by returning to familiar commandments.
@@ -63,11 +61,9 @@ The lion rebels against the command. Where the old authority says “You shall,�
 
 The child becomes an image of a new beginning, play, innocence, and affirmation.
 
-This is one of Nietzsche's most beautiful constructions, for its final figure is neither a ruler endowed with unlimited strength nor a judge laying down the ultimate law. It is a child at play.
+The sequence of transformations ends with a child at play in the place one might have expected a ruler or a judge to occupy.
 
 Here Nietzsche comes close to a freedom that cannot be reduced to practical advantage.
-
-But consider the structure of the transformation.
 
 The camel bears. The lion is freed *from*. The child can create.
 
@@ -99,9 +95,7 @@ This image admits different readings. It may be discussed as a thought experimen
 
 What matters here is the possibility of reading it as a test of affirmation.
 
-Could you wish to repeat not only your happiest moments but everything that happened? Could you affirm a life without requiring its past to be corrected?
-
-Nietzsche is not merely asking whether life is pleasant. He takes the question to its extreme: can someone accept it in its entirety, without mentally removing what they would rather not have experienced?
+**Is it possible to wish for the return of one's entire life without mentally removing anything one would like to change?**
 
 Before such a test, familiar justifications lose their force. One cannot say, “I agree to my life provided that everything I dislike is taken out of it.” The imagined recurrence preserves even what one wishes had never occurred.
 
@@ -117,7 +111,7 @@ But does it follow that life itself has proved inadequate?
 
 No. That conclusion would require showing that the criterion of affirmation is binding upon existence as such, rather than upon a particular philosophical ideal.
 
-Imagine someone who refuses to wish for the repetition of their past. They remember a loss, a period of pain, or an action they regret. They do not want to go through it again.
+Someone has no wish to live through their past again. They remember a loss, a period of pain or an action they regret.
 
 Their refusal, too, takes place. It needs no additional approval in order to belong to what is.
 
@@ -153,7 +147,7 @@ The question of the Übermensch therefore changes shape.
 
 Instead of asking primarily which form of humanity ought to replace the old one, we ask on what grounds the phenomenon itself - within which human beings, change, higher and lower, desire and evaluation are distinguished - must conform to any form.
 
-Suppose a person creates new values.
+A person may create new values.
 
 This can be distinguished as human activity with conditions, consequences, and significance. It can change societies and individual lives. It can be beautiful or cruel, fruitful or destructive.
 
@@ -161,7 +155,7 @@ But must there also exist an independent criterion by which this activity justif
 
 There is no need to introduce such a criterion merely because we find the activity significant.
 
-Suppose instead that someone creates nothing. This does not establish that the phenomenon lacks a creator, either.
+Someone else may create nothing. This too gives no reason to conclude that the phenomenon lacks a creator.
 
 **The possibility of evaluation within the phenomenon does not turn evaluation into a condition of the phenomenon's existence.**
 
@@ -229,7 +223,7 @@ Perhaps, at this level, Nietzsche has no need for an “after” at all.
 
 Yet his philosophy retains another dimension: pronounced evaluations of particular ways of existing. Strength, creativity, the capacity to affirm, self-overcoming, the art of giving style to one's character - all have special significance for him.
 
-This is not necessarily a universal command. Nietzsche need not believe that everyone should embody the same ideal in the same way. Yet his images can easily be turned into a modern order: “Become stronger. Overcome yourself. Learn to say Yes to life.” Our question concerns chiefly **whether such an order must bind the reader**, not whether Nietzsche failed to see the innocence of becoming.
+Whether Nietzsche took his ideal to be binding on everyone is a different question from how his images are used today. A contemporary appeal to grow stronger, overcome oneself and learn to say Yes to life can take the form of a command. Our question is **what would make such a command binding**.
 
 Nevertheless, his philosophy distinguishes higher and lower forms of human life. This distinction is not an incidental turn of phrase; it belongs to his positive philosophical project.
 
@@ -331,29 +325,27 @@ They can help others without proclaiming themselves the savior of the world.
 
 They can write philosophy without transforming it into a mission on which the final worth of life depends.
 
-## Nietzsche's objection: is this a withdrawal from life?
+## Self-overcoming and the risk of self-justification
 
-Let us imagine an objection Nietzsche might make.
+How can a rejection of compulsory self-overcoming be distinguished from an attempt to justify inaction?
 
-You say that nothing needs to be overcome, nothing needs to be affirmed, and nothing needs to be created. But is this not exhaustion disguised as philosophy?
+Someone has wanted to write a book for years but keeps putting it off for fear of failure. The thought that self-overcoming is optional allows the aspiring writer to stop asking why they repeatedly turn away from something they want.
 
-Does the person who has ceased to strive not resemble the “last man,” preferring safety, comfort, and the absence of risk?
+Here the writer comes to resemble the “last man.” An appeal to freedom makes it possible to choose safety every time and to avoid every risk.
 
-This would be a serious objection if the proposed position asserted, “It is better to desire nothing, do nothing, and become involved in nothing.”
+The objection retains its force even if the writer fully acknowledges the freedom to create. A person can defend that freedom for years without daring to begin the book.
 
-But it does not.
+What would change if the fear of failure subsided? If the writer would then begin the book, there is a reason to address what stands in the way.
 
-The absence of a mandatory goal is not a prohibition against having goals.
+**The project itself provides the reason.** If the writer has lost interest in the project, the fact that the book remains unwritten is insufficient evidence of self-deception.
 
-The absence of mandatory self-overcoming is not a prohibition against overcoming oneself.
-
-The absence of an ultimate justification for creativity does not mean that creation is pointless.
+Turning a reason of this kind into a universal obligation would require showing why everyone must overcome themselves regardless of what they want to do.
 
 Someone may be passionate, active, daring. They may want to create something new. Nothing in monophenomenalism requires them to become motionless in order to be free.
 
 But a person may also simply sit beneath a tree.
 
-The point is not secretly to declare one of these ways of being freer than the other.
+Neither way of living gives anyone a greater share of the freedom at issue here.
 
 Even the image of a peaceful person without desires must not become our new icon of perfection.
 
@@ -363,9 +355,7 @@ These differences matter within experience.
 
 But the freedom in question is not distributed among them as a reward.
 
-**Nietzsche is entitled to ask which life is higher. We are entitled to ask why the phenomenon must answer that question.**
-
-They are different questions.
+**In comparing ways of living we can ask which life ranks highest. Our inquiry poses a different question. Does freedom depend on which way of living is judged the highest?**
 
 ## What if Nietzsche has already answered?
 
@@ -389,9 +379,9 @@ Instead of searching for a form of existence liberated from an earlier dependenc
 
 These questions do not make Nietzsche wrong.
 
-But they change the direction of philosophical inquiry. **You can grow from curiosity about life rather than hatred of who you are today.** Self-overcoming can be a fascination, an act of creation, or a response to a concrete challenge - not a compulsory examination in deserving to exist.
+They change the direction of inquiry. **An interest in life can itself be a reason to grow.** Growth need not begin with self-hatred. Self-overcoming can be a passion, a creative undertaking or a way of meeting a particular challenge.
 
-In Nietzsche we encounter a profound critique of inherited foundations and an equally profound effort to think human greatness after their collapse.
+Nietzsche questions inherited foundations of value and explores the possibility of human greatness after their loss.
 
 Here we investigate the possibility that the very requirement of greatness need not be the starting task.
 
@@ -401,7 +391,7 @@ It is a different way of posing the problem - and perhaps another limit of the s
 
 ## After the Übermensch
 
-Imagine someone who has spent a long time searching for a foundation for their life.
+Someone has spent a long time searching for a foundation for their life.
 
 At first, they wanted to meet other people's expectations. Later they realized that those expectations held no unconditional authority.
 
@@ -461,11 +451,9 @@ A person does not have to overcome themselves in order to be themselves.
 
 And the phenomenon needs no one granted the ultimate authority to permit it to happen.
 
-One can go on creating values. One can love Nietzsche. One can argue with him. One can pass through his philosophy and discover that one no longer needs either to follow him or to defeat him.
+It remains possible to create values, read Nietzsche, agree with him and dispute his views.
 
-Not because a final teaching has been found to which one must now submit.
-
-But because **the very need for a final teaching is no longer required**.
+**None of this requires a final doctrine to which one must submit.**
 
 This is not a victory over the Übermensch.
 

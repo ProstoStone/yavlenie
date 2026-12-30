@@ -3,9 +3,9 @@ Why an independent philosophical position cannot be defined by importing the pre
 Study
 2026-11-12
 
-## Introduction. Define the position first, then compare
+## Introduction. The order of comparison
 
-The word “one” almost inevitably evokes monism. The word “experiencing” suggests idealism or phenomenalism. The refusal to recognize an independent owner of experiencing recalls some nondual teachings. Resemblances between terms and particular conclusions can indeed be worth investigating. But there is a fundamental difference between comparing two positions and substituting one for the other.
+The word “one” may evoke monism. The word “experiencing” suggests idealism or phenomenalism. The refusal to recognize an independent owner of experiencing recalls some nondual teachings. Resemblances between terms and particular conclusions can indeed be worth investigating. But there is a fundamental difference between comparing two positions and substituting one for the other.
 
 Premature identification reverses the direction of inquiry. Instead of asking, “What exactly does monophenomenalism assert?” one asks, “Which familiar theory does it correspond to?” Its definitions are then reinterpreted through the definitions of another theory, and its arguments are supplemented with premises taken from elsewhere. Sometimes one unnoticed addition is enough to leave an entirely different philosophical construction under the original name.
 
@@ -35,7 +35,7 @@ Yet refusing to begin with a rupture does not in itself prove unity. The unity o
 
 ## 2. Why this is not merely replacing the word “world”
 
-The objection is obvious: if everything that exists is called “the phenomenon,” what has changed?
+What changes if everything that exists is called “the phenomenon”?
 
 Merely changing a name explains almost nothing. The content of the position becomes apparent in the starting assumptions it does not automatically accept and in the steps of reasoning it requires us to justify.
 

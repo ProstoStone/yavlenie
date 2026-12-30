@@ -55,4 +55,4 @@ What matters most is that the very fact of experiencing oneself does not need to
 
 The “I” may remain in experience. It needs neither justification nor elimination.
 
-Accepting monophenomenalism does not require you to stop being yourself.
+No one needs to stop being themselves to accept monophenomenalism.

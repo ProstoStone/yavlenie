@@ -69,7 +69,7 @@ Early texts examine human existence through five aggregates (skandhas; Pali: kha
 
 These are not five successive stages through which a single experience must pass. They are analytical aspects of what is ordinarily regarded as a person and that person’s life.
 
-Suppose someone hears an insulting remark. We can distinguish what is heard, its unpleasant tone, recognition of its meaning, an intention to reply, memories, and thoughts about oneself. The ordinary expression “I was insulted” is not prohibited. But an investigative question arises: which of these distinguished contents is the unchanging self to which all the others belong?
+Someone hears an insulting remark. We can distinguish what is heard, its unpleasant tone, recognition of its meaning, an intention to reply, memories, and thoughts about oneself. The ordinary expression “I was insulted” is not prohibited. But an investigative question arises: which of these distinguished contents is the unchanging self to which all the others belong?
 
 The Anattalakkhana Sutta (SN 22.59) applies the analysis to all five aggregates, including consciousness. They change, are subject to dukkha, and are not under a person’s unconditional control. They should therefore not be taken, in an ultimate sense, as “mine,” “what I am,” or “my self.”
 
@@ -155,7 +155,7 @@ The argument is therefore directed not against causation, but against the suppos
 
 #### Emptiness is not nonbeing
 
-Consider a tree. It grows through water, light, soil, and many processes. It has a shape, provides shade, may bear fruit, and can die. None of these determinations disappears because the tree depends on conditions.
+A tree's growth depends on water, light, soil and a multitude of processes. It has a shape, provides shade, may bear fruit, and can die. None of these determinations disappears because the tree depends on conditions.
 
 But if we try to find the tree as a self-existing entity entirely independent of every relationship and condition, a philosophical difficulty arises. Emptiness concerns precisely this independent intrinsic existence, not the absence of a tree in every sense.
 
@@ -701,7 +701,7 @@ In some Mahayana traditions, Buddha-nature teachings use positive expressions co
 
 These claims cannot simply be combined into a single explanation.
 
-Let us now consider the question through the model. “Absolute freedom” here belongs to its vocabulary and application; it is not an additional foundational thesis or a promise of a particular state.
+We now examine the question in terms of the model. “Absolute freedom” here belongs to its vocabulary and application; it is not an additional foundational thesis or a promise of a particular state.
 
 Bondage, obstacle, freedom, liberation, attainment, and nonattainment are distinguished within one phenomenon.
 
