@@ -3,7 +3,7 @@ Awakening, no-thought, koans, and practice: Zen on its own terms and in comparis
 Study
 2026-11-12
 
-Zen opens a challenging conversation about awakening, no-thought, practice, and ordinary life. Monophenomenalism begins with a different assertion: “Everything that exists is the phenomenon. The phenomenon is one.” Can these questions be considered together without turning one philosophy into a translation of the other?
+Zen opens a challenging conversation about awakening, no-thought, practice, and ordinary life. Monophenomenalism begins with a different assertion: “Everything that exists is a phenomenon. The phenomenon is one.” Can these questions be considered together without turning one philosophy into a translation of the other?
 
 The study therefore has two parts. The first examines Chan and Zen on their own Buddhist foundations: their history, texts, practice, and internal disagreements. The second independently introduces Roman Dudnikov’s monophenomenalism and Model of the Phenomenon before developing a comparison. Similarity between expressions is not taken as proof that their meanings are identical.
 
@@ -243,7 +243,7 @@ Roman Valentinovich Dudnikov’s philosophy appears here as an independent inter
 
 ### 2. The starting position: one phenomenon and five theses
 
-Monophenomenalism states its starting position directly: “Everything that exists is the phenomenon. The phenomenon is one.” This is a positive philosophical assertion. It is not strictly deduced from a proof that other ontologies are impossible, nor is it merely a refusal to discuss the external. Unity here does not mean one separate thing, one cosmic person, or a homogeneous mass without differences. A separate, independently established first principle is not accepted as a necessary second pole of existence. The question of other ontologies is not declared logically closed. [[B](#ref-B)]
+Monophenomenalism states its starting position directly: “Everything that exists is a phenomenon. The phenomenon is one.” This is a positive philosophical assertion. It is not strictly deduced from a proof that other ontologies are impossible, nor is it merely a refusal to discuss the external. Unity here does not mean one separate thing, one cosmic person, or a homogeneous mass without differences. A separate, independently established first principle is not accepted as a necessary second pole of existence. The question of other ontologies is not declared logically closed. [[B](#ref-B)]
 
 The Model of the Phenomenon is **one possible conceptual tool of inquiry within monophenomenalism**. Accepting the starting philosophical position does not require accepting this particular model. The model specifies a way of considering experiencing and experience through five theses, whose wording is preserved:
 
@@ -289,7 +289,7 @@ A question that a Buddhist can legitimately put to monophenomenalism remains ope
 
 The Chan formula “seeing one’s own nature” (*kensho* / *jianxing*) can easily suggest a hidden subject that must discover a hidden object. Awakening then becomes a familiar scene: first an observer exists, then a special entity appears before them. But the Buddhist use of the formula, including its relationship to not-self and the critique of clinging, is more complex. “Seeing” can mean understanding and realising the Buddhist Way, not necessarily directly contemplating a spiritual object.
 
-From the model’s position, the construction of the question can be investigated afresh. A person, a search, seeing, what is sought, instruction, and a change of understanding are distinguished. But distinguishing “seer” and “seen” does not prove two independent first principles that must subsequently meet. Dudnikov’s philosophy needs no separate supersubject to whom all experiencing belongs. [A, B]
+From the model’s position, the construction of the question can be investigated afresh. A person, a search, seeing, what is sought, instruction, and a change of understanding are distinguished. But distinguishing “seer” and “seen” does not prove two independent first principles that must subsequently meet. Dudnikov’s philosophy needs no separate supersubject to whom all experiencing belongs. [[A](#ref-A), [B](#ref-B)]
 
 This does not mean that historical Buddhists intended exactly this formulation. On the contrary, the Buddhist path connects seeing with liberation from a particular ignorance, practice, and ethical transformation. Analysing the words “seer” and “seen” alone gives the model no basis to conclude that the entire Buddhist task is automatically accomplished. It reveals where a fundamental pair need not be introduced; what counts as awakening in Zen is determined by the content of the relevant Buddhist teaching.
 
@@ -317,7 +317,7 @@ Changing the frame also does not replace checking facts. Refusing to accept two 
 
 Many sudden-awakening stories show spiritual change described as something other than acquiring a missing object. Someone has long tried to obtain something, then sees the situation differently. An affinity with monophenomenalism’s human significance appears here: a changed way of considering things sometimes removes the weight of a task that seemed unavoidable a moment earlier.
 
-But analogy is not identity. Buddhist awakening has a definite meaning within teachings about ignorance and liberation. Monophenomenalism promises no special awakening event and establishes no programme compulsory for everyone. Accepting its philosophical position is not the same as attaining Buddhist nirvana or completing a traditional Chan path. [A, B]
+But analogy is not identity. Buddhist awakening has a definite meaning within teachings about ignorance and liberation. Monophenomenalism promises no special awakening event and establishes no programme compulsory for everyone. Accepting its philosophical position is not the same as attaining Buddhist nirvana or completing a traditional Chan path. [[A](#ref-A), [B](#ref-B)]
 
 A change in perspective can be sudden: a premise that previously organised the entire problem stops being convincing. But the speed of change does not become a criterion of truth. A real error can be seen suddenly, and an equally sudden illusion can be accepted. Inner relief therefore does not prove the model’s philosophical truth, just as a student’s powerful experience does not remove the need for subsequent Buddhist examination of understanding and conduct.
 
@@ -385,7 +385,7 @@ The first objection: if everything is one, why is this not simply another metaph
 
 The second objection: if every distinction is a concept, what about Buddhist teachings on nonconceptual knowledge? Renaming cannot settle this dispute. The model’s concept encompasses the distinctions within experiencing, while certain Buddhist schools give “conceptual” narrower criteria. Substantive comparison requires an independent reconstruction of those criteria. A lack of literal agreement is not yet a contradiction, but neither should its absence be declared in advance.
 
-The third objection: if practice is not compulsory for the phenomenon itself, does everything become ethically and humanly arbitrary? No, because the theses do not describe every normative ground of human life. Help, evidence, promises, and responsibility have distinguishable significance within experience; the model does not instruct anyone to disregard them. But it also contains no deduction of a universal ethical code. This is an honestly stated boundary, not a promise that five theses replace all moral philosophy.
+The third objection: if practice is not compulsory for the phenomenon itself, does everything become ethically and humanly arbitrary? Ethical arbitrariness does not follow from this: the five theses do not themselves establish all the normative grounds of human life. Help, evidence, promises, and responsibility have distinguishable significance within experience; the model does not instruct anyone to disregard them. But it also contains no deduction of a universal ethical code. This is an honestly stated boundary, not a promise that five theses replace all moral philosophy.
 
 The fourth objection: if liberation is not required, does that devalue the suffering of people seeking help? The absence of a compulsory metaphysical transition does not prohibit treatment, learning, meditation, or changing difficult circumstances. The position’s positive significance is precisely that practice can be chosen and meaningful without becoming a condition of the right to exist. Pain and the need for action remain acknowledged.
 
