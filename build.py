@@ -62,9 +62,9 @@ by={(a['lang'],a['slug']):a for a in items}
 assert {a['slug'] for a in items if a['lang']=='ru'}=={a['slug'] for a in items if a['lang']=='en'}
 def sources(lang):
  suffix='_en' if lang=='en' else ''
- return [(tr(lang,'Модель явления','Model of the Phenomenon'),SOURCE_BASE+f'model{suffix}-1.html'),(tr(lang,'Монофеноменализм','Monophenomenalism'),SOURCE_BASE+f'monophenomenalism{suffix}-1.html'),(tr(lang,'Рабочая карта','Working Map'),SOURCE_BASE+f'working_map{suffix}-1.html')]
+ return [(tr(lang,'Модель явления','Model of the Phenomenon'),SOURCE_BASE+f'model{suffix}.html'),(tr(lang,'Монофеноменализм','Monophenomenalism'),SOURCE_BASE+f'monophenomenalism{suffix}.html'),(tr(lang,'Рабочая карта','Working Map'),SOURCE_BASE+f'working_map{suffix}.html')]
 def local_editions(lang):
- return [{'title':w['title'][lang],'html':url(lang,'works/'+w['slug']+'/'),'txt':url(lang,'text/work-'+w['slug']+'.txt'),'pdf':BASE+pdf_path(lang,'work-'+w['slug']),'official_html':SOURCE_BASE+w['stem']+('_en' if lang=='en' else '')+'-1.html','status':'verbatim reading edition'} for w in WORKS]
+ return [{'title':w['title'][lang],'html':url(lang,'works/'+w['slug']+'/'),'txt':url(lang,'text/work-'+w['slug']+'.txt'),'pdf':BASE+pdf_path(lang,'work-'+w['slug']),'official_html':SOURCE_BASE+w['stem']+('_en' if lang=='en' else '')+'.html','status':'verbatim reading edition'} for w in WORKS]
 def source_links(lang):
  # The article's navigation is local-first. The official publication remains a separate citation.
  local_links=' · '.join(f'<a href="{e["html"]}">{E(e["title"])}</a>' for e in local_editions(lang))

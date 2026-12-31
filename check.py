@@ -87,7 +87,7 @@ for lang in ('ru','en'):
    assert '"author":' in s and '"copyrightHolder":' in s
    assert ('Роман Дудников' if lang=='ru' else 'Roman Dudnikov') in s
   else:assert '"author"' not in s
-  assert 'model'+('_en' if lang=='en' else '')+'-1.html' in s
+  assert 'https://prostostone.github.io/Monophenomenalism/model'+('_en' if lang=='en' else '')+'.html' in s
   assert len(re.findall('<figure',s))==(4 if slug=='gradient' else 0)
 import hashlib
 # Editorial regression guard; does not depend on Git checkout depth.
@@ -345,6 +345,10 @@ for lang in ('ru','en'):
  llms=(directory/'llms.txt').read_text()
  cat=json.loads((directory/'catalog.json').read_text())
  assert cat['reading_editions']==editions and len(editions)==3
+ expected_official_urls=[SOURCE_BASE+stem+('_en' if lang=='en' else '')+'.html' for stem in ('model','monophenomenalism','working_map')]
+ assert [u for _,u in sources(lang)]==expected_official_urls
+ assert [e['official_html'] for e in editions]==expected_official_urls
+ assert [u for _,u in cat['sources']]==expected_official_urls
  assert project_catalogue(lang)=='https://prostostone.github.io/'+('en/' if lang=='en' else '')
  assert cat['project_catalogue']==project_catalogue(lang) and cat['project_index']==PROJECT_INDEX
  for machine_index in (guide,llms):
