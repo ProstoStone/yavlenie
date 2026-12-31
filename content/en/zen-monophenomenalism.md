@@ -57,7 +57,7 @@ This answer should be read as the text’s position, rather than assumed in adva
 
 ### 5. No-thought, no-form, and nonabiding: their positive content
 
-In the Platform Sutra, “no-thought” (無念, *wunian*), “no-form,” and “nonabiding” are not three demands to destroy parts of human life. They are interconnected directions of Buddhist training. The familiar explanation of no-thought allows thoughts to arise while insisting on not being caught by what is encountered. The absence of thought is not dullness or the suspension of conscious activity. Conversely, a stream of reasoning does not by itself obstruct practice; what matters is how it is held and what is given authority. [[2](#ref-2), [5](#ref-5)]
+In the Platform Sutra, “no-thought” (無念, *wunian*), “no-form,” and “nonabiding” are not three demands to destroy parts of human life. They are interconnected directions of Buddhist training. The familiar explanation of no-thought allows thoughts to arise while insisting on not being caught by what is encountered. No-thought does not mean dullness or the suspension of conscious activity. Conversely, a stream of reasoning does not by itself obstruct practice; what matters is how it is held and what is given authority. [[2](#ref-2), [5](#ref-5)]
 
 No-form does not declare the world of objects an empty stage set. Forms are seen and distinguished, but are not held as self-sufficient supports compelling appropriation, rejection, or constant defence of a familiar position. Nonabiding addresses this habit of fixation: an event arises, and it can be cared about and remembered, without necessarily being made an unchanging foundation of personal worth, fear, or desire.
 
