@@ -222,7 +222,7 @@ for lang in ('ru','en'):
  );
  rss=ET.Element('rss',version='2.0');channel=ET.SubElement(rss,'channel')
  for k,v in [('title',name(lang)),('link',url(lang)),('description',tr(lang,'Новые статьи о монофеноменализме и Модели явления','Articles on monophenomenalism and Model of the Phenomenon')),('language',lang)]:ET.SubElement(channel,k).text=v
- for a in articles:
+ for a in sorted(articles,key=lambda a:datetime.fromisoformat(a['date']),reverse=True):
   if a['slug']=='about':continue
   el=ET.SubElement(channel,'item')
   for k,v in [('title',a['title']),('link',a['url']),('guid',a['url']),('description',a['description']),('pubDate',format_datetime(datetime.fromisoformat(a['date']).replace(tzinfo=timezone.utc)))]:ET.SubElement(el,k).text=v
