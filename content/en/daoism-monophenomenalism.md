@@ -358,7 +358,7 @@ This distinction matters particularly in comparison with Daoism. Calls for simpl
 
 Someone's need for help does not vanish because the situation is considered philosophically. When action is required, practical action remains meaningful. Absolute freedom as an important human implication of monophenomenalism does not abolish responsibility for consequences.
 
-### 15. Seven objections to the proposed comparison
+### 15. Eight objections to the proposed comparison
 
 First objection. Does monophenomenalism turn its claim about one phenomenon into the final truth about what, from a Daoist standpoint, cannot be exhausted by naming? The answer lies in distinguishing statuses. Monophenomenalism openly adopts a positive starting position, but does not present it as an incontrovertible logical refutation of every other ontology. Clarifying the status of a starting point identifies the disagreement. It leaves the question of whether naming can exhaust its object unresolved.
 
