@@ -31,8 +31,21 @@ def inline(s):
  s=re.sub(r'\[([^\]]+)\]\((https://[^\s)]+|/[^\s)]+|#[^\s)]+)\)',r'<a href="\2">\1</a>',s)
  s=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s)
  return re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)',r'<em>\1</em>',s)
-def render(body,lang):
+# Daoism citations use Latin/Cyrillic labels and grouped references in plain text.
+# Keep the text export and visible punctuation intact; assign identical ASCII
+# destination IDs in both languages, retaining existing numeric and A/B IDs.
+DAOISM_REF_LABEL=r'(?:[A-BАБ]|[1-9]|[MМ][1-3]|[RР][1-4])'
+DAOISM_REF_GROUP=re.compile(r'\[('+DAOISM_REF_LABEL+r'(?:; '+DAOISM_REF_LABEL+r'|–'+DAOISM_REF_LABEL+r')*)\]')
+def daoism_ref_id(label):
+ return 'ref-'+label.translate(str.maketrans('АБМР','ABMR'))
+def daoism_ref_links(markup):
+ def group(match):
+  return '['+re.sub(DAOISM_REF_LABEL,lambda m:f'<a href="#{daoism_ref_id(m[0])}">{m[0]}</a>',match[1])+']'
+ return DAOISM_REF_GROUP.sub(group,markup)
+def render(body,lang,slug=None):
  result=[];toc=[]
+ daoism=slug=='daoism-monophenomenalism'
+ ref_entry=re.compile(r'^\[('+DAOISM_REF_LABEL+r')\] ') if daoism else re.compile(r'^\[([A-C]|\d+)\] ')
  for block in body.strip().split('\n\n'):
   block=block.strip()
   if not block:continue
@@ -44,10 +57,13 @@ def render(body,lang):
   elif re.fullmatch(r'\{\{figure:[1-4]\}\}',block):
    n=block[9];result.append((ROOT/f'templates/gradient-{n}{".en" if lang=="en" else ""}.html').read_text())
   elif re.match(r'^\d+\. ',block):result.append('<ol>'+''.join('<li>'+inline(re.sub(r'^\d+\. ','',x))+'</li>' for x in block.splitlines())+'</ol>')
-  elif re.match(r'^\[([A-C]|\d+)\] ',block):
-   ref=re.match(r'^\[([A-C]|\d+)\] ',block)[1];result.append(f'<p id="ref-{ref}">'+inline(block)+'</p>')
+  elif ref_entry.match(block):
+   ref=ref_entry.match(block)[1];ident=daoism_ref_id(ref) if daoism else 'ref-'+ref
+   result.append(f'<p id="{ident}">'+inline(block)+'</p>')
   elif block.startswith('> '):result.append('<blockquote><p>'+inline(block[2:])+'</p></blockquote>')
-  else:result.append('<p>'+inline(block.replace('\n',' '))+'</p>')
+  else:
+   markup=inline(block.replace('\n',' '))
+   result.append('<p>'+(daoism_ref_links(markup) if daoism else markup)+'</p>')
  return '\n'.join(result),toc
 ORDER=['start','freedom','after-ubermensch','nihilism-without-verdict','weightlessness','mistakes','fear','bol-ne-vydumka','yavlenie-chto-znachit-eto-slovo','odno-ne-znachit-odinakovo','gradient','glossary','ya-mir-drugie','advaita-monophenomenalism','buddhism-monophenomenalism','zen-monophenomenalism','ya-ne-nuzhno-ustranyat','daoism-monophenomenalism','monophenomenalism-boundaries','about']
 RELATED={'yavlenie-chto-znachit-eto-slovo':['odno-ne-znachit-odinakovo','start','glossary'],'ya-mir-drugie':['advaita-monophenomenalism','start','glossary'],'freedom':['after-ubermensch','weightlessness','nihilism-without-verdict'],'after-ubermensch':['nihilism-without-verdict','weightlessness','freedom'],'nihilism-without-verdict':['weightlessness','after-ubermensch','freedom'],'weightlessness':['after-ubermensch','nihilism-without-verdict','freedom'],'mistakes':['bol-ne-vydumka','freedom','fear'],'fear':['freedom','bol-ne-vydumka','mistakes'],'bol-ne-vydumka':['odno-ne-znachit-odinakovo','gradient','glossary'],'odno-ne-znachit-odinakovo':['yavlenie-chto-znachit-eto-slovo','gradient','start'],'gradient':['odno-ne-znachit-odinakovo','bol-ne-vydumka','glossary'],'start':['freedom','odno-ne-znachit-odinakovo','glossary'],'glossary':['gradient','bol-ne-vydumka','start'],'advaita-monophenomenalism':['buddhism-monophenomenalism','start','glossary'],'buddhism-monophenomenalism':['zen-monophenomenalism','advaita-monophenomenalism','glossary'],'zen-monophenomenalism':['daoism-monophenomenalism','buddhism-monophenomenalism','advaita-monophenomenalism'],'ya-ne-nuzhno-ustranyat':['freedom','ya-mir-drugie','start'],'daoism-monophenomenalism':['monophenomenalism-boundaries','zen-monophenomenalism','ya-ne-nuzhno-ustranyat'],'monophenomenalism-boundaries':['daoism-monophenomenalism','advaita-monophenomenalism','buddhism-monophenomenalism'],'about':['start','glossary','gradient']}
@@ -152,7 +168,7 @@ for lang in ('ru','en'):
 <section class="closing"><span class="eyebrow">{tr(lang,'КОНТЕКСТ И ЗНАЧЕНИЯ','CONTEXT AND MEANING')}</span><h2>{tr(lang,'Слова знакомые.<br>Смысл стоит уточнить.','Familiar words.<br>Meanings worth exploring.')}</h2><p>{tr(lang,'Что здесь называется явлением, концепцией и опытом? Короткий словарь помогает читать дальше без подмены значений.','What do phenomenon, concept, and experience mean here? A short glossary helps you read on without losing the distinctions.')}</p><a href="{href(lang,'glossary/')}">{tr(lang,'Открыть словарь','Open the glossary')} →</a></section>'''
  write(local(lang,'index.html'),layout(lang,tr(lang,'Монофеноменализм в повседневной жизни','Monophenomenalism in everyday life'),tr(lang,'Статьи о свободе, страхе, ошибках и опыте. Монофеноменализм и Модель явления простыми словами.','Articles about freedom, fear, mistakes, and experience. Monophenomenalism and Model of the Phenomenon in plain language.'),'',home,{'@context':'https://schema.org','@type':'CollectionPage','name':name(lang),'url':url(lang),'inLanguage':lang,'hasPart':[{'@type':'WebPage','url':a['url'],'name':a['title']} for a in articles]}))
  for a in articles:
-  slug=a['slug'];body,toc=render(a['body'],lang);related=[by[lang,s] for s in RELATED.get(slug,['start','glossary','freedom'])]
+  slug=a['slug'];body,toc=render(a['body'],lang,slug);related=[by[lang,s] for s in RELATED.get(slug,['start','glossary','freedom'])]
   byline=f'<span>·</span><span>{tr(lang,"Автор","Author")}: {E(a["author"])}</span>' if a.get('author') else ''
   content=f'''<div class="article-top"><a class="back" href="{href(lang,'#articles')}">← {tr(lang,'Все тексты','All articles')}</a><p class="eyebrow">{a['kind']} · {a['minutes']} {tr(lang,'МИН ЧТЕНИЯ','MIN READ')}</p><h1>{E(a['title'])}</h1><p class="deck">{E(a['description'])}</p><div class="meta"><time datetime="{a['date']}">{a['date']}</time><span>·</span><a href="{a['text_url']}">{tr(lang,'Текстовая версия','Plain text')}</a>{byline}</div></div>
 {reading_toolbar(lang,a["pdf_url"])}

@@ -41,7 +41,7 @@ Merely changing a name explains almost nothing. The content of the position beco
 
 The question “How does consciousness reach the real world?” often comes with a ready-made scheme: there is a separate subject, its consciousness is a sealed container, and reality lies outside. Inquiry can begin not by searching for a way out of this container but by asking what warrants the assumed arrangement in the first place.
 
-The experience of being enclosed does not prove the existence of a metaphysical chamber. The image of an inner observer does not prove an independent observer. The grammar of the phrase “an experience is given to me” does not establish a separately existing owner of what is experienced.
+The experience of being enclosed does not prove the existence of a metaphysical chamber. The image of an inner observer does not prove an independent observer. The grammar of the phrase “experiencing is given to me” does not establish a separately existing owner of what is experienced.
 
 This way of examining the issue does not automatically resolve every problem of knowledge. It makes it possible to distinguish a genuine problem from a difficulty created by first introducing unjustified entities.
 

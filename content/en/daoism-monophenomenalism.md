@@ -348,7 +348,7 @@ Daoist images of transformation may loosen the obsessive demand for permanence. 
 
 Within the model, death, grief, memory, the body, medicine, and love for another person do not become inventions. The presence of distinctions in one phenomenon does not mean that particular pain is canceled by a logical definition. None of the five theses proves personal immortality or that the consequences of loss are insignificant.
 
-A person may, on the other hand, cease to regard their life as an assignment that must be brought to some finally “correct” form. In Daoist thought this may resemble acceptance of transformation and the restraint of coercive control; in monophenomenalism it may resemble not requiring special liberation as a condition for unity. These are different ways of philosophical consideration, not one therapeutic method. Nor can the unity of the phenomenon establish that personal, or some impersonal, experiencing necessarily continues after death: that assertion would require independent grounds.
+A person may, on the other hand, cease to regard their life as an assignment that must be brought to some finally “correct” form. In Daoist thought this may resemble acceptance of transformation and the restraint of coercive control; in monophenomenalism it may resemble not requiring special liberation as a condition for unity. These are different ways of philosophical consideration, not one therapeutic method. Nor can the unity of the phenomenon establish that personal, or some impersonal, experiencing necessarily continues after death: that assertion would require separate justification.
 
 ### 14. Ethics, government, and responsibility
 
@@ -360,7 +360,7 @@ Someone's need for help does not vanish because the situation is considered phil
 
 ### 15. Eight objections to the proposed comparison
 
-First objection. Does monophenomenalism turn its claim about one phenomenon into the final truth about what, from a Daoist standpoint, cannot be exhausted by naming? The answer lies in distinguishing statuses. Monophenomenalism openly adopts a positive starting position, but does not present it as an incontrovertible logical refutation of every other ontology. Clarifying the status of a starting point identifies the disagreement. It leaves the question of whether naming can exhaust its object unresolved.
+First objection. Does monophenomenalism turn its claim about one phenomenon into the final truth about what, from a Daoist standpoint, cannot be exhausted by naming? The answer lies in distinguishing statuses. Monophenomenalism openly adopts a positive starting position, but does not present it as an incontrovertible logical refutation of every other ontology. From a Daoist perspective, this answer may remain unsatisfactory. Clarifying the status of the starting position marks the boundary of the disagreement rather than automatically resolving it.
 
 Second: why “one,” when the *Zhuangzi* reminds us of the many ways in which what happens may be described and assessed? Unity does not follow automatically from the context-dependence of evaluations, nor does it have to be regarded as their culmination. It is independently adopted. Another thinker remains entitled to reject it and examine the reasons offered for it.
 
@@ -427,11 +427,11 @@ One question does not cancel the other. The comparison therefore concludes not w
 
 ### Primary sources of monophenomenalism
 
-[M1] R. V. Dudnikov, “Monophenomenalism,” [original work](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html).
+[M1] R. V. Dudnikov, “Monophenomenalism,” [original work](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html).
 
-[M2] R. V. Dudnikov, “Model of the Phenomenon,” [original work](https://prostostone.github.io/Monophenomenalism/model_en-1.html).
+[M2] R. V. Dudnikov, “Model of the Phenomenon,” [original work](https://prostostone.github.io/Monophenomenalism/model_en.html).
 
-[M3] “Working Map: Model of the Phenomenon and Monophenomenalism,” [working document](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html). A methodological commentary on the two original works, not a third independent foundational philosophical position.
+[M3] “Working Map: Model of the Phenomenon and Monophenomenalism,” [working document](https://prostostone.github.io/Monophenomenalism/working_map_en.html). A methodological commentary on the two original works, not a third independent foundational philosophical position.
 
 ### Earlier articles in this series - explanations and comparisons, not additional primary sources
 

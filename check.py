@@ -133,6 +133,28 @@ for lang,theses in (('ru',ru_theses),('en',expected)):
  rendered_headings=len(re.findall(r'<h[23] id="section-\d+">',page_html))
  assert expected_headings==rendered_headings,(lang,'Markdown headings leaked into article HTML',expected_headings,rendered_headings)
  assert not re.search(r'<p>\s*#{2,4}\s',page_html),(lang,'Raw Markdown heading in HTML')
+ # Every visible bracketed reference group (including a range) links to its
+ # numbered bibliography entry; both language editions share stable ASCII IDs.
+ prose=re.search(r'<div class="prose">(.*?)</div><section class="source-note">',page_html,re.S)[1]
+ alphabet='АБМР' if lang=='ru' else 'ABMR'
+ label=rf'(?:[{alphabet[:2]}]|[1-9]|{alphabet[2]}[1-3]|{alphabet[3]}[1-4])'
+ labels=re.findall(r'^\[('+label+r')\] ',dao,re.M)
+ assert len(labels)==len(set(labels))==18,(lang,'bibliography labels')
+ def ref_id(value):return 'ref-'+value.translate(str.maketrans('АБМР','ABMR'))
+ assert all(prose.count(f'id="{ref_id(value)}"')==1 for value in labels),(lang,'bibliography IDs')
+ citation_source=re.split(r'^## (?:Источники|Sources)',dao,maxsplit=1,flags=re.M)[0]
+ groups=re.findall(r'\[('+label+r'(?:; '+label+r'|–'+label+r')*)\]',citation_source)
+ assert len(groups)==26,(lang,'citation groups')
+ citation_markup=re.findall(r'\[((?:<a href="#ref-[^"]+">[^<]+</a>)(?:(?:; |–)<a href="#ref-[^"]+">[^<]+</a>)*)\]',prose)
+ assert len(citation_markup)==len(groups),(lang,'missing citation links')
+ assert [re.sub(r'<[^>]+>','',group) for group in citation_markup]==groups,(lang,'citation labels or punctuation changed')
+ for raw,markup in zip(groups,citation_markup):
+  expected_refs=[(ref_id(v),v) for v in re.findall(label,raw)]
+  assert re.findall(r'<a href="#([^"]+)">([^<]+)</a>',markup)==expected_refs,(lang,'citation target mismatch',raw)
+ for index,stem in enumerate(('monophenomenalism','model','working_map'),1):
+  suffix='_en' if lang=='en' else ''
+  ref=re.search(r'<p id="ref-M'+str(index)+r'">(.*?)</p>',prose,re.S)[1]
+  assert f'https://prostostone.github.io/Monophenomenalism/{stem}{suffix}.html' in ref,(lang,'primary source must be complete',stem)
 # Philosophical boundaries article: complete paired editions, correct wording and no Markdown artifacts.
 for lang,theses in (('ru',ru_theses),('en',expected)):
  article=(ROOT/'content'/('en' if lang=='en' else '')/'monophenomenalism-boundaries.md').read_text(encoding='utf-8')
@@ -179,6 +201,9 @@ for lang,slug,page in editions:
  assert '\ufffd' not in text,('Invalid character',pdf)
  if slug=='daoism-monophenomenalism':
   assert not re.search(r'(?m)^\s*#{2,4}\s',text),('Raw Markdown heading in PDF',lang)
+  destinations=[str(link.get_object()['/Dest']) for page in reader.pages for link in page.get('/Annots',[]) if '/Dest' in link.get_object()]
+  citation_destinations=[d for d in destinations if d.startswith('ref-')]
+  assert len(citation_destinations)==51 and all(d in reader.named_destinations for d in citation_destinations),(lang,'PDF citation destinations')
  # Remove repeated running footers before comparing the full body, not just a sample.
  page_html=(OUT/('en/' if lang=='en' else '')/page/'index.html').read_text()
  prose=re.search(r'<div class="prose">(.*?)</div><section class="source-note">',page_html,re.S)[1]

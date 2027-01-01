@@ -426,11 +426,11 @@
 
 ### Первоисточники монофеноменализма
 
-[М1] Р. В. Дудников, «Монофеноменализм»: [источник](https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html).
+[М1] Р. В. Дудников, «Монофеноменализм»: [источник](https://prostostone.github.io/Monophenomenalism/monophenomenalism.html).
 
-[М2] Р. В. Дудников, «Модель явления»: [источник](https://prostostone.github.io/Monophenomenalism/model-1.html).
+[М2] Р. В. Дудников, «Модель явления»: [источник](https://prostostone.github.io/Monophenomenalism/model.html).
 
-[М3] «Рабочая карта: „Модель явления“ и монофеноменализм»: [источник](https://prostostone.github.io/Monophenomenalism/working_map-1.html). Методический документ. Рабочая карта поясняет две исходные работы и не является третьей независимой исходной философской позицией.
+[М3] «Рабочая карта: „Модель явления“ и монофеноменализм»: [источник](https://prostostone.github.io/Monophenomenalism/working_map.html). Методический документ. Рабочая карта поясняет две исходные работы и не является третьей независимой исходной философской позицией.
 
 ### Предыдущие статьи цикла - пояснения и сопоставления, не дополнительные первоисточники позиции
 
