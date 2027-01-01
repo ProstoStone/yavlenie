@@ -77,6 +77,11 @@ for lang in ('ru','en'):
    other_key='translationOfWork' if lang=='ru' else 'workTranslation'
    other_lang='en' if lang=='ru' else 'ru'
    assert data.get(rel_key,{}).get('url')==url(other_lang,path) and other_key not in data,(lang,path,'incorrect original/translation relationship')
+   slug=path.rstrip('/').split('/')[-1]
+   file_slug='work-'+slug if path in WORK_PATHS else slug
+   expected_encodings=[{'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':BASE+pdf_path(lang,file_slug),'inLanguage':lang},{'@type':'MediaObject','encodingFormat':'text/plain','contentUrl':url(lang,'text/'+file_slug+'.txt'),'inLanguage':lang}]
+   assert data.get('encoding')==expected_encodings,(lang,path,'PDF/TXT encoding metadata missing or incorrect')
+   assert (OUT/pdf_path(lang,file_slug)).is_file() and (OUT/url(lang,'text/'+file_slug+'.txt')[len(BASE):]).is_file(),(lang,path,'encoded file missing')
  for f in ('feed.xml','catalog.json','llms.txt'):
   assert (OUT/('en' if lang=='en' else '')/f).exists()
  for slug in ORDER:

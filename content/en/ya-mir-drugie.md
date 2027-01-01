@@ -233,7 +233,7 @@ One objection is that we have merely called people distinctions. What does the c
 
 Renaming alone explains nothing. But a concept in the model is not an arbitrary label. It is a system of distinctions through which the relevant content of experience is determinate.
 
-A person is not distinguished by a name alone. There are body, face, voice, actions, memories, relationships, history, conversations, and expectations. Some relations survive changes; others are confirmed or disproved. New knowledge appears.
+A person is not distinguished by a name alone. There are body, face, voice, actions, memories, relationships, history, conversations, and expectations. As some distinctions change, others may remain. Some connections are confirmed, while others turn out to be mistaken. New knowledge appears.
 
 These are meaningful structures of experience, open to investigation.
 
@@ -275,7 +275,7 @@ This is not a secret mechanism of connection, not a new force gluing perceptions
 
 The model does not require the prior establishment of independent existences from which one experience must be constructed.
 
-**Hume sought a connection where his adopted formulation already involved distinctness. Monophenomenalism does not accept that distinctness as an original foundation.**
+**Hume sought a connection where his adopted formulation already involved separateness. Monophenomenalism does not accept that separateness as an original foundation.**
 
 Memory and biography remain open to investigation in experience. They do not require the phenomenon to acquire unity from something else.
 
@@ -287,7 +287,7 @@ Immanuel Kant saw another aspect of this immense difficulty.
 
 A mere list of perceptions does not explain coherent knowledge. How can representations concern one object? What makes unity of consciousness possible? How does objective judgment differ from an accidental sequence of impressions?
 
-Kant developed the transcendental unity of apperception: the possibility that “I think” accompanies representations united in cognition.
+Kant developed the transcendental unity of apperception: it must be possible for “I think” to accompany all my representations.
 
 He was not positing a little observer inside the head. Kant himself criticized treating the unity of thinking as proof of a simple soul-substance.
 
