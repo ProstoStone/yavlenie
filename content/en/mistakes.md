@@ -111,7 +111,7 @@ The claim that the phenomenon as a whole makes no mistakes might be taken to mea
 
 ## Picking up the pieces
 
-The cup is still broken. The coffee needs wiping up. If the cup belonged to someone else, the person who broke it can apologize and buy a replacement. A cut finger can be treated. None of this requires a conviction that the accident was meant to happen or a story about the hidden benefits of the loss.
+The cup is still broken. The coffee needs wiping up. If the cup belonged to someone else, the person who broke it can apologize and buy a replacement. A cut finger can be treated. None of this requires us to bless what happened, believe it was meant to happen, or tell a story about the benefits of the loss.
 
 **People can put right what they have done without declaring themselves a mistake.**
 
