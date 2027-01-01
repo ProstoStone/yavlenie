@@ -351,7 +351,7 @@ But **precision within an adopted theory does not prove the necessity of all its
 
 The question is not only “How does this work?” but “What was accepted before the explanation began?”
 
-Monophenomenalism does not add another link to an endless chain or search for a final cause behind all the others.
+Monophenomenalism does not add another link to an endless chain or search for a final foundation behind all the others.
 
 Its starting position contains no independently established second foundation beside the phenomenon.
 
@@ -385,7 +385,7 @@ Discovering something new is not the same as proving another independent beginni
 
 ## Nothing has disappeared
 
-In this position the familiar “I” is no longer the original owner of all experiencing. The world is not established as a second independent foundation. Other people are not assumed to be original owners of separate phenomena.
+In this position the familiar “I” is no longer the original owner of all experiencing. The world is not established as a second independent foundation. Other people are not treated as independent original foundations to which separate phenomena must be attributed.
 
 But what has happened to experiencing?
 
@@ -447,7 +447,7 @@ We began with those claims and saw how many independent foundations they can sil
 
 Questions followed about the relation of person and world, personal identity, other minds, and the conditions of knowledge.
 
-Hume investigated one deep difficulty of distinctness; Kant investigated necessary conditions of unity in cognition. Their work shows how substantial philosophical questions can be within particular systems.
+Hume investigated one of the deepest difficulties of such a division; Kant investigated necessary conditions of unity in cognition. Their work shows how substantial philosophical questions can be within particular systems.
 
 But monophenomenalism does not begin with those systems.
 
