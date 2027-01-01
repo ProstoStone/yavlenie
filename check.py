@@ -384,6 +384,14 @@ for lang in ('ru','en'):
  assert [u for _,u in sources(lang)]==expected_official_urls
  assert [e['official_html'] for e in editions]==expected_official_urls
  assert [u for _,u in cat['sources']]==expected_official_urls
+ # The complete reading edition and its machine-readable source refer to the
+ # same complete official edition, not merely its first part.
+ for path,e in zip(WORK_PATHS,editions):
+  s=(directory/path/'index.html').read_text()
+  nav=re.search(r'<section class="source-note">(.*?)</section>',s,re.S)[1]
+  schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)[1])
+  assert nav.count('href="'+e['official_html']+'"')==1,(lang,path,'incorrect original publication link')
+  assert schema.get('isBasedOn')==e['official_html'],(lang,path,'incorrect isBasedOn source')
  assert project_catalogue(lang)=='https://prostostone.github.io/'+('en/' if lang=='en' else '')
  assert cat['project_catalogue']==project_catalogue(lang) and cat['project_index']==PROJECT_INDEX
  for machine_index in (guide,llms):

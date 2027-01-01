@@ -65,7 +65,7 @@ def publish_works(g,lang):
  for i,w in enumerate(WORKS):
   body,toc=complete(w,lang);path=WORK_PATHS[i];title=w['title'][lang];desc=w['desc'][lang]
   minutes=max(1,round(len(plain(body).split())/180));txt='text/work-'+w['slug']+'.txt'
-  original=ORIGINAL+w['stem']+('_en' if lang=='en' else '')+'-1.html'
+  original=ORIGINAL+w['stem']+('_en' if lang=='en' else '')+'.html'
   original_pdf=ORIGINAL+quote(w['pdf'][lang])
   pdf=g['BASE']+g['pdf_path'](lang,'work-'+w['slug'])
   g['create_pdf'](g['OUT'],lang,'work-'+w['slug'],title,desc,body,url(lang,path),author)
