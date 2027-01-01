@@ -57,13 +57,13 @@ Many explanations start here. Yet this short sentence already presupposes two si
 
 Another division follows. One person has an inner experience; other people have their own. One person cannot directly verify everything another person experiences, so the problem of other minds arises.
 
-Then another difficulty appears: if perceptions are distinct, what makes them perceptions of the same person? What unites them in consciousness? What preserves personal identity through change?
+Then another difficulty appears: if experiences are distinct, what makes them experiences of the same person? What unites them in consciousness? What preserves personal identity through change?
 
 Now the connections need to be explained. But the independence of what needs connecting has not been established.
 
 We first assumed person and world as two independent foundations. We then introduced other independent consciousnesses. Next we demanded an explanation of how relations between them are possible. Eventually these relations became some of philosophy's greatest problems.
 
-One accepted division gives rise to further questions, whose answers often call for additional foundations. The problems multiply, although their complexity does not establish that the original division was necessary.
+One accepted division gives rise to further questions, whose answers often call for additional foundations. The problems multiply, but their emergence does not yet establish the independence of what has been divided.
 
 **Distinction is not division of existence itself.**
 

@@ -45,7 +45,8 @@ def daoism_ref_links(markup):
 def render(body,lang,slug=None):
  result=[];toc=[]
  daoism=slug=='daoism-monophenomenalism'
- ref_entry=re.compile(r'^\[('+DAOISM_REF_LABEL+r')\] ') if daoism else re.compile(r'^\[([A-C]|\d+)\] ')
+ boundaries=slug=='monophenomenalism-boundaries'
+ ref_entry=re.compile(r'^\[('+DAOISM_REF_LABEL+r')\] ') if daoism else re.compile(r'^\[([A-CАБВ]|\d+)\] ' if boundaries else r'^\[([A-C]|\d+)\] ')
  for block in body.strip().split('\n\n'):
   block=block.strip()
   if not block:continue
@@ -58,7 +59,7 @@ def render(body,lang,slug=None):
    n=block[9];result.append((ROOT/f'templates/gradient-{n}{".en" if lang=="en" else ""}.html').read_text())
   elif re.match(r'^\d+\. ',block):result.append('<ol>'+''.join('<li>'+inline(re.sub(r'^\d+\. ','',x))+'</li>' for x in block.splitlines())+'</ol>')
   elif ref_entry.match(block):
-   ref=ref_entry.match(block)[1];ident=daoism_ref_id(ref) if daoism else 'ref-'+ref
+   ref=ref_entry.match(block)[1];ident=daoism_ref_id(ref) if daoism else 'ref-'+(ref.translate(str.maketrans('АБВ','ABC')) if boundaries else ref)
    result.append(f'<p id="{ident}">'+inline(block)+'</p>')
   elif block.startswith('> '):result.append('<blockquote><p>'+inline(block[2:])+'</p></blockquote>')
   else:
@@ -177,8 +178,9 @@ for lang in ('ru','en'):
   schema['encoding']={'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':a['pdf_url'],'inLanguage':lang}
   create_pdf(OUT,lang,slug,a['title'],a['description'],body+'<section class="source-note"><h2>'+tr(lang,'Исходные работы','Original works')+'</h2>'+source_links(lang)+'</section>',a['url'],a.get('author'))
   if a.get('author'):
-   schema['author']={'@type':'Person','name':a['author'],'url':SOURCE}
-   schema['copyrightHolder']={'@type':'Person','name':a['author'],'url':SOURCE}
+   person={'@type':'Person','@id':PROJECT_CATALOGUE+'author/#person','name':a['author'],'url':PROJECT_CATALOGUE+'author/','sameAs':['https://orcid.org/0009-0003-2894-7386','https://philpeople.org/profiles/roman-dudnikov']}
+   schema['author']=person
+   schema['copyrightHolder']=person
   write(local(lang,slug+'/index.html'),layout(lang,a['title'],a['description'],slug+'/',content,schema,a['text_url'],pdf_url=a['pdf_url']))
   plain=a['body']
   for i in range(1,5):

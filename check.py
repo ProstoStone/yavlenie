@@ -86,6 +86,9 @@ for lang in ('ru','en'):
   if slug=='ya-mir-drugie':
    assert '"author":' in s and '"copyrightHolder":' in s
    assert ('Роман Дудников' if lang=='ru' else 'Roman Dudnikov') in s
+   schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)[1])
+   for role in ('author','copyrightHolder'):
+    assert schema[role]=={'@type':'Person','@id':'https://prostostone.github.io/author/#person','name':'Роман Дудников' if lang=='ru' else 'Roman Dudnikov','url':'https://prostostone.github.io/author/','sameAs':['https://orcid.org/0009-0003-2894-7386','https://philpeople.org/profiles/roman-dudnikov']},(lang,role,'wrong person entity')
   else:assert '"author"' not in s
   assert 'https://prostostone.github.io/Monophenomenalism/model'+('_en' if lang=='en' else '')+'.html' in s
   assert len(re.findall('<figure',s))==(4 if slug=='gradient' else 0)
@@ -164,6 +167,8 @@ for lang,theses in (('ru',ru_theses),('en',expected)):
  page=(OUT/('en/' if lang=='en' else '')/'monophenomenalism-boundaries'/'index.html').read_text()
  assert page.count('<h2 id=')==18,(lang,'boundaries headings missing')
  assert not re.search(r'<p>\s*#{2,4}\s',page),(lang,'raw Markdown headings in boundaries article')
+ for ident,label in zip('ABC','АБВ' if lang=='ru' else 'ABC'):
+  assert page.count(f'id="ref-{ident}"')==1 and f'<p id="ref-{ident}">[{label}] ' in page,(lang,'missing or duplicate bibliography anchor',label)
  assert '<link rel="alternate" type="application/pdf" href="'+BASE+pdf_path(lang,'monophenomenalism-boundaries')+'">' in page
 ru_boundaries=(ROOT/'content/monophenomenalism-boundaries.md').read_text()
 assert 'После этого определения монофеноменализма' in ru_boundaries
