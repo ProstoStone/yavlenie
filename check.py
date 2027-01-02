@@ -249,7 +249,12 @@ def check_original_work_txt():
    if lang=='ru' and slug=='working-map':
     for broken,whole in WORKING_MAP_RU_TXT_WORDS:
      expected=expected.replace(broken,whole)
-   assert (directory/'text'/('work-'+slug+'.txt')).read_text()==expected+'\n',(lang,slug,'TXT differs from HTML')
+   actual=(directory/'text'/('work-'+slug+'.txt')).read_text()
+   for url_ref in re.findall(r'href="(https://philarchive[.]org/rec/[A-Za-z0-9-]+)">PhilArchive</a>',html_text):
+    label='PhilArchive ('+url_ref+')'
+    assert label in actual,(lang,slug,url_ref)
+    actual=actual.replace(label,'PhilArchive',1)
+   assert actual==expected+'\n',(lang,slug,'TXT differs from HTML')
 check_original_work_txt()
 # Both reading languages and original-work editions expose a static theme button
 # immediately after their PDF download link; JavaScript binds it to the shared theme.

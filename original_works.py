@@ -23,6 +23,9 @@ WORKING_MAP_RU_TXT_WORDS = (
  ('С пециальный', 'Специальный'),
 )
 def work_text(body,slug,lang):
+ # A named bibliography link needs its destination in the offline edition.
+ body=re.sub(r'<a href="(https://philarchive[.]org/rec/[A-Za-z0-9-]+)">PhilArchive</a>',
+             lambda m:'<a>PhilArchive ('+m[1]+')</a>',body)
  text=plain(body)
  if slug=='working-map' and lang=='ru':
   for broken,whole in WORKING_MAP_RU_TXT_WORDS:
