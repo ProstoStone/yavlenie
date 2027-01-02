@@ -107,7 +107,7 @@ The argument that life lacks meaning has three parts.
 
 First: a human life has meaning only if there is an objective ultimate purpose it ought to fulfill.
 
-The second premise is that no such purpose exists.
+Second: suppose no such purpose exists.
 
 Third: life then lacks meaning **only in this deliberately narrow sense of the word**.
 
@@ -115,7 +115,7 @@ But if an ultimate purpose has not been disproven, only not established, the con
 
 Neither case establishes that life is bad, that it cannot be loved, or that there is nothing in it to enjoy.
 
-But the decisive issue concerns the first.
+But the decisive issue concerns the first proposition.
 
 **Why must an objective ultimate purpose be a necessary condition of meaning?**
 
@@ -137,7 +137,7 @@ If the need for a final purpose was previously derived from divine intention, ob
 
 Otherwise a paradox appears.
 
-Nihilism rejects mandatory ultimate meaning while continuing to judge the world as though the presence of such meaning were still mandatory.
+Nihilism denies the existence of a mandatory ultimate meaning while continuing to judge the world as though the presence of such meaning were still mandatory.
 
 It abandons the answer while preserving the authority of the question.
 
