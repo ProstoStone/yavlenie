@@ -413,7 +413,7 @@ The most fruitful result is therefore not “Zen and monophenomenalism are the s
 
 [B] Roman V. Dudnikov. Monophenomenalism. Working draft, version 1 (2026). DOI: [source](https://doi.org/10.5281/zenodo.23375020)
 
-[C] Working Map: Model of the Phenomenon and Monophenomenalism, v2.0. Explanatory guidance for the original works: [source](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html)
+[C] Working Map: Model of the Phenomenon and Monophenomenalism, v2.0. Explanatory guidance for the original works: [source](https://prostostone.github.io/Monophenomenalism/working_map_en.html)
 
 ### Buddhist texts and scholarship
 

@@ -797,11 +797,11 @@ Dharmakīrti - Stanford Encyclopedia of Philosophy: [источник](https://p
 
 #### Монофеноменализм
 
-[«Модель явления»](https://prostostone.github.io/Monophenomenalism/model-1.html).
+[«Модель явления»](https://prostostone.github.io/Monophenomenalism/model.html).
 
-[«Монофеноменализм»](https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html).
+[«Монофеноменализм»](https://prostostone.github.io/Monophenomenalism/monophenomenalism.html).
 
-[«Рабочая карта»](https://prostostone.github.io/Monophenomenalism/working_map-1.html).
+[«Рабочая карта»](https://prostostone.github.io/Monophenomenalism/working_map.html).
 
 #### Буддийская философия
 

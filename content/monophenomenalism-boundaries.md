@@ -229,11 +229,11 @@
 
 ### Исходные работы
 
-[А] Дудников Р. В. «Монофеноменализм». Исходная философская позиция: [источник](https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html)
+[А] Дудников Р. В. «Монофеноменализм». Исходная философская позиция: [источник](https://prostostone.github.io/Monophenomenalism/monophenomenalism.html)
 
-[Б] Дудников Р. В. «Модель явления». Пять тезисов и их пояснение: [источник](https://prostostone.github.io/Monophenomenalism/model-1.html)
+[Б] Дудников Р. В. «Модель явления». Пять тезисов и их пояснение: [источник](https://prostostone.github.io/Monophenomenalism/model.html)
 
-[В] «Рабочая карта: „Модель явления“ и монофеноменализм», версия 2.0. Вспомогательный методологический материал, не отдельное фундаментальное положение: [источник](https://prostostone.github.io/Monophenomenalism/working_map-1.html)
+[В] «Рабочая карта: „Модель явления“ и монофеноменализм», версия 2.0. Вспомогательный методологический материал, не отдельное фундаментальное положение: [источник](https://prostostone.github.io/Monophenomenalism/working_map.html)
 
 ### Исследовательские ориентиры по другим направлениям
 

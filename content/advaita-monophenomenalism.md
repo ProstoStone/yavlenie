@@ -258,4 +258,4 @@
 1. [Śaṅkara - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/shankara/) - исследование философии Шанкары и её оснований.
 2. [Advaita Vedānta - Internet Encyclopedia of Philosophy](https://iep.utm.edu/advaita-vedanta/) - классическая Адвайта и позднейшие школы.
 3. «Чхандогья-упанишада», 6.1.4 (глина и сосуды) и 6.8.7 («Тат твам аси»); «Брихадараньяка-упанишада», 2.3–2.4; «Мандукья-упанишада»; «Мандукья-карика» Гаудапады, 2.32; введение Шанкары к комментарию на «Брахма-сутры».
-4. [«Модель явления»](https://prostostone.github.io/Monophenomenalism/model-1.html), [«Монофеноменализм»](https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html) и [«Рабочая карта»](https://prostostone.github.io/Monophenomenalism/working_map-1.html) - исходные работы для второй части и сопоставления.
+4. [«Модель явления»](https://prostostone.github.io/Monophenomenalism/model.html), [«Монофеноменализм»](https://prostostone.github.io/Monophenomenalism/monophenomenalism.html) и [«Рабочая карта»](https://prostostone.github.io/Monophenomenalism/working_map.html) - исходные работы для второй части и сопоставления.

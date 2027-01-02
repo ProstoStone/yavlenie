@@ -7,11 +7,11 @@ Phenomenon is a site for readers and philosophical inquiry into monophenomenalis
 
 ## Two original works and a working map
 
-[Monophenomenalism](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html), by Roman V. Dudnikov, advances an independent, affirmative philosophical starting point: everything that exists is one phenomenon. This is a starting position, not a proof that other possible ontologies cannot exist. Unity neither makes people and things identical nor turns the phenomenon into a separate substance.
+[Monophenomenalism](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html), by Roman V. Dudnikov, advances an independent, affirmative philosophical starting point: everything that exists is one phenomenon. This is a starting position, not a proof that other possible ontologies cannot exist. Unity neither makes people and things identical nor turns the phenomenon into a separate substance.
 
-[Model of the Phenomenon](https://prostostone.github.io/Monophenomenalism/model_en-1.html), by the same author, sets out five foundational theses and offers a language for examining sensory experiencing, distinctions, concepts, and experience. Experiencing is not the same as experience; a concept is not necessarily a fiction; and structuring does not describe the step-by-step creation of a world. The model is one possible instrument of inquiry within monophenomenalism. Accepting the philosophical position does not require accepting this particular model.
+[Model of the Phenomenon](https://prostostone.github.io/Monophenomenalism/model_en.html), by the same author, sets out five foundational theses and offers a language for examining sensory experiencing, distinctions, concepts, and experience. Experiencing is not the same as experience; a concept is not necessarily a fiction; and structuring does not describe the step-by-step creation of a world. The model is one possible instrument of inquiry within monophenomenalism. Accepting the philosophical position does not require accepting this particular model.
 
-The [Working Map](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html) helps readers interpret, apply, and critically assess the two works. It is a methodological guide, not a third foundational philosophical doctrine.
+The [Working Map](https://prostostone.github.io/Monophenomenalism/working_map_en.html) helps readers interpret, apply, and critically assess the two works. It is a methodological guide, not a third foundational philosophical doctrine.
 
 Russian and English editions are available on the [site of the original works](https://prostostone.github.io/Monophenomenalism/index.html). Citations should identify the particular work and version. The five theses of *Model of the Phenomenon* are reproduced without alteration in Phenomenon's articles.
 

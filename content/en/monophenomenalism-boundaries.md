@@ -229,11 +229,11 @@ The original content of monophenomenalism is established by its own works. Exter
 
 ### Original works
 
-[A] Roman V. Dudnikov, “Monophenomenalism.” The original philosophical position: [source](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html)
+[A] Roman V. Dudnikov, “Monophenomenalism.” The original philosophical position: [source](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html)
 
-[B] Roman V. Dudnikov, “Model of the Phenomenon.” The five theses and their explanation: [source](https://prostostone.github.io/Monophenomenalism/model_en-1.html)
+[B] Roman V. Dudnikov, “Model of the Phenomenon.” The five theses and their explanation: [source](https://prostostone.github.io/Monophenomenalism/model_en.html)
 
-[C] “Working Map: Model of the Phenomenon and Monophenomenalism,” version 2.0. Supplementary methodological material, not a separate fundamental proposition: [source](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html)
+[C] “Working Map: Model of the Phenomenon and Monophenomenalism,” version 2.0. Supplementary methodological material, not a separate fundamental proposition: [source](https://prostostone.github.io/Monophenomenalism/working_map_en.html)
 
 ### Reference scholarship on the other approaches
 

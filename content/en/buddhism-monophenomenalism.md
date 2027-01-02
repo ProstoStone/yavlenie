@@ -797,11 +797,11 @@ It allows the independent content of both approaches to become clearer.
 
 #### Monophenomenalism
 
-[Model of the Phenomenon](https://prostostone.github.io/Monophenomenalism/model_en-1.html).
+[Model of the Phenomenon](https://prostostone.github.io/Monophenomenalism/model_en.html).
 
-[Monophenomenalism](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html).
+[Monophenomenalism](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html).
 
-[Working Map](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html).
+[Working Map](https://prostostone.github.io/Monophenomenalism/working_map_en.html).
 
 #### Buddhist philosophy
 
